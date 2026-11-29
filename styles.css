@@ -507,6 +507,38 @@ section { padding-block: clamp(70px, 10vw, 110px); scroll-margin-top: 80px; }
   border-radius: 4px; color: var(--fg-muted);
 }
 
+/* LEAD -> WHATSAPP -> CRM FLOW STRIP */
+.flow-strip-eyebrow { display: block; margin: 4px 0 12px; }
+.flow-strip {
+  display: flex; align-items: center; justify-content: center;
+  background: var(--navy-deep); border-radius: 20px;
+  padding: clamp(28px, 4vw, 44px) 20px; overflow: hidden; position: relative;
+  margin: 8px 0 36px;
+}
+.flow-node { display: flex; flex-direction: column; align-items: center; gap: 10px; z-index: 1; }
+.flow-node .ic {
+  width: 56px; height: 56px; border-radius: 14px; background: var(--navy-mid-1);
+  border: 1px solid var(--navy-mid-3); display: flex; align-items: center; justify-content: center;
+  color: var(--orange);
+}
+.flow-node .ic svg { width: 26px; height: 26px; }
+.flow-node .lbl {
+  color: var(--white); font-size: 0.78rem; font-family: 'Poppins', sans-serif;
+  font-weight: 600; text-align: center; max-width: 110px;
+}
+.flow-line {
+  flex: 1; height: 2px; max-width: 90px; position: relative; margin: 0 -4px 28px;
+  background: repeating-linear-gradient(90deg, var(--orange) 0 6px, transparent 6px 12px);
+  background-size: 200% 100%;
+  animation: flowDash 1.6s linear infinite;
+}
+@keyframes flowDash { from { background-position: 0 0; } to { background-position: -24px 0; } }
+@media (prefers-reduced-motion: reduce) { .flow-line { animation: none; } }
+@media (max-width: 560px) {
+  .flow-strip { flex-wrap: wrap; gap: 18px 0; }
+  .flow-line { display: none; }
+}
+
 /* PROCESS */
 /* AUTOMATION ENGINE */
 .engine-grid {
