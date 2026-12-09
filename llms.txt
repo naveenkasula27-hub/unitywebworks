@@ -1,0 +1,22 @@
+# UnityWebWorks
+
+> UnityWebWorks is a founder-led digital studio based in Hyderabad, India, run solo by Kasula Naveen Kumar. It builds websites, mobile apps, online stores, Google & Meta ad campaigns, UI/UX design and n8n/WhatsApp automation for small and growing businesses in Hyderabad, Medak, Kamareddy, Sangareddy, Medchal and across Telangana, India, as well as international clients on Upwork and Fiverr.
+
+Key facts:
+- Founder and sole developer: Kasula Naveen Kumar
+- Based in Hyderabad, Telangana, India
+- Stack: Next.js, React, MongoDB, Node.js, React Native, n8n, Zapier
+- Contact: hello@unitywebworks.com, WhatsApp +91 77290 69137
+
+## Services
+- [Websites](https://unitywebworks.com/service-web-design.html): custom React/Next.js and WordPress websites
+- [Online stores](https://unitywebworks.com/service-ecommerce.html): e-commerce storefronts with secure checkout
+- [Mobile apps](https://unitywebworks.com/service-mobile-apps.html): React Native apps for Android and iOS
+- [SEO & Google Business / Ads](https://unitywebworks.com/service-marketing-seo.html): Google & Meta ads, technical and on-page SEO
+- [AI & automation](https://unitywebworks.com/service-ai-automation.html): n8n workflows, WhatsApp booking engines
+- [UI/UX design](https://unitywebworks.com/service-ui-ux.html): Figma wireframes and prototypes
+
+## Policies
+- [Privacy policy](https://unitywebworks.com/privacy.html)
+- [Terms of service](https://unitywebworks.com/terms.html)
+- [Refund policy](https://unitywebworks.com/refund.html)
