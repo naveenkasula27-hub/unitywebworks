@@ -1728,6 +1728,24 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 @media (max-width: 420px) { .ed-phone { width: 250px; } .ed-chat { height: 280px; } .ed-pill { font-size: .78rem; } }
 @media (prefers-reduced-motion: reduce) { .ed-phone, .ed-msg, .ed-pill.is-on { animation: none; } }
 
+/* Skip rasterizing below-the-fold sections until they approach the viewport.
+   The reserved intrinsic size keeps normal scrolling and section anchors stable. */
+#services, #automation, #stats-globe-section, #process, #projects, #ugc,
+#about, #testimonials, .tech-band, #pricing, #faq, #contact, footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
+/* A site with this much motion must completely honour the user's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
 /* ---------- U hero v3: per-service steps + no overlapping fades ---------- */
 .up-card { transition: opacity .15s ease, transform .15s ease; }
 .up-card.is-on { transition: opacity .45s ease .15s, transform .45s cubic-bezier(.16,1,.3,1) .15s; }
