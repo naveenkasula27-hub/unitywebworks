@@ -1589,7 +1589,7 @@
     else if(kind==='bar') x='<div class="uc-bar"><i style="--w:'+v+'%"></i></div>';
     else if(kind==='check') x='<div class="uc-check">'+v+'</div>';
     else if(kind==='wa') x='<div class="uc-wa"><b>'+st[3]+'</b><i>'+v+'</i><span>Delivered ✓✓</span></div>';
-    return '<span class="uc-tag">'+st[2]+'</span>'+(kind==='wa'?'':'<b class="uc-title">'+st[3]+'</b>')+x;
+    return '<span class="uc-tag">'+st[2]+'</span><small class="uc-sub">'+st[1]+'</small>'+(kind==='wa'?'':'<b class="uc-title">'+st[3]+'</b>')+x;
   }
   function nextBiz(){
     bi=(bi+1)%SV.length; var sv=SV[bi];

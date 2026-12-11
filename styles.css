@@ -1493,6 +1493,7 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 .up-card.is-on { opacity: 1; transform: none; }
 .up-card small { color: var(--slate); font-size: .68rem; }
 .uc-tag { align-self: flex-start; font: 700 .6rem 'Poppins', sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); background: var(--pale); padding: 3px 8px; border-radius: 6px; }
+.uc-sub { display: none; }
 .uc-search { border: 1px solid #e3e5ea; border-radius: 999px; padding: 5px 10px; font-size: .72rem; }
 .uc-result { display: flex; flex-direction: column; border-left: 3px solid var(--orange); padding-left: 8px; }
 .uc-ad { display: flex; flex-direction: column; gap: 4px; }
@@ -1516,6 +1517,7 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
   .upath-svg { position: relative; display: block; width: 62%; height: auto; margin: 0 auto; }
   .up-labels { display: none; }
   .up-stage { position: relative; left: auto; right: auto; top: auto; width: 100%; max-width: 300px; height: 150px; margin: 18px auto 0; }
+  .uc-sub { display: block; font-size: .68rem; color: var(--slate); margin-top: -3px; }
 }
 @media (prefers-reduced-motion: reduce) { .up-dot-glow, .uc-nodes i { animation: none; } }
 
@@ -1687,6 +1689,7 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 /* ---------- Engine demo: WhatsApp phone ---------- */
 .engine-demo { display: grid; grid-template-columns: 1fr 340px; gap: clamp(28px, 5vw, 72px); align-items: center; margin: 40px 0 48px; padding: clamp(24px, 4vw, 48px); border-radius: 28px; color: #fff;
   background: radial-gradient(120% 90% at 100% 0%, rgba(255,106,31,.28) 0%, transparent 55%), linear-gradient(150deg, var(--navy) 0%, #1d2f57 100%); position: relative; overflow: hidden; }
+.ed-left { min-width: 0; }
 .engine-demo .eyebrow { color: var(--amber); }
 .engine-demo h3 { font: 700 clamp(1.5rem, 2.6vw, 2.1rem)/1.2 'Poppins', sans-serif; color: #fff; margin: 10px 0 12px; }
 .engine-demo p { color: rgba(255,255,255,.75); margin: 0 0 22px; max-width: 46ch; }
@@ -1729,7 +1732,8 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 .ed-home { width: 44px; height: 44px; border-radius: 50%; margin: 12px auto 0; background: #1b2438; border: 2px solid #2a3448; }
 @media (max-width: 860px) {
   .engine-demo { grid-template-columns: 1fr; text-align: left; }
-  .ed-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+  .ed-tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 4px;
+    -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
   .ed-tab { flex: none; }
 }
 @media (max-width: 420px) { .ed-phone { width: 250px; } .ed-chat { height: 280px; } .ed-pill { font-size: .78rem; } }
