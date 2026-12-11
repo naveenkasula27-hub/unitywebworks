@@ -906,6 +906,7 @@
         <li>7 days delivery</li>
       </ul>
       <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Start a Starter →</a>
+      <button type="button" class="btn btn-pay" data-pay-amount="8000" data-pay-label="Starter package - full payment">Pay ₹8,000 now</button>
     </div>
 
     <div class="price-card featured reveal delay-1">
@@ -922,6 +923,7 @@
         <li>2–3 weeks delivery</li>
       </ul>
       <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-primary">Start a Growth →</a>
+      <button type="button" class="btn btn-pay" data-pay-amount="25000" data-pay-label="Growth package - full payment">Pay ₹25,000 now</button>
     </div>
 
     <div class="price-card reveal delay-2">
@@ -937,6 +939,7 @@
         <li>4–6 weeks delivery</li>
       </ul>
       <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Discuss Pro →</a>
+      <button type="button" class="btn btn-pay" data-pay-amount="75000" data-pay-label="Pro package - full payment">Pay ₹75,000 now</button>
     </div>
 
   </div>
@@ -1777,6 +1780,64 @@
     else if(!visible && running){ running=false; clear(); }
   },{threshold:.25}).observe(root);
 })();
+</script>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+async function uwwPay(amount, label){
+  var btn = event && event.target;
+  if (btn) { btn.disabled = true; btn.textContent = 'Opening payment…'; }
+  try {
+    var res = await fetch('/api/create-order', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ amount: amount, label: label })
+    });
+    var data = await res.json();
+    if (!res.ok || !data.order_id) {
+      alert((data && data.error) || 'Could not start payment. Please try again or message us on WhatsApp.');
+      return;
+    }
+    var rzp = new Razorpay({
+      key: data.key_id,
+      order_id: data.order_id,
+      amount: data.amount,
+      currency: data.currency,
+      name: 'UnityWebWorks',
+      description: label,
+      theme: { color: '#ff6a2b' },
+      handler: function (response) {
+        fetch('/api/verify-payment', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(response)
+        }).then(function (r) { return r.json(); }).then(function (v) {
+          if (v.verified) {
+            alert('Payment received. Thank you! We will message you on WhatsApp shortly to confirm (Payment ID: ' + v.payment_id + ').');
+          } else {
+            alert('We could not verify your payment automatically. Please WhatsApp us with Payment ID ' + response.razorpay_payment_id + ' and we will confirm it manually.');
+          }
+        });
+      },
+      modal: {
+        ondismiss: function () { if (btn) { btn.disabled = false; btn.textContent = 'Pay ₹' + amount.toLocaleString('en-IN') + ' now'; } }
+      }
+    });
+    rzp.on('payment.failed', function () {
+      if (btn) { btn.disabled = false; btn.textContent = 'Pay ₹' + amount.toLocaleString('en-IN') + ' now'; }
+    });
+    rzp.open();
+  } catch (e) {
+    alert('Something went wrong starting the payment. Please try again.');
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = 'Pay ₹' + amount.toLocaleString('en-IN') + ' now'; }
+  }
+}
+document.querySelectorAll('.btn-pay').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    uwwPay(Number(btn.dataset.payAmount), btn.dataset.payLabel);
+  });
+});
 </script>
 </body>
 </html>

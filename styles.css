@@ -865,6 +865,13 @@ a.cred-item:hover .cred-icon { background: var(--accent); color: var(--navy); }
 }
 .price-features li::before { content: '→'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
 .price-card .btn { width: 100%; justify-content: center; }
+.btn-pay {
+  width: 100%; margin-top: 10px; padding: 12px 20px; border: 1px dashed var(--border-strong, var(--border));
+  background: transparent; color: var(--fg); font-family: 'Poppins', sans-serif; font-size: 0.92rem;
+  font-weight: 500; border-radius: 10px; cursor: pointer; transition: all .2s ease;
+}
+.btn-pay:hover { border-style: solid; border-color: var(--orange, var(--accent)); color: var(--orange, var(--accent)); }
+.btn-pay:disabled { opacity: 0.6; cursor: default; }
 
 /* FAQ */
 .faq-list { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--border); }

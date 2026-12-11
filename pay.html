@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay UnityWebWorks</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Pay an advance or balance to UnityWebWorks securely via Razorpay.">
+<style>
+  :root { --navy:#0b1a33; --ink:#1b1b1b; --muted:#555; --bg:#ffffff; --accent:#ff6a2b; --line:#e6e6e6; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+    color: var(--ink);
+    line-height: 1.6;
+    background: var(--bg);
+  }
+  a.back { display:inline-block; margin-bottom: 28px; font-size: 0.9rem; color: var(--muted); text-decoration:none; }
+  a.back:hover { color: var(--accent); }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; color: var(--navy); }
+  .sub { color: var(--muted); font-size: 0.95rem; margin-bottom: 28px; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+  .row { display:flex; justify-content: space-between; font-size: 0.95rem; padding: 7px 0; border-bottom: 1px solid var(--line); }
+  .row:last-child { border-bottom: none; }
+  .row b { color: var(--navy); }
+  .amount { font-size: 2.1rem; font-weight: 700; color: var(--navy); margin: 6px 0 2px; }
+  label { display:block; font-size: 0.85rem; color: var(--muted); margin: 14px 0 5px; }
+  input { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; font-size: 1rem; font-family: inherit; }
+  input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  button.pay-btn {
+    width: 100%; margin-top: 20px; padding: 14px; border: none; border-radius: 10px;
+    background: var(--accent); color: #fff; font-size: 1.05rem; font-weight: 600; cursor: pointer;
+  }
+  button.pay-btn:disabled { opacity: 0.6; cursor: default; }
+  .note { font-size: 0.82rem; color: var(--muted); margin-top: 14px; text-align: center; }
+  .secure { font-size: 0.8rem; color: var(--muted); text-align: center; margin-top: 10px; }
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+  <a class="back" href="/">&larr; UnityWebWorks</a>
+  <h1>Pay UnityWebWorks</h1>
+  <p class="sub">Secure payment via Razorpay. UPI, cards, netbanking and wallets accepted.</p>
+
+  <div class="card" id="summary-card" style="display:none">
+    <div class="row"><span>For</span><b id="s-label"></b></div>
+    <div class="row"><span>Name</span><b id="s-name"></b></div>
+    <div class="amount" id="s-amount"></div>
+    <div class="note">Amount due</div>
+  </div>
+
+  <div class="card" id="form-card">
+    <label for="f-label">What is this payment for?</label>
+    <input id="f-label" type="text" placeholder="e.g. Growth package - advance, Naveen's Diner" maxlength="200">
+
+    <label for="f-name">Your name</label>
+    <input id="f-name" type="text" placeholder="Full name" maxlength="100">
+
+    <label for="f-amount">Amount (INR)</label>
+    <input id="f-amount" type="number" min="1" step="1" placeholder="e.g. 12500">
+
+    <label for="f-phone">Phone (optional)</label>
+    <input id="f-phone" type="tel" placeholder="For WhatsApp confirmation" maxlength="20">
+
+    <label for="f-email">Email (optional)</label>
+    <input id="f-email" type="email" placeholder="For your receipt" maxlength="150">
+  </div>
+
+  <button class="pay-btn" id="pay-btn">Pay now</button>
+  <p class="secure">🔒 Payments are processed by Razorpay. UnityWebWorks never sees your card or UPI details.</p>
+
+  <footer>
+    Having trouble? WhatsApp <a href="https://wa.me/917729069137" target="_blank" rel="noopener">+91 77290 69137</a>.
+    See our <a href="/refund.html">refund policy</a>.
+  </footer>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var qAmount = params.get('amount');
+  var qLabel = params.get('for') || params.get('label');
+  var qName = params.get('name');
+  var qPhone = params.get('phone');
+  var qEmail = params.get('email');
+
+  var summaryCard = document.getElementById('summary-card');
+  var formCard = document.getElementById('form-card');
+  var payBtn = document.getElementById('pay-btn');
+
+  var amount, label, name, phone, email;
+
+  if (qAmount && Number(qAmount) > 0) {
+    amount = Number(qAmount);
+    label = qLabel || 'UnityWebWorks payment';
+    name = qName || '';
+    phone = qPhone || '';
+    email = qEmail || '';
+
+    document.getElementById('s-label').textContent = label;
+    document.getElementById('s-name').textContent = name || '—';
+    document.getElementById('s-amount').textContent = '₹' + amount.toLocaleString('en-IN');
+    summaryCard.style.display = 'block';
+    formCard.style.display = 'none';
+  } else {
+    if (qLabel) document.getElementById('f-label').value = qLabel;
+    if (qName) document.getElementById('f-name').value = qName;
+    if (qPhone) document.getElementById('f-phone').value = qPhone;
+    if (qEmail) document.getElementById('f-email').value = qEmail;
+  }
+
+  function resetBtn() { payBtn.disabled = false; payBtn.textContent = 'Pay now'; }
+
+  payBtn.addEventListener('click', function () {
+    var payAmount = amount, payLabel = label, payName = name, payPhone = phone, payEmail = email;
+
+    if (!payAmount) {
+      payAmount = Number(document.getElementById('f-amount').value);
+      payLabel = document.getElementById('f-label').value.trim() || 'UnityWebWorks payment';
+      payName = document.getElementById('f-name').value.trim();
+      payPhone = document.getElementById('f-phone').value.trim();
+      payEmail = document.getElementById('f-email').value.trim();
+      if (!payAmount || payAmount < 1) {
+        alert('Please enter a valid amount.');
+        return;
+      }
+    }
+
+    payBtn.disabled = true;
+    payBtn.textContent = 'Opening payment…';
+
+    fetch('/api/create-order', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ amount: payAmount, label: payLabel })
+    }).then(function (r) { return r.json().then(function (d) { return { ok: r.ok, data: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.data.order_id) {
+          alert((res.data && res.data.error) || 'Could not start payment. Please try again.');
+          resetBtn();
+          return;
+        }
+        var data = res.data;
+        var rzp = new Razorpay({
+          key: data.key_id,
+          order_id: data.order_id,
+          amount: data.amount,
+          currency: data.currency,
+          name: 'UnityWebWorks',
+          description: payLabel,
+          prefill: { name: payName, contact: payPhone, email: payEmail },
+          theme: { color: '#ff6a2b' },
+          handler: function (response) {
+            fetch('/api/verify-payment', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(response)
+            }).then(function (r) { return r.json(); }).then(function (v) {
+              if (v.verified) {
+                document.body.innerHTML = '<div style="max-width:480px;margin:80px auto;text-align:center;padding:0 20px">'
+                  + '<h1 style="color:#0b1a33">Payment received ✓</h1>'
+                  + '<p style="color:#555">Thank you' + (payName ? ', ' + payName : '') + '. We have received your payment of ₹' + payAmount.toLocaleString('en-IN') + ' for ' + payLabel + '.</p>'
+                  + '<p style="color:#555">Payment ID: ' + v.payment_id + '</p>'
+                  + '<a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20just%20paid%20%E2%82%B9' + payAmount + '%20for%20' + encodeURIComponent(payLabel) + '.%20Payment%20ID%3A%20' + v.payment_id + '" style="display:inline-block;margin-top:16px;padding:12px 20px;background:#ff6a2b;color:#fff;border-radius:9px;text-decoration:none">Confirm on WhatsApp</a>'
+                  + '</div>';
+              } else {
+                alert('We could not verify your payment automatically. Please WhatsApp us with Payment ID ' + response.razorpay_payment_id + '.');
+                resetBtn();
+              }
+            });
+          },
+          modal: { ondismiss: resetBtn }
+        });
+        rzp.on('payment.failed', resetBtn);
+        rzp.open();
+      })
+      .catch(function () {
+        alert('Something went wrong starting the payment. Please try again.');
+        resetBtn();
+      });
+  });
+})();
+</script>
+</body>
+</html>

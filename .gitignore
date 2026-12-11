@@ -40,3 +40,6 @@ brag-output-*/
 
 # Local build-time scratch files, not needed in the deployed site
 partials/
+
+# Claude Code session config, not part of the deployed site
+.claude/
