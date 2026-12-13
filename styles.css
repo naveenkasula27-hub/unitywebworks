@@ -1226,11 +1226,6 @@ a:hover { color: var(--navy); }
   --bg-elevated: rgba(255, 255, 255, 0.06);
   --bg-card: rgba(255, 255, 255, 0.1);
 }
-.hero { isolation: isolate; }
-.hero::before {
-  content: ''; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw;
-  transform: translateX(-50%); background: var(--navy); z-index: -2;
-}
 .hero a, footer a { color: var(--white); text-decoration-color: var(--orange); }
 .hero .btn-primary { color: var(--navy); }
 .hero .btn-primary:hover { background: var(--white); color: var(--navy) !important; }
@@ -1388,10 +1383,16 @@ nav.scrolled { border-bottom: 0; }
 /* Responsive layout repairs: contain decoration without horizontal page panning. */
 html { overflow-x: clip; }
 body { overflow-x: clip; min-width: 0; }
+body:has(> #top.hero) { overflow-x: visible; }
 img, video { max-width: 100%; }
 section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
-.hero { overflow: clip; background: var(--navy); }
-.hero::before { width: 100%; }
+.hero {
+  overflow: clip;
+  background: var(--navy);
+  /* Extend the background beyond the page gutters while keeping the content aligned. */
+  box-shadow: 0 0 0 100vmax var(--navy);
+  clip-path: inset(0 -100vmax);
+}
 .tech-band, footer {
   margin-inline: 0;
   padding-inline: 0;
