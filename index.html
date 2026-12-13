@@ -19,6 +19,8 @@
 <link rel="icon" type="image/png" href="media/image-d8f31d908393.png">
 <title>Websites, Apps &amp; Automation in Hyderabad | UnityWebWorks</title>
 <link rel="stylesheet" href="styles.css?v=20261213-hero">
+<link rel="stylesheet" href="product-showcase.css">
+<script src="product-showcase.js" defer></script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -569,77 +571,11 @@
   <div class="section-header reveal">
     <span class="eyebrow">Selected work</span>
     <h2>Live products. Ready to explore.</h2>
-    <p>Explore the products built at UnityWebWorks. Try the public demos and see how ordering, bookings and automation work together.</p>
+    <p>Try a live demo, walk through the owner dashboard, or enquire about a setup for your business.</p>
   </div>
 
-  <div class="projects-grid stack-group">
-    <div class="project-card project-featured reveal">
-      <div class="project-thumb">
-        <span class="project-status project-status-live">Live product demo</span>
-        <a href="https://restaurant-product-wine.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Dumvaya Kitchen live demo">
-          <img src="dumvaya-kitchen-preview.png" alt="Dumvaya Kitchen live restaurant ordering and booking demo preview" loading="lazy" decoding="async" width="1200" height="630">
-        </a>
-      </div>
-      <div class="project-body">
-        <span class="project-category">Restaurant ordering, bookings &amp; automation · Built in-house</span>
-        <h3>Dumvaya Kitchen: a restaurant website that does more</h3>
-        <p>Explore a live restaurant demo with online ordering, table and event bookings, an AI menu assistant, and a private owner dashboard.</p>
-        <p>Orders are saved to MongoDB, with WhatsApp confirmations and automated email and Google Sheets workflows. Demo only: no food orders or reservations are fulfilled.</p>
-        <div class="service-tags">
-          <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">n8n</span><span class="tag">WhatsApp Cloud API</span>
-        </div>
-        <div class="project-actions">
-          <a class="btn btn-primary" href="https://restaurant-product-wine.vercel.app/" target="_blank" rel="noopener">Explore live demo</a>
-          <a class="btn btn-secondary" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%27d%20like%20a%20guided%20demo%20of%20the%20Dumvaya%20Kitchen%20owner%20dashboard." target="_blank" rel="noopener">Request owner dashboard demo</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card project-featured reveal">
-      <div class="project-thumb">
-        <span class="project-status project-status-live">Live product</span>
-        <img src="media/image-043be39d47dd.webp" alt="LabBook: patient booking page, lab dashboard and WhatsApp confirmation" loading="lazy">
-      </div>
-      <div class="project-body">
-        <span class="project-category">Booking app for diagnostic labs · Built in-house</span>
-        <h3>LabBook: online test booking for labs</h3>
-        <p>Patients pick a test and a time slot from their phone in about 30 seconds. The booking lands on the lab's dashboard straight away, and the patient gets a WhatsApp confirmation. No app, no login.</p>
-        <p>The lab sets how many bookings each slot can take. When a slot is full it stops being offered, so two people can never take the same place.</p>
-        <div class="service-tags">
-          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WhatsApp Cloud API</span>
-        </div>
-        <div class="project-actions">
-          <a class="btn btn-primary" href="https://labbook-d5sm.vercel.app/maheera" target="_blank" rel="noopener">Book a test (demo)</a>
-          <a class="btn btn-secondary" href="https://labbook-d5sm.vercel.app/dashboard" target="_blank" rel="noopener">Open lab dashboard</a>
-          <a class="btn btn-secondary" href="https://labbook-d5sm.vercel.app/" target="_blank" rel="noopener">See how it works</a>
-        </div>
-        <p class="project-demo-login">Dashboard demo sign-in: <strong>demo@maheera.test</strong> / <strong>demo1234</strong></p>
-      </div>
-    </div>
-
-    <div class="project-card project-featured reveal">
-      <div class="project-thumb">
-        <span class="project-status project-status-live">Live product</span>
-        <a href="https://np-hospital-web.vercel.app/np" target="_blank" rel="noopener" aria-label="Open the NP Hospital live demo">
-          <img src="np-hospital-preview.jpg" alt="NP Hospital: patient booking page and full hospital management dashboard" loading="lazy" decoding="async" width="1200" height="630">
-        </a>
-      </div>
-      <div class="project-body">
-        <span class="project-category">Hospital management system · Built in-house</span>
-        <h3>Hospital management: OPD, lab and pharmacy in one system</h3>
-        <p>Patients book a doctor's appointment or a lab test from their phone and get a token or reference instantly, confirmed on WhatsApp. No app, no login needed to book.</p>
-        <p>Behind it is a full hospital dashboard: patients, OPD appointments, billing, pharmacy stock, insurance claims and a bed map. Click straight into the live dashboard below, no sign-in needed &mdash; it's real, and resets itself clean every night.</p>
-        <div class="service-tags">
-          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WhatsApp Cloud API</span>
-        </div>
-        <div class="project-actions">
-          <a class="btn btn-primary" href="https://np-hospital-web.vercel.app/np" target="_blank" rel="noopener">Book an appointment (demo)</a>
-          <a class="btn btn-secondary" href="https://np-hospital-web.vercel.app/dashboard?demo=np" target="_blank" rel="noopener">Open hospital dashboard</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card project-featured reveal">
+  <div class="projects-grid product-showcase-grid">
+    <div class="project-card project-featured">
       <div class="project-thumb">
         <span class="project-status project-status-live">Live product</span>
         <a href="https://booking.unitywebworks.com/" target="_blank" rel="noopener" aria-label="Open the booking system live demo">
@@ -655,7 +591,9 @@
           <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">n8n</span><span class="tag">WhatsApp Cloud API</span>
         </div>
         <div class="project-actions">
-          <a class="btn btn-primary" href="https://booking.unitywebworks.com/signup.html" target="_blank" rel="noopener">Create your own booking page</a>
+          <a class="btn btn-primary" href="#contact" data-enquiry="WhatsApp Bookings">Set up bookings for my business</a>
+          <a class="btn btn-secondary" href="#product-workflows" data-workflow-link="bookings">See workflow &amp; dashboard</a>
+          <a class="btn btn-secondary" href="https://booking.unitywebworks.com/signup.html" target="_blank" rel="noopener">Create your own booking page</a>
           <a class="btn btn-secondary" href="https://booking.unitywebworks.com/book.html" target="_blank" rel="noopener">Try the booking page</a>
           <a class="btn btn-secondary" href="https://booking.unitywebworks.com/dashboard.html" target="_blank" rel="noopener">View owner dashboard</a>
         </div>
@@ -663,7 +601,79 @@
       </div>
     </div>
 
-    <div class="project-card project-featured reveal">
+    <div class="project-card">
+      <div class="project-thumb">
+        <span class="project-status project-status-live">Live product</span>
+        <img src="media/image-043be39d47dd.webp" alt="LabBook: patient booking page, lab dashboard and WhatsApp confirmation" loading="lazy">
+      </div>
+      <div class="project-body">
+        <span class="project-category">Booking app for diagnostic labs · Built in-house</span>
+        <h3>LabBook: online test booking for labs</h3>
+        <p>Patients pick a test and a time slot from their phone in about 30 seconds. The booking lands on the lab's dashboard straight away, and the patient gets a WhatsApp confirmation. No app, no login.</p>
+        <p>The lab sets how many bookings each slot can take. When a slot is full it stops being offered, so two people can never take the same place.</p>
+        <div class="service-tags">
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WhatsApp Cloud API</span>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="#contact" data-enquiry="LabBook">Get this for my lab</a>
+          <a class="btn btn-secondary" href="#product-workflows" data-workflow-link="labbook">See workflow &amp; dashboard</a>
+          <a class="btn btn-secondary" href="https://labbook-d5sm.vercel.app/maheera" target="_blank" rel="noopener">Book a test (demo)</a>
+          <a class="btn btn-secondary" href="https://labbook-d5sm.vercel.app/dashboard" target="_blank" rel="noopener">Open lab dashboard</a>
+          <a class="btn btn-secondary" href="https://labbook-d5sm.vercel.app/" target="_blank" rel="noopener">See how it works</a>
+        </div>
+        <p class="project-demo-login">Dashboard demo sign-in: <strong>demo@maheera.test</strong> / <strong>demo1234</strong></p>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb">
+        <span class="project-status project-status-live">Live product demo</span>
+        <a href="https://restaurant-product-wine.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Dumvaya Kitchen live demo">
+          <img src="dumvaya-kitchen-preview.png" alt="Dumvaya Kitchen live restaurant ordering and booking demo preview" loading="lazy" decoding="async" width="1200" height="630">
+        </a>
+      </div>
+      <div class="project-body">
+        <span class="project-category">Restaurant ordering, bookings &amp; automation · Built in-house</span>
+        <h3>Dumvaya Kitchen: a restaurant website that does more</h3>
+        <p>Explore a live restaurant demo with online ordering, table and event bookings, an AI menu assistant, and a private owner dashboard.</p>
+        <p>Orders are saved to MongoDB, with WhatsApp confirmations and automated email and Google Sheets workflows. Demo only: no food orders or reservations are fulfilled.</p>
+        <div class="service-tags">
+          <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">n8n</span><span class="tag">WhatsApp Cloud API</span>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="#contact" data-enquiry="Dumvaya Kitchen">Get this for my restaurant</a>
+          <a class="btn btn-secondary" href="#product-workflows" data-workflow-link="restaurant">See workflow &amp; dashboard</a>
+          <a class="btn btn-secondary" href="https://restaurant-product-wine.vercel.app/" target="_blank" rel="noopener">Explore live demo</a>
+          <a class="btn btn-secondary" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%27d%20like%20a%20guided%20demo%20of%20the%20Dumvaya%20Kitchen%20owner%20dashboard." target="_blank" rel="noopener">Request owner dashboard demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-thumb">
+        <span class="project-status project-status-live">Live product</span>
+        <a href="https://np-hospital-web.vercel.app/np" target="_blank" rel="noopener" aria-label="Open the NP Hospital live demo">
+          <img src="np-hospital-preview.jpg" alt="NP Hospital: patient booking page and full hospital management dashboard" loading="lazy" decoding="async" width="1200" height="630">
+        </a>
+      </div>
+      <div class="project-body">
+        <span class="project-category">Hospital management system · Built in-house</span>
+        <h3>Hospital management: OPD, lab and pharmacy in one system</h3>
+        <p>Patients book a doctor's appointment or a lab test from their phone and get a token or reference instantly, confirmed on WhatsApp. No app, no login needed to book.</p>
+        <p>Behind it is a full hospital dashboard: patients, OPD appointments, billing, pharmacy stock, insurance claims and a bed map. Click straight into the live dashboard below, no sign-in needed &mdash; it's real, and resets itself clean every night.</p>
+        <div class="service-tags">
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WhatsApp Cloud API</span>
+        </div>
+        <div class="project-actions">
+          <a class="btn btn-primary" href="#contact" data-enquiry="Hospital Management">Get this for my hospital</a>
+          <a class="btn btn-secondary" href="#product-workflows" data-workflow-link="hospital">See workflow &amp; dashboard</a>
+          <a class="btn btn-secondary" href="https://np-hospital-web.vercel.app/np" target="_blank" rel="noopener">Book an appointment (demo)</a>
+          <a class="btn btn-secondary" href="https://np-hospital-web.vercel.app/dashboard?demo=np" target="_blank" rel="noopener">Open hospital dashboard</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
       <div class="project-thumb">
         <span class="project-status project-status-live">Live product</span>
         <a href="https://indias-4-wheel.vercel.app/" target="_blank" rel="noopener" aria-label="Open the India's 4 Wheel live demo">
@@ -679,10 +689,42 @@
           <span class="tag">HTML/CSS/JS</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MongoDB Atlas</span><span class="tag">JWT Auth</span>
         </div>
         <div class="project-actions">
-          <a class="btn btn-primary" href="https://indias-4-wheel.vercel.app/" target="_blank" rel="noopener">Explore live demo</a>
+          <a class="btn btn-primary" href="#contact" data-enquiry="India’s 4 Wheel">Get this for my dealership</a>
+          <a class="btn btn-secondary" href="#product-workflows" data-workflow-link="cars">See workflow &amp; dashboard</a>
+          <a class="btn btn-secondary" href="https://indias-4-wheel.vercel.app/" target="_blank" rel="noopener">Explore live demo</a>
           <a class="btn btn-secondary" href="https://indias-4-wheel.vercel.app/sell.html" target="_blank" rel="noopener">Try the car valuation</a>
           <a class="btn btn-secondary" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%27d%20like%20a%20guided%20demo%20of%20the%20India%27s%204%20Wheel%20owner%20dashboard." target="_blank" rel="noopener">Request owner dashboard demo</a>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-workspace" id="product-workflows" aria-labelledby="product-workflows-heading" hidden>
+    <div class="product-workspace-header">
+      <span class="eyebrow">Product walkthroughs</span>
+      <h3 id="product-workflows-heading">See how it works.</h3>
+      <p>Pick a product and run a sample action to see what your team would see.</p>
+    </div>
+    <div class="product-picker" role="group" aria-label="Choose a product dashboard"></div>
+    <div class="product-workspace-grid">
+      <div class="product-walkthrough">
+        <h4 id="product-flow-title"></h4>
+        <ol id="product-flow-steps"></ol>
+        <p id="product-flow-benefit"></p>
+      </div>
+      <div class="product-dashboard">
+        <div class="product-dashboard-head">
+          <div><span class="product-dashboard-kicker">Owner dashboard · Sample data</span><h4 id="product-dashboard-title"></h4></div>
+          <button class="btn btn-primary" type="button" id="product-simulate"></button>
+        </div>
+        <div id="product-metrics" class="product-metrics" aria-label="Sample activity totals"></div>
+        <div class="product-activity-bar">
+          <strong>Activity</strong><label>Status <select id="product-status-filter"></select></label>
+        </div>
+        <div class="product-activity-scroll" role="region" tabindex="0" aria-label="Dashboard activity">
+          <table><thead><tr><th scope="col">Reference</th><th scope="col" id="product-activity-label">Activity</th><th scope="col">Status</th></tr></thead><tbody id="product-activity-rows"></tbody></table>
+        </div>
+        <p id="product-activity-notice" role="status"></p>
       </div>
     </div>
   </div>
@@ -891,12 +933,12 @@
   <div class="section-header reveal">
     <span class="eyebrow">Pricing</span>
     <h2>Transparent packages. No surprises.</h2>
-    <p>Fixed prices for common scopes. Custom work quoted after a 30-min call.</p>
+    <p>Starting prices for websites, lead generation and custom apps. Product setups and standalone services are quoted after a 30-minute call.</p>
   </div>
   <div class="pricing-grid">
 
     <div class="price-card reveal">
-      <span class="price-tier">Starter</span>
+      <h3 class="price-tier">Starter · Website</h3>
       <div><div class="price-amount">₹8,000<small>starting</small></div></div>
       <div class="price-desc">For small shops, restaurants and solo professionals launching their first site.</div>
       <ul class="price-features">
@@ -907,13 +949,14 @@
         <li>Hosted on Vercel (free)</li>
         <li>7 days delivery</li>
       </ul>
-      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Start a Starter →</a>
+      <a class="btn btn-primary" href="#contact" data-enquiry="Starter package">Enquire about Starter</a>
+      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a call →</a>
       <button type="button" class="btn btn-pay" data-pay-amount="8000" data-pay-label="Starter package - full payment">Pay ₹8,000 now</button>
     </div>
 
     <div class="price-card featured reveal delay-1">
       <span class="featured-badge">Most popular</span>
-      <span class="price-tier">Growth</span>
+      <h3 class="price-tier">Growth · Leads &amp; marketing</h3>
       <div><div class="price-amount">₹25,000<small>starting</small></div></div>
       <div class="price-desc">For labs, schools and growing businesses that need a steady flow of enquiries.</div>
       <ul class="price-features">
@@ -924,12 +967,13 @@
         <li>GA4, Pixel &amp; conversion tracking</li>
         <li>2–3 weeks delivery</li>
       </ul>
-      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-primary">Start a Growth →</a>
+      <a class="btn btn-primary" href="#contact" data-enquiry="Growth package">Enquire about Growth</a>
+      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-primary">Book a call →</a>
       <button type="button" class="btn btn-pay" data-pay-amount="25000" data-pay-label="Growth package - full payment">Pay ₹25,000 now</button>
     </div>
 
     <div class="price-card reveal delay-2">
-      <span class="price-tier">Pro</span>
+      <h3 class="price-tier">Pro · Custom app &amp; automation</h3>
       <div><div class="price-amount">₹75,000<small>starting</small></div></div>
       <div class="price-desc">For diagnostic chains, multi-branch businesses and apps that need the full stack.</div>
       <ul class="price-features">
@@ -940,7 +984,8 @@
         <li>Monthly ads &amp; SEO retainer</li>
         <li>4–6 weeks delivery</li>
       </ul>
-      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Discuss Pro →</a>
+      <a class="btn btn-primary" href="#contact" data-enquiry="Pro package">Enquire about Pro</a>
+      <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a call →</a>
       <button type="button" class="btn btn-pay" data-pay-amount="75000" data-pay-label="Pro package - full payment">Pay ₹75,000 now</button>
     </div>
 
@@ -1094,6 +1139,18 @@
             <option>Mobile app</option>
             <option>Google / Meta Ads</option>
             <option>Automation (n8n, Zapier)</option>
+            <optgroup label="Products">
+              <option>WhatsApp Bookings</option>
+              <option>LabBook</option>
+              <option>Dumvaya Kitchen</option>
+              <option>Hospital Management</option>
+              <option>India’s 4 Wheel</option>
+            </optgroup>
+            <optgroup label="Service packages">
+              <option>Starter package</option>
+              <option>Growth package</option>
+              <option>Pro package</option>
+            </optgroup>
             <option>Not sure yet, let us talk</option>
           </select>
         </div>
@@ -1105,7 +1162,7 @@
           Send message →
         </button>
         <div id="form-success" hidden>
-          Thanks! Opening WhatsApp with your message so I get it right away.
+          Your message is ready in WhatsApp. Tap Send there to complete your enquiry.
         </div>
         <p class="form-note">
           Prefer not to use a form? WhatsApp me at <a href="https://wa.me/917729069137" target="_blank" rel="noopener">+91 77290 69137</a>
