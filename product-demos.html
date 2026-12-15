@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#14213D">
+<title>Sample Product Dashboards | UnityWebWorks</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="product-showcase.css">
+<link rel="stylesheet" href="product-editorial.css"><script src="product-showcase.js" defer></script>
+</head><body class="unity-editorial products-page"><header class="ue-header"><div class="ue-wrap ue-header-inner">
+  <a href="index.html" class="ue-brand" aria-label="UnityWebWorks home"><img src="images/logo.png" width="200" height="38" alt="UnityWebWorks"></a>
+  <div class="ue-nav" role="navigation" aria-label="Site"><a href="products.html" aria-current="page">Products</a><a href="products.html#pricing">Pricing</a><a href="blog.html">Blog</a></div>
+  <a class="ue-button ue-outline ue-contact" href="index.html#contact">Contact ↗</a>
+</div></header>
+<main>  <section id="product-workflows" class="uw-workbench-block" aria-labelledby="product-workflows-heading">
+    <div class="uw-wrap">
+      <div class="uw-section-header"><p class="uw-kicker">Interactive demos</p><h1 id="product-workflows-heading">From customer action to your dashboard.</h1><p>Choose a product, play its workflow, then try adding a sample record.</p></div>
+      <noscript><p>Enable JavaScript to try the sample dashboards. The live demo links are available on each product card.</p></noscript>
+      <div class="uw-studio" id="product-studio" hidden>
+        <div class="product-picker" role="group" aria-label="Choose a product dashboard"></div>
+        <div class="uw-studio-grid">
+          <div class="uw-walkthrough">
+            <p class="uw-kicker">How it works</p><h3 id="product-flow-title"></h3>
+            <ol id="product-flow-steps" class="uw-steps"></ol>
+            <button class="uw-button uw-button-outline" id="product-play" type="button">Play workflow</button>
+            <p class="uw-benefit" id="product-flow-benefit"></p>
+          </div>
+          <div class="uw-dashboard">
+            <div class="uw-dash-top"><div><p class="uw-kicker">Owner view · Sample data</p><h3 id="product-dashboard-title"></h3></div><button class="uw-button uw-button-primary" type="button" id="product-simulate"></button></div>
+            <div id="product-metrics" class="uw-dash-metrics" aria-label="Sample activity totals"></div>
+            <div class="uw-dash-signal"><span id="product-dash-signal-label"></span><div id="product-dash-signal-bars" aria-hidden="true"></div></div>
+            <div class="uw-dash-controls"><strong>Activity</strong><label>Status <select id="product-status-filter"></select></label></div>
+            <div class="uw-table-wrap" role="region" tabindex="0" aria-label="Dashboard activity"><table><thead><tr><th scope="col">Reference</th><th scope="col" id="product-activity-label">Activity</th><th scope="col">Status</th><th scope="col">Next action</th></tr></thead><tbody id="product-activity-rows"></tbody></table></div>
+            <p id="product-activity-notice" class="uw-dashboard-notice" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<footer class="ue-footer"><div class="ue-wrap">
+  <a href="index.html">UnityWebWorks</a>
+  <div><a href="products.html">Products</a><a href="blog.html">Blog</a><a href="privacy.html">Privacy</a></div>
+</div></footer>
+</body></html>
