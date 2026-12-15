@@ -1811,8 +1811,8 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 .client-pause { position: absolute; top: 12px; left: 12px; z-index: 2; min-height: 28px; padding: 4px 12px; border-radius: 100px; border: 1px solid rgba(255,255,255,.35); background: transparent; color: var(--white); font: 600 .72rem 'Poppins', sans-serif; cursor: pointer; }
 .client-pause:hover, .client-pause:focus-visible { background: var(--white); color: var(--navy); }
 .client-ads { display: grid; align-items: center; min-width: 0; }
-.client-ad { grid-area: 1 / 1; min-width: 0; display: grid; gap: 14px; opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
-.client-ad.is-on { opacity: 1; transform: none; transition: opacity .9s ease .4s, transform .9s ease .4s; }
+.client-ad { grid-area: 1 / 1; min-width: 0; display: grid; gap: 14px; opacity: 0; transform: translateY(12px); transition: opacity .2s ease, transform .2s ease; }
+.client-ad.is-on { opacity: 1; transform: none; transition: opacity .3s ease .15s, transform .3s ease .15s; }
 .client-search { display: flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 100px; background: var(--white); color: var(--navy); font-size: .98rem; }
 .client-search svg { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--orange); stroke-width: 2.2; stroke-linecap: round; }
 .client-result { padding: 18px 20px; border-radius: 14px; background: var(--white); }
@@ -1827,3 +1827,10 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
   .project-featured .client-screen img { animation: none; transform: none !important; }
   .client-ad, .client-ad.is-on { transition: none; transform: none; }
 }
+.client-badge { position: relative; padding: 10px 20px; border-radius: 100px; background: var(--orange); color: var(--navy); font-size: .95rem; letter-spacing: .12em; box-shadow: 0 0 22px rgba(255,106,31,.45); }
+.client-badge::before { width: 9px; height: 9px; border-radius: 50%; background: var(--navy); }
+.client-badge::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: 0 0 26px 6px rgba(255,106,31,.6); opacity: .15; pointer-events: none; animation: client-glow 2.4s ease-in-out infinite alternate; }
+@keyframes client-glow { to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .client-badge::after { animation: none; opacity: .5; } }
+#testimonials { overflow: visible; contain: none; content-visibility: visible; }
+#testimonials .section-header { overflow: visible; }
