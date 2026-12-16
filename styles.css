@@ -1,10 +1,5 @@
 /* Layout: single-column scroll, generous side gutters, hero → services → process → about → pricing → faq → contact → footer. Scroll-triggered reveal animations throughout. */
 
-.visually-hidden {
-  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-}
-
 :root {
   /* UWW brand kit v1.0 */
   --navy: #14213D;
