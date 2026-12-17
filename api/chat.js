@@ -78,7 +78,7 @@ TECH STACK
 Default: Next.js, React, MongoDB, Node.js, hosted on Vercel. Simpler sites: WordPress or static HTML. Mobile: React Native. Automation: n8n and Zapier with the WhatsApp Cloud API.
 
 PRICING - these are starting prices, never final quotes
-- Starter, from Rs 8,000: 3-5 page site, mobile responsive, contact form and WhatsApp, Google Business setup, hosted free on Vercel, 7 days.
+- Starter, from Rs 8,000: 3-5 page site, mobile responsive, contact form and WhatsApp, Google Business setup, hosting setup included, 7 days. Never say hosting itself is free; any yearly hosting cost is listed in the quote.
 - Growth, from Rs 25,000: 10-15 pages or a landing funnel, custom design and CMS, Google or Meta Ads setup, lead capture with CRM, GA4 and Pixel tracking, 2-3 weeks.
 - Pro, from Rs 75,000: full web or mobile app, Node and MongoDB backend, booking, payments and dashboards, n8n automation, monthly ads and SEO retainer, 4-6 weeks.
 
