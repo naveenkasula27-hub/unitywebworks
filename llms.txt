@@ -15,7 +15,7 @@ Key facts:
 - [Online stores](https://www.unitywebworks.com/service-ecommerce.html): e-commerce storefronts with secure checkout
 - [Mobile apps](https://www.unitywebworks.com/service-mobile-apps.html): React Native apps for Android and iOS
 - [SEO & Google Business / Ads](https://www.unitywebworks.com/service-marketing-seo.html): Google & Meta ads, technical and on-page SEO
-- [AI & automation](https://www.unitywebworks.com/service-ai-automation.html): n8n workflows, WhatsApp booking engines
+- [AI & automation](https://www.unitywebworks.com/service-ai-automation.html): WhatsApp automation for clinics, restaurants, salons, schools, real estate, coaching centres and shops, with CRM and n8n
 - [UI/UX design](https://www.unitywebworks.com/service-ui-ux.html): Figma wireframes and prototypes
 
 ## Policies
