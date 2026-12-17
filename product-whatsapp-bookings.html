@@ -211,6 +211,107 @@
 .db-rows li>em,.db-rows li>.db-act{grid-column:2}
 .db-grid{grid-template-columns:repeat(3,1fr)}
 }
+/* backgrounds */
+.pw-hero{position:relative;overflow:hidden;isolation:isolate}
+.pw-hero::before{content:"";position:absolute;inset:0;z-index:-2;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1.4px);background-size:22px 22px;-webkit-mask-image:linear-gradient(115deg,transparent 15%,#000 70%);mask-image:linear-gradient(115deg,transparent 15%,#000 70%)}
+.pw-glow{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.5;pointer-events:none}
+.pw-glow.g1{width:420px;height:420px;right:-80px;top:-120px;background:#FF6A1F;opacity:.35;animation:pwDrift 14s ease-in-out infinite alternate}
+.pw-glow.g2{width:320px;height:320px;right:30%;bottom:-200px;background:#FFA55C;opacity:.22;animation:pwDrift 18s ease-in-out infinite alternate-reverse}
+.pw-ring{position:absolute;z-index:-1;right:6%;top:50%;width:520px;height:520px;margin-top:-260px;border-radius:50%;border:1px dashed rgba(255,165,92,.25);animation:pwSpin 60s linear infinite}
+.pw-ring::after{content:"";position:absolute;inset:70px;border-radius:50%;border:1px solid rgba(255,255,255,.07)}
+.pw-alt{background:linear-gradient(#fff0,#fff0),#F7F7F5;background-image:linear-gradient(rgba(20,33,61,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,.05) 1px,transparent 1px);background-size:40px 40px;padding-block:clamp(48px,7vw,88px)!important;border-block:1px solid var(--ue-line)}
+.pw-alt+.pw-sec{padding-top:clamp(48px,7vw,88px)}
+.pw-dark{background:var(--ue-navy);color:#fff;padding-block:clamp(48px,7vw,88px)!important;position:relative;overflow:hidden}
+.pw-dark::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(255,106,31,.28),transparent 45%),radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.4px);background-size:auto,22px 22px;pointer-events:none}
+.pw-dark .ue-wrap{position:relative}
+.pw-dark+.pw-sec{padding-top:clamp(48px,7vw,88px)}
+.pw-dark .pw-head h2{color:#fff}
+.pw-dark .ue-kicker{color:var(--ue-amber)}
+.pw-dark .pw-flow b{color:#fff}
+.pw-dark .pw-flow small{color:rgba(255,255,255,.7)}
+.pw-dark .pw-ic{background:rgba(255,255,255,.08);border:1px solid rgba(255,165,92,.4);box-shadow:0 0 0 6px rgba(255,106,31,.08)}
+/* hero motion */
+.pw-form{animation:pwFloat 6s ease-in-out infinite}
+.pw-slots i.on{animation:pwPick 3s ease-in-out infinite}
+.pw-btn{position:relative;overflow:hidden}
+.pw-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-100%);animation:pwShine 3.2s ease-in-out infinite 1s}
+.pw-bubble{animation:pwPop .6s cubic-bezier(.2,.9,.3,1.3) both 1.2s}
+.pw-typing{display:flex;gap:4px;background:var(--ue-pale);border-radius:12px;padding:10px 12px;width:max-content;max-height:40px;overflow:hidden;animation:pwHide .25s ease forwards 2.4s}
+.pw-typing i{width:7px;height:7px;border-radius:50%;background:var(--ue-navy);opacity:.4;animation:pwDot 1s infinite}
+.pw-typing i:nth-child(2){animation-delay:.15s}.pw-typing i:nth-child(3){animation-delay:.3s}
+.pw-msg{animation:pwShow .4s ease both 2.6s}
+.pw-bubble small b{color:#2a9d63}
+.pw-chip{position:absolute;z-index:2;display:flex;gap:7px;align-items:center;background:rgba(255,255,255,.96);color:var(--ue-navy);border-radius:30px;padding:7px 13px 7px 8px;font-size:.76rem;font-weight:700;box-shadow:0 14px 30px -12px rgba(0,0,0,.55);animation:pwFloat 5s ease-in-out infinite}
+.pw-chip span{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--ue-orange);font-size:.7rem}
+.pw-chip.c1{right:-6px;top:30px;animation-delay:-1.5s}
+.pw-chip.c2{left:-22px;bottom:70px;animation-delay:-3s}
+.pw-chip.c2 span{background:var(--ue-amber)}
+/* flow motion */
+.pw-flow li:not(:last-child)::after{border-top:0;height:2px;background:repeating-linear-gradient(90deg,var(--ue-orange) 0 8px,transparent 8px 14px);background-size:28px 2px;animation:pwDash 1s linear infinite}
+.pw-flow li .pw-ic{animation:pwBeat 5s ease-in-out infinite}
+.pw-flow li:nth-child(2) .pw-ic{animation-delay:1s}.pw-flow li:nth-child(3) .pw-ic{animation-delay:2s}.pw-flow li:nth-child(4) .pw-ic{animation-delay:3s}.pw-flow li:nth-child(5) .pw-ic{animation-delay:4s}
+/* dashboard motion */
+.db-grid i{animation:pwFill .5s ease both}
+.pw-js .db-grid i{animation-play-state:paused}
+.pw-js .db.in .db-grid i{animation-play-state:running}
+.db-rows li:nth-child(3){background:linear-gradient(90deg,rgba(255,228,209,.7),transparent);border-radius:8px;padding-inline:6px}
+.db-live{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700;color:#2a7a52;margin-left:10px}
+.db-live::before{content:"";width:8px;height:8px;border-radius:50%;background:#2fb36d;box-shadow:0 0 0 0 rgba(47,179,109,.6);animation:pwPing 1.8s infinite}
+/* cards */
+.pw-cards{counter-reset:f}
+.pw-card{position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.pw-card::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--ue-orange),var(--ue-amber));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.pw-card::after{counter-increment:f;content:"0" counter(f);position:absolute;right:18px;top:12px;font:700 2.4rem/1 Poppins,sans-serif;color:rgba(20,33,61,.06)}
+.pw-card:hover{transform:translateY(-6px);box-shadow:0 22px 40px -24px rgba(20,33,61,.45);border-color:transparent}
+.pw-card:hover::before{transform:scaleX(1)}
+.pw-tile{transition:transform .3s,background .3s,color .3s}
+.pw-card:hover .pw-tile{transform:rotate(-8deg) scale(1.08);background:var(--ue-navy);color:var(--ue-amber)}
+.pw-who div{transition:background .25s,transform .25s,border-color .25s}
+.pw-who div svg,.pw-who b,.pw-who small{transition:color .25s}
+.pw-who div:hover{background:var(--ue-navy);border-color:var(--ue-navy);transform:translateY(-3px)}
+.pw-who div:hover b{color:#fff}.pw-who div:hover small{color:rgba(255,255,255,.75)}.pw-who div:hover svg{color:var(--ue-amber)}
+.pw-steps li{position:relative;transition:transform .25s,box-shadow .25s}
+.pw-steps li:hover{transform:translateY(-4px);box-shadow:0 18px 36px -24px rgba(20,33,61,.45)}
+.pw-cmp>div{position:relative;overflow:hidden}
+.pw-cmp>div.good::after{content:"";position:absolute;width:220px;height:220px;right:-70px;bottom:-90px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,31,.45),transparent 70%)}
+.pw-price>div{transition:transform .25s,box-shadow .25s}
+.pw-price>div:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(20,33,61,.45)}
+.pw-price>div.feat{position:relative;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(120deg,var(--ue-orange),var(--ue-amber),var(--ue-orange)) border-box;border:2px solid transparent;background-size:100% 100%,200% 200%;animation:pwBorder 6s linear infinite}
+.pw-band{position:relative;overflow:hidden;isolation:isolate}
+.pw-band::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle at 90% 10%,rgba(255,106,31,.4),transparent 40%),radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.4px);background-size:auto,20px 20px}
+.pw-faq details{transition:background .2s}
+.pw-faq summary{list-style:none;display:flex;justify-content:space-between;gap:16px}
+.pw-faq summary::-webkit-details-marker{display:none}
+.pw-faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;background:var(--ue-pale);display:grid;place-items:center;transition:transform .25s}
+.pw-faq details[open] summary::after{transform:rotate(45deg);background:var(--ue-orange)}
+/* scroll reveal: only when JS runs */
+.pw-js .pw-rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:calc(var(--i,0) * 90ms)}
+.pw-js .pw-rv.in{opacity:1;transform:none}
+@keyframes pwDrift{to{transform:translate(-60px,50px) scale(1.15)}}
+@keyframes pwSpin{to{transform:rotate(360deg)}}
+@keyframes pwFloat{50%{transform:translateY(-10px)}}
+@keyframes pwPick{0%,100%{box-shadow:0 0 0 0 rgba(255,106,31,.0)}50%{box-shadow:0 0 0 5px rgba(255,106,31,.35)}}
+@keyframes pwShine{0%{transform:translateX(-100%)}40%,100%{transform:translateX(100%)}}
+@keyframes pwPop{from{opacity:0;transform:translateY(20px) scale(.9)}}
+@keyframes pwDot{50%{opacity:1;transform:translateY(-3px)}}
+@keyframes pwHide{to{max-height:0;padding-block:0;opacity:0}}
+@keyframes pwShow{from{opacity:0;transform:translateY(6px)}}
+@keyframes pwDash{to{background-position:28px 0}}
+@keyframes pwBeat{0%,18%,100%{transform:scale(1)}9%{transform:scale(1.12);box-shadow:0 0 0 10px rgba(255,106,31,.15)}}
+@keyframes pwFill{from{opacity:0;transform:scale(.6)}}
+@keyframes pwPing{70%{box-shadow:0 0 0 8px rgba(47,179,109,0)}100%{box-shadow:0 0 0 0 rgba(47,179,109,0)}}
+@keyframes pwBorder{to{background-position:0 0,200% 0}}
+@media(max-width:700px){
+.pw-ring,.pw-chip{display:none}
+.pw-form{animation:none}
+.pw-flow li:not(:last-child)::after{height:calc(100% - 38px);width:2px;background:repeating-linear-gradient(180deg,var(--ue-orange) 0 8px,transparent 8px 14px);background-size:2px 28px;animation:pwDashV 1s linear infinite}
+@keyframes pwDashV{to{background-position:0 28px}}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important}
+.pw-typing{display:none}
+.pw-js .pw-rv{opacity:1;transform:none}
+}
 </style>
 </head>
 <body class="unity-editorial">
@@ -221,7 +322,7 @@
   <a class="ue-button ue-outline ue-contact" href="index.html#contact">Contact ↗</a>
 </div></header>
 <main id="main-content">
-<section class="pw-hero"><div class="ue-wrap pw-hero-grid">
+<section class="pw-hero"><span class="pw-glow g1" aria-hidden="true"></span><span class="pw-glow g2" aria-hidden="true"></span><span class="pw-ring" aria-hidden="true"></span><div class="ue-wrap pw-hero-grid">
   <div>
     <p class="ue-kicker">For any business that takes appointments</p>
     <h1>WhatsApp Appointment Booking Software</h1>
@@ -235,7 +336,9 @@
       <div class="pw-field">WhatsApp number<span>+91 98xxx xxxxx</span></div>
       <div class="pw-field">Saturday<div class="pw-slots"><i class="full">10:00</i><i class="on">10:30</i><i>11:00</i><i class="full">11:30</i><i>12:00</i><i>12:30</i></div></div>
       <div class="pw-btn">Book now</div></div>
-    <div class="pw-bubble"><header><span>G</span><b>Glow Studio</b></header><p>Hi Priya, your booking is confirmed for Saturday at 10:30 am. Reply here if you need to change it.</p><small>10:02 am</small></div>
+    <div class="pw-chip c1" aria-hidden="true"><span>✓</span>Booking confirmed</div>
+    <div class="pw-chip c2" aria-hidden="true"><span>🔔</span>Reminder sent</div>
+    <div class="pw-bubble"><header><span>G</span><b>Glow Studio</b></header><div class="pw-typing" aria-hidden="true"><i></i><i></i><i></i></div><p class="pw-msg">Hi Priya, your booking is confirmed for Saturday at 10:30 am. Reply here if you need to change it.</p><small>10:02 am <b>✓✓</b></small></div>
   </div>
 </div></section>
 
@@ -247,7 +350,7 @@
 <div class="good"><h3>With WhatsApp Bookings</h3><ul><li>Customers book at any time from one link</li><li>Only free times are shown</li><li>Each slot takes only the number of bookings you allow</li><li>A WhatsApp confirmation, and a reminder before the visit</li></ul></div></div>
 </div></section>
 
-<section class="pw-sec"><div class="ue-wrap">
+<section class="pw-sec pw-dark"><div class="ue-wrap">
 <div class="pw-head"><p class="ue-kicker">How it works</p><h2>From link to confirmed booking</h2></div>
 <ol class="pw-flow"><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></span><b>Customer opens your link</b><small>From WhatsApp, Instagram or a QR code</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>Picks a free time</b><small>Full slots are not shown</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Gets a WhatsApp confirmation</b><small>Within seconds, with an email copy</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></span><b>You get an email alert</b><small>The booking is on your dashboard</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><b>Reminder before the visit</b><small>Sent from your dashboard</small></li></ol>
 </div></section>
@@ -255,7 +358,7 @@
 <section class="pw-sec"><div class="ue-wrap">
 <div class="pw-head"><p class="ue-kicker">Owner dashboard</p><h2>Run your whole day from one screen</h2><p>See who is coming, which slots are full and which cancellations need your answer.</p></div>
 <div class="db"><div class="db-side"><strong>Glow Studio</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Today</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg>Cancellations</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opening hours</span></div><div class="db-main">
-<div class="db-head"><b>Today, Saturday</b><small>Example with sample data</small></div>
+<div class="db-head"><b>Today, Saturday<span class="db-live">Live</span></b><small>Example with sample data</small></div>
 <div class="db-stats"><div class="db-stat"><small>Bookings today</small><b>14</b></div><div class="db-stat"><small>Confirmed on WhatsApp</small><b>14</b></div><div class="db-stat"><small>Cancel requests</small><b>1</b></div><div class="db-stat"><small>Free slots left</small><b>5</b></div></div>
 <div class="db-cols"><div class="db-box"><h4>Upcoming</h4><ul class="db-rows"><li><time>10:00</time><span><b>Priya N.</b><small>Haircut, with Ravi</small></span><em>Confirmed</em></li><li><time>11:30</time><span><b>Kiran P.</b><small>Consultation</small></span><em class="warn">Reminder due</em></li><li><time>12:00</time><span><b>Sana M.</b><small>Asked to cancel</small></span><span class="db-act"><span>Approve</span><span>Reject</span></span></li><li><time>4:30</time><span><b>Arjun R.</b><small>Facial, with Priya</small></span><em>Confirmed</em></li></ul></div>
 <div class="db-box"><h4>Slots today</h4><div class="db-grid" aria-hidden="true"><i class="f">9:00</i><i class="f">9:30</i><i class="f">10:00</i><i class="">10:30</i><i class="h">11:00</i><i class="f">11:30</i><i class="">12:00</i><i class="">12:30</i><i class="h">4:00</i><i class="f">4:30</i><i class="">5:00</i><i class="">5:30</i></div><div class="db-key"><span style="--k:#14213D">Full</span><span style="--k:#FFE4D1">Filling</span><span style="--k:#fff;outline:1px solid #ccd">Free</span></div></div></div>
@@ -268,7 +371,7 @@
 <div class="pw-cards"><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></span><h3>Your own booking page</h3><p>Customers open one link, enter their name and WhatsApp number, and pick a time. No app or account for them.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Instant WhatsApp confirmation</h3><p>The customer gets a WhatsApp message with the booking time, plus an email copy if they share an address.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><h3>Reminders</h3><p>Send a reminder before the visit with one click from your dashboard, so fewer people forget.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span><h3>Cancellation approval</h3><p>Customers can ask to cancel. Nothing changes until you approve or reject it, and they hear back on WhatsApp.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Your hours and slot rules</h3><p>Set opening and closing times, slot length from 15 to 60 minutes, and how many bookings each slot can take.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-4 13-4 14 0M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2 .5 3.500 2 4 5"/></svg></span><h3>Choose who to book with</h3><p>Customers can pick a staff member, so each person gets their own appointments.</p></div></div>
 </div></section>
 
-<section class="pw-sec"><div class="ue-wrap">
+<section class="pw-sec pw-alt"><div class="ue-wrap">
 <div class="pw-head"><p class="ue-kicker">Who it is for</p><h2>Built for any business that books a time slot</h2></div>
 <div class="pw-who"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/></svg><span><b>Salons and spas</b><small>Haircuts, facials, bridal trials</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span><b>Clinics</b><small>Doctor and therapy visits</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg><span><b>Consultants</b><small>Calls and meetings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 3c-2 1-3 4-3 8h3v10"/></svg><span><b>Restaurants</b><small>Table bookings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5l-9 9-3-3 9-9a4 4 0 0 1-2-2z"/></svg><span><b>Repair centres</b><small>Drop-off and service times</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><span><b>Real estate</b><small>Property viewings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg><span><b>Coaching centres</b><small>Demo classes</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg><span><b>Gyms and studios</b><small>Trial sessions and classes</small></span></div></div>
 </div></section>
@@ -293,6 +396,20 @@
 <div class="pw-band"><div><h2>Book a test appointment</h2><p>Open the demo, pick a time and see how it works for your customers.</p></div><div class="ue-actions"><a class="ue-button ue-primary" href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener">Try the live demo ↗</a><a class="ue-button ue-outline" href="blog-whatsapp-bookings.html">Read the setup guide</a></div></div>
 <p style="margin-top:22px">Need more than bookings? See <a href="service-ai-automation.html">WhatsApp automation for businesses in Hyderabad</a> or <a href="products.html">all products</a>.</p>
 </div></section>
+<script>
+(function(){
+var d=document,h=d.documentElement;
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+h.classList.add('pw-js');
+var groups=['.pw-head','.pw-cmp>div','.pw-flow li','.db','.pw-card','.pw-who>div','.pw-steps li','.pw-price>div','.pw-faq details','.pw-band'];
+groups.forEach(function(s){d.querySelectorAll(s).forEach(function(e,i){e.classList.add('pw-rv');e.style.setProperty('--i',i%4);});});
+d.querySelectorAll('.db-grid i').forEach(function(e,i){e.style.animationDelay=(i*60)+'ms';});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');io.unobserve(t);
+if(t.classList.contains('db')){t.querySelectorAll('.db-stat b').forEach(function(b){var n=+b.textContent,k=0,st=setInterval(function(){k++;b.textContent=Math.round(n*k/20);if(k>=20)clearInterval(st);},40);});}
+});},{threshold:.15});
+d.querySelectorAll('.pw-rv').forEach(function(e){io.observe(e);});
+})();
+</script>
 </main>
 <footer class="ue-footer"><div class="ue-wrap">
   <a href="index.html">UnityWebWorks</a>
