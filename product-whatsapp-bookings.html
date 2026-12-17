@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#14213D">
 <title>WhatsApp Appointment Booking Software | UnityWebWorks</title>
-<meta name="description" content="Give customers a link to choose a time. Your team gets a shared schedule and customers get a WhatsApp confirmation they can refer back to.">
+<meta name="description" content="WhatsApp appointment booking software for salons, clinics and consultants. Customers book from one link and get a WhatsApp confirmation. Try the demo.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UnityWebWorks">
 <meta property="og:title" content="WhatsApp Appointment Booking Software | UnityWebWorks">
-<meta property="og:description" content="Give customers a link to choose a time. Your team gets a shared schedule and customers get a WhatsApp confirmation they can refer back to.">
+<meta property="og:description" content="WhatsApp appointment booking software for salons, clinics and consultants. Customers book from one link and get a WhatsApp confirmation. Try the demo.">
 <meta property="og:url" content="https://www.unitywebworks.com/product-whatsapp-bookings.html">
 <meta property="og:image" content="https://www.unitywebworks.com/general-booking-preview.jpg">
 <link rel="canonical" href="https://www.unitywebworks.com/product-whatsapp-bookings.html">
@@ -20,6 +20,198 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600;700&amp;display=swap"></noscript>
 <link rel="stylesheet" href="product-editorial.css">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WhatsApp Bookings",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web browser",
+    "url": "https://www.unitywebworks.com/product-whatsapp-bookings.html",
+    "description": "WhatsApp appointment booking software for salons, clinics and consultants. Customers book from one link and get a WhatsApp confirmation. Try the demo.",
+    "creator": {
+      "@type": "Organization",
+      "name": "UnityWebWorks",
+      "url": "https://www.unitywebworks.com"
+    },
+    "featureList": [
+      "Online booking page",
+      "WhatsApp booking confirmation",
+      "Email copy and owner email alerts",
+      "Reminders from the dashboard",
+      "Cancellation approval",
+      "Slot length and bookings per slot",
+      "Staff selection"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.unitywebworks.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Products",
+        "item": "https://www.unitywebworks.com/products.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "WhatsApp Bookings",
+        "item": "https://www.unitywebworks.com/product-whatsapp-bookings.html"
+      }
+    ]
+  }
+]
+</script>
+<style>
+.pw-sec{padding-block:clamp(48px,7vw,88px)}
+.pw-sec+.pw-sec{padding-top:0}
+.pw-head{max-width:660px;margin-bottom:32px}
+.pw-head h2{margin:0;font:700 clamp(1.7rem,3.2vw,2.4rem)/1.15 Poppins,sans-serif;color:var(--ue-navy)}
+.pw-head p:not(.ue-kicker){margin:12px 0 0;color:var(--ue-muted)}
+.pw-hero{background:var(--ue-navy);color:#fff}
+.pw-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.pw-hero h1{color:#fff;margin:0 0 16px;font:700 clamp(2.1rem,4.6vw,3.4rem)/1.08 Poppins,sans-serif}
+.pw-hero .ue-kicker{color:var(--ue-amber)}
+.pw-hero p.pw-lead{color:rgba(255,255,255,.82);font-size:1.08rem;line-height:1.65;margin:0 0 26px;max-width:560px}
+.pw-hero .ue-outline,.pw-hero .ue-outline:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+.pw-hero .ue-outline:hover{background:rgba(255,255,255,.08)}
+.pw-hero .ue-primary{color:var(--ue-navy)}
+.pw-stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15)}
+.pw-stats b{display:block;font:700 1.7rem/1.2 Poppins,sans-serif;color:var(--ue-amber)}
+.pw-stats small{color:rgba(255,255,255,.75);font-size:.85rem}
+.pw-visual{position:relative;min-height:500px}
+.pw-form{position:absolute;left:0;top:0;width:70%;background:#fff;color:var(--ue-navy);border-radius:18px;padding:20px;box-shadow:0 28px 60px -24px rgba(0,0,0,.6)}
+.pw-form h3{margin:0 0 4px;font:700 1rem Poppins,sans-serif}
+.pw-form>small{color:var(--ue-muted);font-size:.78rem}
+.pw-field{margin-top:12px;font-size:.78rem;font-weight:700}
+.pw-field span{display:block;margin-top:5px;background:var(--ue-cloud);border:1px solid var(--ue-line);border-radius:8px;padding:8px 10px;font-weight:400}
+.pw-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:6px}
+.pw-slots i{font-style:normal;text-align:center;border:1px solid var(--ue-line);border-radius:8px;padding:7px 0;font-weight:400}
+.pw-slots i.on{background:var(--ue-navy);color:#fff;border-color:var(--ue-navy)}
+.pw-slots i.full{color:#9aa1ad;text-decoration:line-through}
+.pw-btn{margin-top:14px;background:var(--ue-orange);color:var(--ue-navy);text-align:center;border-radius:9px;padding:10px;font-weight:700;font-size:.85rem}
+.pw-bubble{position:absolute;right:0;bottom:0;width:60%;background:#fff;border-radius:16px;padding:14px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6);color:var(--ue-navy)}
+.pw-bubble header{display:flex;gap:9px;align-items:center;font-size:.8rem;margin-bottom:10px}
+.pw-bubble header span{width:28px;height:28px;border-radius:50%;background:var(--ue-orange);display:grid;place-items:center;font-weight:700}
+.pw-bubble p{margin:0;background:var(--ue-pale);border-radius:12px 12px 4px 12px;padding:10px 12px;font-size:.84rem;line-height:1.45}
+.pw-bubble small{display:block;text-align:right;color:var(--ue-muted);font-size:.7rem;margin-top:5px}
+.pw-cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pw-cmp>div{border-radius:18px;padding:26px;border:1px solid var(--ue-line);background:#fff}
+.pw-cmp>div.good{background:var(--ue-navy);color:#fff;border-color:var(--ue-navy)}
+.pw-cmp h3{margin:0 0 14px;font:700 1.1rem Poppins,sans-serif}
+.pw-cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pw-cmp li{display:flex;gap:10px;line-height:1.45}
+.pw-cmp li::before{content:"\2715";color:#b4532a;font-weight:700;flex:none}
+.pw-cmp .good li::before{content:"\2713";color:var(--ue-amber)}
+.pw-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.pw-flow li{position:relative;text-align:center}
+.pw-flow b,.pw-flow small{display:block}
+.pw-flow b{color:var(--ue-navy);font-size:.95rem;line-height:1.35}
+.pw-flow small{color:var(--ue-muted);margin-top:6px;font-size:.85rem}
+.pw-flow li:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 40px);width:calc(100% - 64px);border-top:2px dashed var(--ue-orange)}
+.pw-ic{width:64px;height:64px;margin:0 auto 14px;border-radius:18px;background:var(--ue-navy);color:var(--ue-amber);display:grid;place-items:center}
+.pw-ic svg{width:28px}
+.db{display:grid;grid-template-columns:170px minmax(0,1fr);border:1px solid var(--ue-line);border-radius:20px;overflow:hidden;background:var(--ue-cloud);color:var(--ue-navy);box-shadow:0 30px 60px -36px rgba(20,33,61,.45)}
+.db-side{background:var(--ue-navy);color:#d5dae5;padding:20px 12px;display:flex;flex-direction:column;gap:6px;font-size:.85rem}
+.db-side strong{color:#fff;font:600 .92rem/1.3 Poppins,sans-serif;margin:0 8px 14px}
+.db-side span{display:flex;gap:9px;align-items:center;padding:9px 8px;border-radius:9px}
+.db-side svg{width:17px;flex:none}
+.db-side .on{background:var(--ue-orange);color:var(--ue-navy);font-weight:700}
+.db-main{padding:22px;min-width:0}
+.db-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.db-head b{font:600 1.1rem Poppins,sans-serif}
+.db-head small{color:var(--ue-muted);font-size:.78rem}
+.db-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.db-stat,.db-box{background:#fff;border:1px solid var(--ue-line);border-radius:13px;padding:14px}
+.db-stat small{display:block;color:var(--ue-muted);font-size:.78rem;line-height:1.3}
+.db-stat b{font:700 1.6rem/1.3 Poppins,sans-serif}
+.db-cols{display:grid;grid-template-columns:1.5fr 1fr;gap:12px}
+.db-box h4{margin:0 0 8px;font:600 .9rem Poppins,sans-serif}
+.db-rows{list-style:none;margin:0;padding:0}
+.db-rows li{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #eef0f3}
+.db-rows time{font-weight:700;font-size:.84rem}
+.db-rows b,.db-rows small{display:block;font-size:.84rem;line-height:1.35}
+.db-rows small{color:var(--ue-muted);font-size:.76rem}
+.db-rows em{font-style:normal;font-weight:700;font-size:.72rem;white-space:nowrap;background:#e8ebf1;border-radius:20px;padding:4px 9px}
+.db-rows em.warn{background:var(--ue-pale)}
+.db-act{display:flex;gap:6px}
+.db-act span{font-size:.72rem;font-weight:700;border-radius:7px;padding:5px 8px;border:1px solid var(--ue-line)}
+.db-act span:first-child{background:var(--ue-navy);color:#fff;border-color:var(--ue-navy)}
+.db-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.db-grid i{font-style:normal;font-size:.74rem;text-align:center;border-radius:8px;padding:8px 0;background:#fff;border:1px solid var(--ue-line)}
+.db-grid i.f{background:var(--ue-navy);color:#fff;border-color:var(--ue-navy)}
+.db-grid i.h{background:var(--ue-pale);border-color:var(--ue-pale)}
+.db-key{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font-size:.72rem;color:var(--ue-muted)}
+.db-key span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:5px;background:var(--k)}
+.pw-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pw-card{background:#fff;border:1px solid var(--ue-line);border-radius:16px;padding:22px}
+.pw-card h3{margin:14px 0 6px;font:600 1.02rem Poppins,sans-serif;color:var(--ue-navy)}
+.pw-card p{margin:0;color:var(--ue-muted);font-size:.93rem;line-height:1.55}
+.pw-tile{width:44px;height:44px;border-radius:12px;background:var(--ue-pale);color:var(--ue-navy);display:grid;place-items:center}
+.pw-tile svg{width:22px}
+.pw-who{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.pw-who div{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--ue-line);border-radius:14px;padding:16px}
+.pw-who svg{width:24px;flex:none;color:var(--ue-orange)}
+.pw-who b{display:block;color:var(--ue-navy);font-size:.92rem}
+.pw-who small{color:var(--ue-muted);font-size:.8rem;line-height:1.35}
+.pw-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.pw-steps li{background:#fff;border:1px solid var(--ue-line);border-radius:16px;padding:22px}
+.pw-steps li::before{counter-increment:s;content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--ue-orange);color:var(--ue-navy);display:grid;place-items:center;font-weight:700;margin-bottom:14px}
+.pw-steps h3{margin:0 0 6px;font:600 1rem Poppins,sans-serif}
+.pw-steps p{margin:0;color:var(--ue-muted);font-size:.92rem;line-height:1.55}
+.pw-price{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pw-price>div{background:#fff;border:1px solid var(--ue-line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.pw-price>div.feat{border:2px solid var(--ue-orange)}
+.pw-price small{color:var(--ue-muted);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}
+.pw-price h3{margin:0;font:700 1.5rem Poppins,sans-serif}
+.pw-price p{margin:0;color:var(--ue-muted)}
+.pw-price ul{margin:4px 0 8px;padding-left:20px;line-height:1.7}
+.pw-price .ue-button{align-self:flex-start;margin-top:auto}
+.pw-faq details{border-bottom:1px solid var(--ue-line);padding:18px 0}
+.pw-faq summary{cursor:pointer;font:600 1rem Poppins,sans-serif;color:var(--ue-navy)}
+.pw-faq details p{margin:10px 0 0;color:var(--ue-muted);line-height:1.6}
+.pw-band{background:var(--ue-navy);color:#fff;border-radius:24px;padding:clamp(28px,5vw,52px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.pw-band h2{margin:0 0 8px;color:#fff;font:700 1.7rem Poppins,sans-serif}
+.pw-band p{margin:0;color:rgba(255,255,255,.8)}
+.pw-band .ue-primary{color:var(--ue-navy)}
+.pw-band .ue-outline,.pw-band .ue-outline:hover{color:#fff;border-color:rgba(255,255,255,.35)}
+.pw-band .ue-outline:hover{background:rgba(255,255,255,.08)}
+.pw-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:960px){
+.pw-hero-grid,.pw-cmp,.pw-price{grid-template-columns:1fr}
+.pw-cards{grid-template-columns:1fr 1fr}
+.pw-who{grid-template-columns:1fr 1fr}
+.pw-steps{grid-template-columns:1fr 1fr}
+.db-cols{grid-template-columns:1fr}
+.db-stats{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+.pw-visual{min-height:0;display:grid;gap:14px}
+.pw-form,.pw-bubble{position:static;width:auto}
+.pw-flow{grid-template-columns:1fr;gap:22px}
+.pw-flow li{text-align:left;padding-left:72px;min-height:52px}
+.pw-ic{position:absolute;left:0;top:0;width:52px;height:52px;margin:0;border-radius:14px}
+.pw-flow li:not(:last-child)::after{top:56px;left:25px;width:0;height:calc(100% - 38px);border-top:0;border-left:2px dashed var(--ue-orange)}
+.pw-cards,.pw-who,.pw-steps,.db{grid-template-columns:minmax(0,1fr)}
+.db-side{display:block;padding:14px}
+.db-side strong{margin:0}
+.db-side span{display:none}
+.db-main{padding:14px}
+.db-stat b{font-size:1.3rem}
+.db-rows li{grid-template-columns:52px minmax(0,1fr)}
+.db-rows li>em,.db-rows li>.db-act{grid-column:2}
+.db-grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
 </head>
 <body class="unity-editorial">
 <a class="ue-skip" href="#main-content">Skip to content</a>
@@ -29,33 +221,78 @@
   <a class="ue-button ue-outline ue-contact" href="index.html#contact">Contact ↗</a>
 </div></header>
 <main id="main-content">
+<section class="pw-hero"><div class="ue-wrap pw-hero-grid">
+  <div>
+    <p class="ue-kicker">For any business that takes appointments</p>
+    <h1>WhatsApp Appointment Booking Software</h1>
+    <p class="pw-lead">Customers book a time from one link and get a WhatsApp confirmation in seconds. You see every booking, reminder and cancellation request in one dashboard.</p>
+    <div class="ue-actions"><a class="ue-button ue-primary" href="https://booking.unitywebworks.com/signup.html" target="_blank" rel="noopener">Create your booking page free ↗</a><a class="ue-button ue-outline" href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener">Try the live demo ↗</a></div>
+    <div class="pw-stats"><div><b>Under 1 min</b><small>for a customer to book</small></div><div><b>0 apps</b><small>for customers to install</small></div><div><b>1 dashboard</b><small>for all your bookings</small></div></div>
+  </div>
+  <div class="pw-visual" aria-label="Example booking page and WhatsApp confirmation">
+    <div class="pw-form"><h3>Book with Glow Studio</h3><small>Pick a time. You will get a WhatsApp confirmation.</small>
+      <div class="pw-field">Your name<span>Priya</span></div>
+      <div class="pw-field">WhatsApp number<span>+91 98xxx xxxxx</span></div>
+      <div class="pw-field">Saturday<div class="pw-slots"><i class="full">10:00</i><i class="on">10:30</i><i>11:00</i><i class="full">11:30</i><i>12:00</i><i>12:30</i></div></div>
+      <div class="pw-btn">Book now</div></div>
+    <div class="pw-bubble"><header><span>G</span><b>Glow Studio</b></header><p>Hi Priya, your booking is confirmed for Saturday at 10:30 am. Reply here if you need to change it.</p><small>10:02 am</small></div>
+  </div>
+</div></section>
+
 <div class="ue-crumb-bar"><div class="ue-wrap"><nav class="ue-crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="products.html">Products</a><span aria-hidden="true">/</span><span aria-current="page">WhatsApp Bookings</span></nav></div></div>
-<div class="ue-detail-hero"><div class="ue-wrap ue-detail-grid">
-  <div><p class="ue-kicker">Salons, studios and appointment-based teams</p><h1>WhatsApp Appointment Booking Software for Salons &amp; Studios</h1>
-    <p class="ue-lead">WhatsApp Bookings — put appointments on one schedule.</p>
-    <p>Give customers a link to choose a time. Your team gets a shared schedule and customers get a WhatsApp confirmation they can refer back to.</p>
-    <div class="ue-actions"><a class="ue-button ue-primary" href="index.html?enquiry=WhatsApp%20Bookings#contact">Set up bookings for my business</a><a class="ue-button ue-outline" href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener">Open live demo ↗</a></div>
-  </div>
-  <figure class="ue-detail-image"><img src="general-booking-preview.jpg" alt="WhatsApp Bookings customer booking page and owner dashboard" width="800" height="425" decoding="async"><figcaption>WhatsApp Bookings customer booking page and owner dashboard</figcaption></figure>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">The problem</p><h2>Stop taking bookings by phone and chat</h2><p>When bookings come in by calls and messages, someone has to check the diary, type a reply and tell the team.</p></div>
+<div class="pw-cmp"><div><h3>Without a booking system</h3><ul><li>Missed calls while you are with a customer</li><li>Long chats just to agree on a time</li><li>Two people booked for the same slot</li><li>Customers forget, and nobody reminds them</li></ul></div>
+<div class="good"><h3>With WhatsApp Bookings</h3><ul><li>Customers book at any time from one link</li><li>Only free times are shown</li><li>Each slot takes only the number of bookings you allow</li><li>A WhatsApp confirmation, and a reminder before the visit</li></ul></div></div>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">How it works</p><h2>From link to confirmed booking</h2></div>
+<ol class="pw-flow"><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></span><b>Customer opens your link</b><small>From WhatsApp, Instagram or a QR code</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>Picks a free time</b><small>Full slots are not shown</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Gets a WhatsApp confirmation</b><small>Within seconds, with an email copy</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></span><b>You get an email alert</b><small>The booking is on your dashboard</small></li><li><span class="pw-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><b>Reminder before the visit</b><small>Sent from your dashboard</small></li></ol>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Owner dashboard</p><h2>Run your whole day from one screen</h2><p>See who is coming, which slots are full and which cancellations need your answer.</p></div>
+<div class="db"><div class="db-side"><strong>Glow Studio</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Today</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg>Cancellations</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Opening hours</span></div><div class="db-main">
+<div class="db-head"><b>Today, Saturday</b><small>Example with sample data</small></div>
+<div class="db-stats"><div class="db-stat"><small>Bookings today</small><b>14</b></div><div class="db-stat"><small>Confirmed on WhatsApp</small><b>14</b></div><div class="db-stat"><small>Cancel requests</small><b>1</b></div><div class="db-stat"><small>Free slots left</small><b>5</b></div></div>
+<div class="db-cols"><div class="db-box"><h4>Upcoming</h4><ul class="db-rows"><li><time>10:00</time><span><b>Priya N.</b><small>Haircut, with Ravi</small></span><em>Confirmed</em></li><li><time>11:30</time><span><b>Kiran P.</b><small>Consultation</small></span><em class="warn">Reminder due</em></li><li><time>12:00</time><span><b>Sana M.</b><small>Asked to cancel</small></span><span class="db-act"><span>Approve</span><span>Reject</span></span></li><li><time>4:30</time><span><b>Arjun R.</b><small>Facial, with Priya</small></span><em>Confirmed</em></li></ul></div>
+<div class="db-box"><h4>Slots today</h4><div class="db-grid" aria-hidden="true"><i class="f">9:00</i><i class="f">9:30</i><i class="f">10:00</i><i class="">10:30</i><i class="h">11:00</i><i class="f">11:30</i><i class="">12:00</i><i class="">12:30</i><i class="h">4:00</i><i class="f">4:30</i><i class="">5:00</i><i class="">5:30</i></div><div class="db-key"><span style="--k:#14213D">Full</span><span style="--k:#FFE4D1">Filling</span><span style="--k:#fff;outline:1px solid #ccd">Free</span></div></div></div>
 </div></div>
-<div class="ue-wrap ue-detail-layout">
-  <div class="ue-detail-content">
-    <section id="business-fit" aria-labelledby="fit-title"><p class="ue-kicker">Business need</p><h2 id="fit-title">Where it helps</h2><p>When appointments come in by phone and WhatsApp, staff have to check availability, type the confirmation, and tell the rest of the team. Changes can leave the chat and the schedule out of sync.</p><div class="ue-callout"><h3>In a typical day</h3><p>A salon gives customers one booking link in its WhatsApp bio. A customer picks Saturday at 11 am. The salon sees the visit in its owner dashboard, and the customer can check the time in the confirmation message.</p></div></section>
-    <section id="how-we-built-it" aria-labelledby="build-title"><p class="ue-kicker">Product build</p><h2 id="build-title">How we built it</h2>
-      <div class="ue-build-list"><div><h3>Customer booking page</h3><p>The booking page gives the customer a single task: choose a time and provide the details the business needs. A shareable link works from an Instagram bio, a QR code or a WhatsApp conversation.</p></div><div><h3>Owner dashboard</h3><p>Bookings and cancellation requests appear together. Owners can see which visits are upcoming and review a cancellation before releasing the slot.</p></div><div><h3>Confirmation workflow</h3><p>The Node.js and Express backend records the booking in MongoDB. n8n connects booking events to the messaging steps, including WhatsApp confirmation and owner email alerts.</p></div></div>
-      <p class="ue-stack"><strong>Technology</strong> Node.js · Express · MongoDB Atlas · n8n · WhatsApp Cloud API</p>
-    </section>
-    <section id="using-the-product" aria-labelledby="use-title"><p class="ue-kicker">Rollout</p><h2 id="use-title">How to use it in your business</h2><ol class="ue-number-list"><li><h3>Set your opening hours</h3><p>Choose the services customers can book, the time each one takes, and who will handle changes.</p></li><li><h3>Share one booking link</h3><p>Put it where customers already ask for appointments. Staff can send the same link when someone calls or messages.</p></li><li><h3>Run the day from the dashboard</h3><p>Check upcoming appointments and pending cancellations, then use reminders or follow-up where they fit your workflow.</p></li></ol></section>
-    <section id="product-demo" aria-labelledby="demo-title"><p class="ue-kicker">Try it</p><h2 id="demo-title">Explore the product</h2><p>A good fit when customers regularly ask for available times and more than one person needs to see the schedule.</p>
-      <div class="ue-actions"><a class="ue-button ue-primary" href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener">Open live demo ↗</a><a class="ue-button ue-outline" href="product-demos.html?product=bookings#product-workflows">Open sample dashboard</a></div>
-      <ul class="ue-extra-links"><li><a href="https://booking.unitywebworks.com/" target="_blank" rel="noopener">Product overview</a></li><li><a href="https://booking.unitywebworks.com/signup.html" target="_blank" rel="noopener">Create a booking page</a></li><li><a href="https://booking.unitywebworks.com/dashboard" target="_blank" rel="noopener">Owner dashboard</a></li></ul>
-    </section>
-  </div>
-  <aside class="ue-detail-aside">
-    <div class="ue-aside-card"><h2>On this page</h2><ul><li><a href="#business-fit">Where it helps</a></li><li><a href="#how-we-built-it">How we built it</a></li><li><a href="#using-the-product">How to use it</a></li><li><a href="#product-demo">Live demo and dashboard</a></li></ul></div>
-    <div class="ue-aside-card ue-aside-guide"><p class="ue-kicker">From the blog</p><h2>A practical guide to running appointments through WhatsApp</h2><p>Set up a shareable booking flow your customers can use and your team can manage.</p><a class="ue-text-link" href="blog-whatsapp-bookings.html">Read the guide ↗</a></div>
-  </aside>
-</div>
+<div class="pw-links"><a class="ue-button ue-outline" href="https://booking.unitywebworks.com/dashboard" target="_blank" rel="noopener">Open the dashboard demo ↗</a></div>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Features</p><h2>What the software does</h2></div>
+<div class="pw-cards"><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg></span><h3>Your own booking page</h3><p>Customers open one link, enter their name and WhatsApp number, and pick a time. No app or account for them.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Instant WhatsApp confirmation</h3><p>The customer gets a WhatsApp message with the booking time, plus an email copy if they share an address.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><h3>Reminders</h3><p>Send a reminder before the visit with one click from your dashboard, so fewer people forget.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg></span><h3>Cancellation approval</h3><p>Customers can ask to cancel. Nothing changes until you approve or reject it, and they hear back on WhatsApp.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Your hours and slot rules</h3><p>Set opening and closing times, slot length from 15 to 60 minutes, and how many bookings each slot can take.</p></div><div class="pw-card"><span class="pw-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-4 13-4 14 0M16 4.5a3.5 3.5 0 0 1 0 7M18 15c2 .5 3.500 2 4 5"/></svg></span><h3>Choose who to book with</h3><p>Customers can pick a staff member, so each person gets their own appointments.</p></div></div>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Who it is for</p><h2>Built for any business that books a time slot</h2></div>
+<div class="pw-who"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/></svg><span><b>Salons and spas</b><small>Haircuts, facials, bridal trials</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span><b>Clinics</b><small>Doctor and therapy visits</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 12h18"/></svg><span><b>Consultants</b><small>Calls and meetings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 3c-2 1-3 4-3 8h3v10"/></svg><span><b>Restaurants</b><small>Table bookings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 6a4 4 0 0 0 5 5l-9 9-3-3 9-9a4 4 0 0 1-2-2z"/></svg><span><b>Repair centres</b><small>Drop-off and service times</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><span><b>Real estate</b><small>Property viewings</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg><span><b>Coaching centres</b><small>Demo classes</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg><span><b>Gyms and studios</b><small>Trial sessions and classes</small></span></div></div>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Setup</p><h2>Start taking bookings in 4 steps</h2></div>
+<ol class="pw-steps"><li><h3>Create your page</h3><p>Add your business name, booking page name, email and WhatsApp number.</p></li><li><h3>Set your hours</h3><p>Choose opening times, slot length and how many bookings each slot can take.</p></li><li><h3>Share your link</h3><p>Put it in your WhatsApp profile, Instagram bio, Google Business Profile or a QR code at your counter.</p></li><li><h3>Run your day</h3><p>See every booking on your dashboard, send reminders and approve cancellations.</p></li></ol>
+</div></section>
+
+<section class="pw-sec" id="pricing"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Pricing</p><h2>Start free, or let me set it up</h2></div>
+<div class="pw-price"><div><small>Self setup</small><h3>Free to start</h3><p>Create your booking page yourself and try it with your customers.</p><ul><li>Booking page and link</li><li>WhatsApp and email confirmations</li><li>Owner dashboard</li></ul><a class="ue-button ue-outline" href="https://booking.unitywebworks.com/signup.html" target="_blank" rel="noopener">Create your page ↗</a></div>
+<div class="feat"><small>Done for you</small><h3>Custom quote</h3><p>I set it up around how your business works and connect the tools you already use.</p><ul><li>Services, staff and slot rules set for you</li><li>Messages written for your business</li><li>Links to your CRM, Google Sheets or website</li></ul><a class="ue-button ue-primary" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20bookings%20for%20my%20business." target="_blank" rel="noopener">Ask on WhatsApp ↗</a></div></div>
+</div></section>
+
+<section class="pw-sec pw-faq"><div class="ue-wrap">
+<div class="pw-head"><p class="ue-kicker">Questions</p><h2>WhatsApp booking software questions</h2></div>
+<details><summary>Do customers need to download an app?</summary><p>No. They open your booking link in their phone browser, fill in a short form and get a WhatsApp confirmation. They do not need an account.</p></details><details><summary>Can I limit how many people book the same time?</summary><p>Yes. You set how many bookings each slot can take. When a slot is full, it is no longer offered.</p></details><details><summary>What happens when a customer wants to cancel?</summary><p>They send a cancellation request. It stays pending until you approve or reject it, and the customer gets your answer on WhatsApp.</p></details><details><summary>Can customers choose a staff member?</summary><p>Yes. Customers can pick who they want to book with, so each staff member has their own bookings.</p></details><details><summary>How do I share my booking link?</summary><p>Add it to your WhatsApp Business profile, Instagram bio and Google Business Profile, print it as a QR code, or send it when someone calls.</p></details><details><summary>Is it free?</summary><p>You can create a booking page and try it for free. If you want it set up around your business or connected to other tools, I quote that separately.</p></details><details><summary>Can it connect to my CRM or Google Sheets?</summary><p>It can be connected with n8n as custom work. Tell me which tools you use and I will check before quoting.</p></details>
+</div></section>
+
+<section class="pw-sec"><div class="ue-wrap">
+<div class="pw-band"><div><h2>Book a test appointment</h2><p>Open the demo, pick a time and see how it works for your customers.</p></div><div class="ue-actions"><a class="ue-button ue-primary" href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener">Try the live demo ↗</a><a class="ue-button ue-outline" href="blog-whatsapp-bookings.html">Read the setup guide</a></div></div>
+<p style="margin-top:22px">Need more than bookings? See <a href="service-ai-automation.html">WhatsApp automation for businesses in Hyderabad</a> or <a href="products.html">all products</a>.</p>
+</div></section>
 </main>
 <footer class="ue-footer"><div class="ue-wrap">
   <a href="index.html">UnityWebWorks</a>
