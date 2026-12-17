@@ -66,9 +66,9 @@ SERVICES
 05 Marketing, Google Ads, Meta Ads and SEO
 06 AI and agentic automation
 
-AUTOMATION - running in production today
+AUTOMATION - live demos, built in-house (no client uses these yet; never say they are used by real businesses or running in production)
 - Restaurant ordering and booking flow with WhatsApp order confirmations and kitchen notifications
-- Lab test booking with slot booking, patient confirmations and report-ready alerts
+- Lab test booking with slot booking and patient confirmations
 - Lead to CRM pipeline, running in-house on Unity CRM
 
 AUTOMATION - ready to deploy on the same engine
