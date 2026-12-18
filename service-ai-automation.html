@@ -1,704 +1,712 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n.">
-<meta name="theme-color" content="#14213D">
-<meta property="og:title" content="WhatsApp Automation in Hyderabad | UnityWebWorks">
-<meta property="og:description" content="WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n.">
-<meta property="og:url" content="https://www.unitywebworks.com/service-ai-automation.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="UnityWebWorks">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://www.unitywebworks.com/service-ai-automation.html">
-<link rel="icon" type="image/png" href="images/logo.png">
-<title>WhatsApp Automation in Hyderabad | UnityWebWorks</title>
-<link rel="stylesheet" href="styles.css">
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap"></noscript>
-<script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "WhatsApp automation in Hyderabad",
-    "serviceType": "WhatsApp and business automation",
-    "url": "https://www.unitywebworks.com/service-ai-automation.html",
-    "provider": {
-      "@type": "Organization",
-      "name": "UnityWebWorks",
-      "url": "https://www.unitywebworks.com"
-    },
-    "areaServed": [
-      "Hyderabad",
-      "Medak",
-      "Telangana",
-      "India"
-    ],
-    "description": "WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n."
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://www.unitywebworks.com/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "WhatsApp Automation",
-        "item": "https://www.unitywebworks.com/service-ai-automation.html"
-      }
-    ]
-  }
-]
-</script>
-<meta property="og:image" content="https://www.unitywebworks.com/images/og-cover.jpg">
-<style>
-.wa-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;position:relative;z-index:1}
-.wa-phone{width:100%;max-width:310px;margin:0 auto;border:8px solid #0c1527;border-radius:32px;overflow:hidden;background:#F8F8F8;box-shadow:0 24px 50px -20px rgba(20,33,61,.55)}
-.wa-top{display:flex;align-items:center;gap:10px;background:#14213D;color:#fff;padding:14px 16px}
-.wa-top b,.wa-top small{display:block;line-height:1.3}
-.wa-top b{font-size:.92rem}
-.wa-top small{font-size:.74rem;color:#FFA55C}
-.wa-av{width:34px;height:34px;flex:none;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-items:center;font-weight:700}
-.wa-chat{padding:16px 12px;display:flex;flex-direction:column;gap:10px;min-height:300px}
-.wa-chat .wa-msg{margin:0;padding:10px 12px;border-radius:14px;font-size:.86rem;line-height:1.45;max-width:86%;color:#14213D}
-.wa-chat .wa-in{background:#fff;align-self:flex-start;border:1px solid #e5e7eb;border-bottom-left-radius:4px}
-.wa-chat .wa-out{background:#FFE4D1;align-self:flex-end;border-bottom-right-radius:4px}
-.fl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.fl li{position:relative;text-align:center}
-.fl b,.fl small{display:block}
-.fl b{color:#14213D;font-size:.95rem;line-height:1.35}
-.fl small{color:var(--fg-dim);margin-top:6px;font-size:.85rem}
-.fl li:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 40px);width:calc(100% - 64px);border-top:2px dashed #FF6A1F}
-.fl-ic{width:64px;height:64px;margin:0 auto 14px;border-radius:18px;background:#14213D;color:#FFA55C;display:grid;place-items:center}
-.fl-ic svg{width:28px}
-.ic-tile{width:44px;height:44px;border-radius:12px;background:#FFE4D1;color:#14213D;display:grid;place-items:center}
-.ic-tile svg{width:22px}
-.biz-tabs{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-bottom:28px}
-.biz-tab{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border:1px solid var(--border);border-radius:14px;background:#fff;color:#14213D;font:500 .8rem/1.25 Poppins,sans-serif;cursor:pointer}
-.biz-tab svg{width:24px}
-.biz-tab:hover{border-color:#FF6A1F}
-.biz-tab[aria-pressed=true]{background:#14213D;color:#fff;border-color:#14213D}
-.biz-tab[aria-pressed=true] svg{color:#FFA55C}
-.biz-tab:focus-visible{outline:3px solid #FF6A1F;outline-offset:2px}
-.biz-panel{background:#fff;border:1px solid var(--border);border-radius:24px;padding:28px}
-.biz-panel+.biz-panel{margin-top:24px}
-.biz-panel[hidden]{display:none}
-.biz-panel[hidden]+.biz-panel{margin-top:0}
-.biz-panel>h3{margin:0 0 20px;font-size:1.3rem}
-.biz-row{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:center}
-.biz-run{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.biz-run li{background:#FFE4D1;color:#14213D;border-radius:12px;padding:12px 14px;font-size:.92rem;line-height:1.4}
-.db{display:grid;grid-template-columns:160px minmax(0,1fr);border:1px solid var(--border);border-radius:18px;overflow:hidden;background:#F8F8F8;color:#14213D}
-.db-side{background:#14213D;color:#d5dae5;padding:20px 12px;display:flex;flex-direction:column;gap:6px;font-size:.85rem}
-.db-side strong{color:#fff;font:500 .9rem/1.3 Poppins,sans-serif;margin:0 8px 14px}
-.db-side span{display:flex;gap:9px;align-items:center;padding:9px 8px;border-radius:9px}
-.db-side svg{width:17px;flex:none}
-.db-side .on{background:#FF6A1F;color:#14213D;font-weight:700}
-.db-main{padding:20px;min-width:0}
-.db-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
-.db-head b{font:500 1.05rem Poppins,sans-serif}
-.db-head small{color:#6B7280;font-size:.78rem}
-.db-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
-.db-stat,.db-box{background:#fff;border:1px solid var(--border);border-radius:13px;padding:14px}
-.db-stat small{display:block;color:#6B7280;font-size:.78rem;line-height:1.3}
-.db-stat b{font:700 1.6rem/1.3 Poppins,sans-serif}
-.db-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:12px}
-.db-box h4{margin:0 0 8px;font-size:.88rem}
-.db-box ul{list-style:none;margin:0;padding:0}
-.db-box li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #eef0f3}
-.db-box li b,.db-box li small{display:block;font-size:.84rem;line-height:1.35}
-.db-box li small{color:#6B7280;font-size:.76rem}
-.db-box em{font-style:normal;font-weight:700;font-size:.72rem;white-space:nowrap;background:#e8ebf1;border-radius:20px;padding:4px 9px}
-.db-box em.is-new{background:#FFE4D1}
-.db-bars{display:flex;align-items:flex-end;gap:8px;height:118px;margin-bottom:22px}
-.db-bars i{flex:1;background:#14213D;border-radius:5px 5px 0 0;position:relative}
-.db-bars i.top{background:#FF6A1F}
-.db-bars u{position:absolute;bottom:-21px;left:0;right:0;text-align:center;font:400 .72rem Lato,sans-serif;text-decoration:none;color:#6B7280}
-.hub{display:grid;grid-template-columns:1fr 190px 1fr;gap:52px;align-items:center;background:#14213D;border-radius:24px;padding:40px}
-.hub ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.hub li{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:14px}
-.hub li svg{width:24px;flex:none;color:#FFA55C}
-.hub li b,.hub li small{display:block;line-height:1.4}
-.hub li b{color:#fff}
-.hub li small{color:rgba(255,255,255,.75);font-size:.85rem}
-.hub-mid{aspect-ratio:1;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-content:center;text-align:center;font:700 1.1rem/1.3 Poppins,sans-serif;box-shadow:0 0 0 14px rgba(255,106,31,.2),0 0 0 30px rgba(255,106,31,.09)}
-.proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.proc li{background:#fff;border:1px solid var(--border);border-radius:18px;padding:24px}
-.proc li>span{width:42px;height:42px;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-items:center;font-weight:700;margin-bottom:16px}
-.proc h3{margin:0 0 8px;font-size:1.05rem}
-.proc p{margin:0;font-size:.93rem}
-.cost-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px}
-.cost-card small{color:#6B7280}
-.cost-card h3{margin:4px 0 10px}
-.cost-card b{color:#14213D}
-@media(max-width:1000px){
-.biz-tabs{grid-template-columns:repeat(4,1fr)}
-.biz-row{grid-template-columns:1fr}
-.hub{grid-template-columns:1fr;gap:0}
-.hub-mid{width:150px;margin:44px auto}
-.proc{grid-template-columns:1fr 1fr}
-}
-@media(max-width:760px){
-.wa-hero{grid-template-columns:1fr}
-.fl{grid-template-columns:1fr;gap:22px}
-.fl li{text-align:left;padding-left:72px;min-height:52px}
-.fl-ic{position:absolute;left:0;top:0;width:52px;height:52px;margin:0;border-radius:14px}
-.fl li:not(:last-child)::after{top:56px;left:25px;width:0;height:calc(100% - 38px);border-top:0;border-left:2px dashed #FF6A1F}
-.biz-tabs{grid-template-columns:repeat(2,1fr)}
-.biz-tab{flex-direction:row;text-align:left;padding:12px}
-.biz-tab svg{flex:none}
-.biz-panel{padding:16px}
-.biz-run,.proc,.cost-cards,.db,.db-cols{grid-template-columns:minmax(0,1fr)}
-.db-side{display:block;padding:14px}
-.db-side strong{margin:0}
-.db-side span{display:none}
-.db-main{padding:14px}
-.db-stats{gap:8px}
-.db-stat{padding:10px}
-.db-stat b{font-size:1.3rem}
-.hub{padding:24px 16px}
-}
-@media(prefers-reduced-motion:no-preference){
-.wa-hero .wa-msg{animation:wa-pop .45s both}
-.wa-hero .wa-msg:nth-child(2){animation-delay:.5s}
-.wa-hero .wa-msg:nth-child(3){animation-delay:1s}
-.wa-hero .wa-msg:nth-child(4){animation-delay:1.5s}
-@keyframes wa-pop{from{opacity:0;transform:translateY(8px)}}
-}
-</style>
-</head>
-<body>
-<nav id="site-nav">
-  <a href="index.html#top" class="logo" aria-label="UnityWebWorks home"><img class="logo-img" src="images/logo.png" alt="UnityWebWorks" width="200" height="38"></a>
-  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-overlay">
-    <span></span><span></span><span></span>
-  </button>
-  <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="nav-cta">Book a Call</a>
-</nav>
-
-<div class="nav-overlay" id="nav-overlay">
-  <div class="nav-overlay-links">
-    <a href="index.html#top">Home</a>
-    <a href="index.html#services">Services</a>
-    <a href="index.html#automation">Automation</a>
-    <a href="index.html#projects">Work</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#pricing">Pricing</a>
-    <a href="index.html#faq">FAQs</a>
-  </div>
-  <div class="nav-overlay-ctas">
-    <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-primary">Book a 30-min call →</a>
-    <a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20saw%20UnityWebWorks%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-secondary">WhatsApp me</a>
-  </div>
-</div>
-
-<section>
-<div class="svc-hero"><div class="wa-hero"><div>
-<div class="svc-crumbs"><a href="index.html">Home</a> <span>/</span> <a href="index.html#services">Services</a> <span>/</span> <span>WhatsApp Automation</span></div>
-<h1>WhatsApp Automation for Businesses in Hyderabad</h1>
-<p class="svc-lede">Customers get a reply, a booking and a reminder on WhatsApp, even when you are busy. Your team sees every enquiry in one dashboard.</p>
-<div class="svc-hero-ctas"><a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me &rarr;</a><a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a 30-min call</a></div>
-</div><div class="wa-phone"><div class="wa-top"><span class="wa-av">Y</span><span><b>Your Business</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Hi, are you open today? I want to book.</p><p class="wa-msg wa-out">Yes, we are open until 8 pm. Free times are 4:00, 5:30 and 7:00.</p><p class="wa-msg wa-in">5:30 please</p><p class="wa-msg wa-out">Booked for 5:30 pm today. I will send you a reminder one hour before.</p></div></div></div></div>
-</section>
-
-<section>
-<div class="svc-section-head reveal"><span class="eyebrow">How it works</span><h2>What happens after one message</h2></div>
-<ol class="fl"><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Customer sends a message</b><small>At any time, day or night</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span><b>They get a reply</b><small>Answers, prices or free times</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>The booking is made</b><small>Or the enquiry is saved</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></span><b>Your team gets an alert</b><small>With the customer details</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><b>Reminders go out</b><small>Before the visit or due date</small></li></ol>
-</section>
-
-<section id="business">
-<div class="svc-section-head reveal"><span class="eyebrow">Your business</span><h2>See how it works for your business</h2><p>Choose your business type. The chat and dashboard show an example of what I can build.</p></div>
-<div class="biz-tabs" role="group" aria-label="Choose a business type">
-<button type="button" class="biz-tab" data-biz="clinic" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Clinics &amp; labs</span></button>
-<button type="button" class="biz-tab" data-biz="food" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 3c-2 1-3 4-3 8h3v10"/></svg><span>Restaurants</span></button>
-<button type="button" class="biz-tab" data-biz="salon" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/></svg><span>Salons</span></button>
-<button type="button" class="biz-tab" data-biz="school" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><span>Schools</span></button>
-<button type="button" class="biz-tab" data-biz="estate" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><span>Real estate</span></button>
-<button type="button" class="biz-tab" data-biz="coach" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg><span>Coaching centres</span></button>
-<button type="button" class="biz-tab" data-biz="inst" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M3 10l9-6 9 6z"/></svg><span>Colleges &amp; institutions</span></button>
-<button type="button" class="biz-tab" data-biz="shop" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1-5H5zM5 9v12h14V9M10 21v-6h4v6"/></svg><span>Shops &amp; services</span></button>
-</div>
-<div class="biz-panel" id="biz-clinic"><h3>WhatsApp automation for clinics &amp; labs</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">C</span><span><b>City Care Clinic</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Can I see the doctor tomorrow?</p><p class="wa-msg wa-out">Yes. Free times are 10:30, 11:15 and 5:00. Which one suits you?</p><p class="wa-msg wa-in">11:15</p><p class="wa-msg wa-out">Booked for tomorrow, 11:15 am. I will remind you in the morning.</p></div></div><div class="db"><div class="db-side"><strong>City Care Clinic</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Appointments</small><b>18</b></div><div class="db-stat"><small>Confirmed</small><b>15</b></div><div class="db-stat"><small>Reminders sent</small><b>12</b></div></div><div class="db-cols"><div class="db-box"><h4>Appointments</h4><ul><li><span><b>Ravi K.</b><small>10:30 am</small></span><em>Confirmed</em></li><li><span><b>Sana M.</b><small>11:15 am</small></span><em>Reminder sent</em></li><li><span><b>Kiran P.</b><small>5:00 pm</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:40%"><u>M</u></i><i style="height:55%"><u>T</u></i><i style="height:48%"><u>W</u></i><i style="height:70%"><u>T</u></i><i style="height:62%"><u>F</u></i><i style="height:85%" class=top><u>S</u></i><i style="height:50%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Appointment booking and confirmation</li><li>Reminders before the visit</li><li>Alert when a lab report is ready to collect</li></ul></div>
-<div class="biz-panel" id="biz-food"><h3>WhatsApp automation for restaurants</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">S</span><span><b>Spice Table</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Table for 6 on Saturday night?</p><p class="wa-msg wa-out">Yes. We have 7:30 pm or 9:00 pm. Which time?</p><p class="wa-msg wa-in">7:30</p><p class="wa-msg wa-out">Your table for 6 is booked for Saturday, 7:30 pm. See you then.</p></div></div><div class="db"><div class="db-side"><strong>Spice Table</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Table bookings</small><b>24</b></div><div class="db-stat"><small>New orders</small><b>31</b></div><div class="db-stat"><small>Enquiries</small><b>9</b></div></div><div class="db-cols"><div class="db-box"><h4>Bookings and orders</h4><ul><li><span><b>Anil R.</b><small>Table for 6, 7:30 pm</small></span><em>Confirmed</em></li><li><span><b>Order 1042</b><small>2 items, pickup</small></span><em>Preparing</em></li><li><span><b>Meena S.</b><small>Birthday, 20 guests</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:35%"><u>M</u></i><i style="height:42%"><u>T</u></i><i style="height:50%"><u>W</u></i><i style="height:58%"><u>T</u></i><i style="height:80%"><u>F</u></i><i style="height:100%" class=top><u>S</u></i><i style="height:92%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Table and party bookings</li><li>Order updates to the customer</li><li>New order alert for the kitchen</li></ul></div>
-<div class="biz-panel" id="biz-salon"><h3>WhatsApp automation for salons</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">G</span><span><b>Glow Studio</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Haircut on Sunday morning?</p><p class="wa-msg wa-out">Sunday has 10:00 and 11:30 free. Which one?</p><p class="wa-msg wa-in">10:00 please</p><p class="wa-msg wa-out">Done. Haircut on Sunday at 10:00 am. Reply CHANGE to move it.</p></div></div><div class="db"><div class="db-side"><strong>Glow Studio</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Visits booked</small><b>22</b></div><div class="db-stat"><small>Reminders sent</small><b>19</b></div><div class="db-stat"><small>To rebook</small><b>6</b></div></div><div class="db-cols"><div class="db-box"><h4>Visits</h4><ul><li><span><b>Priya N.</b><small>Haircut, Sun 10:00</small></span><em>Confirmed</em></li><li><span><b>Asha V.</b><small>Facial, Sun 12:00</small></span><em>Reminder sent</em></li><li><span><b>Divya T.</b><small>Colour, 6 weeks ago</small></span><em class=is-new>Follow up</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:30%"><u>M</u></i><i style="height:38%"><u>T</u></i><i style="height:45%"><u>W</u></i><i style="height:52%"><u>T</u></i><i style="height:66%"><u>F</u></i><i style="height:95%"><u>S</u></i><i style="height:100%" class=top><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Slot booking without phone calls</li><li>Reminders to reduce missed visits</li><li>A message when it is time to visit again</li></ul></div>
-<div class="biz-panel" id="biz-school"><h3>WhatsApp automation for schools</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">G</span><span><b>Green Valley School</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Is admission open for class 5?</p><p class="wa-msg wa-out">Yes. May I have your child's name and present class?</p><p class="wa-msg wa-in">Arjun, class 4</p><p class="wa-msg wa-out">Thank you. The office will call you today. Would you like to book a campus visit?</p></div></div><div class="db"><div class="db-side"><strong>Green Valley School</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Admission enquiries</small><b>27</b></div><div class="db-stat"><small>Campus visits</small><b>11</b></div><div class="db-stat"><small>Fee reminders</small><b>140</b></div></div><div class="db-cols"><div class="db-box"><h4>Admission enquiries</h4><ul><li><span><b>Arjun</b><small>Class 5</small></span><em>Visit booked</em></li><li><span><b>Lakshmi</b><small>Class 1</small></span><em class=is-new>Call today</em></li><li><span><b>Farhan</b><small>Class 8</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:60%"><u>M</u></i><i style="height:72%"><u>T</u></i><i style="height:66%"><u>W</u></i><i style="height:80%"><u>T</u></i><i style="height:90%" class=top><u>F</u></i><i style="height:44%"><u>S</u></i><i style="height:20%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Admission enquiry replies</li><li>Fee reminders before the due date</li><li>Notices for holidays, exams and meetings</li></ul></div>
-<div class="biz-panel" id="biz-estate"><h3>WhatsApp automation for real estate</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">P</span><span><b>Prime Homes</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">I want a 2 BHK near Kompally</p><p class="wa-msg wa-out">Sure. What is your budget, and when do you plan to buy?</p><p class="wa-msg wa-in">60 lakh, in 3 months</p><p class="wa-msg wa-out">Thank you. Our agent will share matching homes. Is Saturday good for a site visit?</p></div></div><div class="db"><div class="db-side"><strong>Prime Homes</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>New leads</small><b>34</b></div><div class="db-stat"><small>Site visits</small><b>12</b></div><div class="db-stat"><small>Follow-ups due</small><b>8</b></div></div><div class="db-cols"><div class="db-box"><h4>Leads by stage</h4><ul><li><span><b>Suresh G.</b><small>2 BHK, 3 months</small></span><em>Site visit</em></li><li><span><b>Nikhil A.</b><small>Plot, this month</small></span><em class=is-new>Call today</em></li><li><span><b>Reshma B.</b><small>3 BHK, 1 year</small></span><em class=is-new>Follow up</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:45%"><u>M</u></i><i style="height:62%"><u>T</u></i><i style="height:58%"><u>W</u></i><i style="height:74%"><u>T</u></i><i style="height:70%"><u>F</u></i><i style="height:100%" class=top><u>S</u></i><i style="height:88%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Asks budget, area and timing</li><li>Sends each lead to the right agent</li><li>Site visit booking and follow-ups</li></ul></div>
-<div class="biz-panel" id="biz-coach"><h3>WhatsApp automation for coaching centres</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">R</span><span><b>Rank Academy</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Do you have a NEET evening batch?</p><p class="wa-msg wa-out">Yes. The next batch starts on Monday at 5 pm. Do you want a demo class?</p><p class="wa-msg wa-in">Yes</p><p class="wa-msg wa-out">Your demo class is booked for Friday, 5 pm. The address is on its way.</p></div></div><div class="db"><div class="db-side"><strong>Rank Academy</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Course enquiries</small><b>41</b></div><div class="db-stat"><small>Demo classes</small><b>16</b></div><div class="db-stat"><small>Fees due</small><b>13</b></div></div><div class="db-cols"><div class="db-box"><h4>Student enquiries</h4><ul><li><span><b>Harika</b><small>NEET evening</small></span><em>Demo booked</em></li><li><span><b>Vamsi</b><small>JEE weekend</small></span><em class=is-new>Call today</em></li><li><span><b>Zoya</b><small>Class 10 maths</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:55%"><u>M</u></i><i style="height:70%"><u>T</u></i><i style="height:64%"><u>W</u></i><i style="height:78%"><u>T</u></i><i style="height:85%" class=top><u>F</u></i><i style="height:60%"><u>S</u></i><i style="height:35%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Course details and batch timings</li><li>Demo class booking</li><li>Fee and class reminders</li></ul></div>
-<div class="biz-panel" id="biz-inst"><h3>WhatsApp automation for colleges &amp; institutions</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">S</span><span><b>Sunrise College</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">How do I apply for B.Com?</p><p class="wa-msg wa-out">I will send the document list and the last date. Shall I book your admission visit too?</p><p class="wa-msg wa-in">Yes, tomorrow</p><p class="wa-msg wa-out">Booked for tomorrow, 11 am, at the admissions desk.</p></div></div><div class="db"><div class="db-side"><strong>Sunrise College</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Applications</small><b>63</b></div><div class="db-stat"><small>Documents pending</small><b>21</b></div><div class="db-stat"><small>Visits today</small><b>9</b></div></div><div class="db-cols"><div class="db-box"><h4>Applications</h4><ul><li><span><b>Sneha R.</b><small>B.Com</small></span><em class=is-new>Docs pending</em></li><li><span><b>Imran K.</b><small>BCA</small></span><em>Visit booked</em></li><li><span><b>Pooja D.</b><small>MBA</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:50%"><u>M</u></i><i style="height:64%"><u>T</u></i><i style="height:72%"><u>W</u></i><i style="height:68%"><u>T</u></i><i style="height:88%" class=top><u>F</u></i><i style="height:40%"><u>S</u></i><i style="height:18%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Answers to common admission questions</li><li>Document and deadline reminders</li><li>Enquiries sorted by department</li></ul></div>
-<div class="biz-panel" id="biz-shop"><h3>WhatsApp automation for shops &amp; services</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">H</span><span><b>Home Fix Services</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">My AC is not cooling</p><p class="wa-msg wa-out">We can help. Please share your area and a good time for a visit.</p><p class="wa-msg wa-in">Uppal, after 4 pm</p><p class="wa-msg wa-out">Booked for today, 4 to 6 pm. The technician will call before coming.</p></div></div><div class="db"><div class="db-side"><strong>Home Fix Services</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Service requests</small><b>19</b></div><div class="db-stat"><small>Assigned</small><b>14</b></div><div class="db-stat"><small>Reviews asked</small><b>11</b></div></div><div class="db-cols"><div class="db-box"><h4>Service requests</h4><ul><li><span><b>Uppal</b><small>AC service, 4 pm</small></span><em>Assigned</em></li><li><span><b>Tarnaka</b><small>Washing machine</small></span><em class=is-new>New</em></li><li><span><b>Habsiguda</b><small>Fridge repair</small></span><em>Done</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:42%"><u>M</u></i><i style="height:50%"><u>T</u></i><i style="height:60%"><u>W</u></i><i style="height:56%"><u>T</u></i><i style="height:74%"><u>F</u></i><i style="height:90%" class=top><u>S</u></i><i style="height:48%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Service and product enquiries</li><li>Job alerts to your staff</li><li>A review request after the work is done</li></ul></div>
-</section>
-
-<section>
-<div class="svc-section-head reveal"><span class="eyebrow">Services</span><h2>What I can automate for you</h2><p>Start with one task. Add more when the first one works well.</p></div>
-<div class="svc-features"><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Instant replies</h3><p>Answer common questions about price, timing and location.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Bookings</h3><p>Show free times, take the booking and send a confirmation.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><h3>Reminders</h3><p>Remind customers about visits, classes, fees and renewals.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></span><h3>Leads to your CRM</h3><p>Save every enquiry with name, number, need and stage.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.500 12H12l4.500-5M12 12l4.500 5"/></svg></span><h3>Follow-ups</h3><p>Message people who asked but did not book.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span><h3>AI assistant</h3><p>Understands normal typing and passes hard questions to your staff.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></span><h3>Team alerts</h3><p>Send each enquiry to the right person on WhatsApp or email.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg></span><h3>Reports</h3><p>See enquiries, bookings and follow-ups in one dashboard.</p></div></div>
-</section>
-
-<section>
-<div class="svc-section-head reveal"><span class="eyebrow">Tools and skills</span><h2>Your tools, connected</h2><p>You do not need to learn these tools. I connect them, and your team uses WhatsApp and one dashboard.</p></div>
-<div class="hub"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>WhatsApp Cloud API</b><small>The official way to send and receive messages</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.500 12H12l4.500-5M12 12l4.500 5"/></svg><span><b>n8n</b><small>Connects each step</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span><b>CRM</b><small>Keeps leads and customers</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M11 9v12"/></svg><span><b>Google Sheets</b><small>Simple lists and reports</small></span></li></ul><div class="hub-mid">Your<br>business</div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Calendar</b><small>Free times and bookings</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg><span><b>AI models</b><small>Understand customer questions</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><span><b>Node.js and MongoDB</b><small>Custom dashboards and data</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg><span><b>Email and Zapier</b><small>Alerts and other apps</small></span></li></ul></div>
-</section>
-
-<section>
-<div class="svc-section-head reveal"><span class="eyebrow">Process</span><h2>How I build your automation</h2></div>
-<ol class="proc"><li><span>1</span><div><h3>Map your process</h3><p>You show me how you handle enquiries today. We choose the first task to automate.</p></div></li><li><span>2</span><div><h3>Design the messages</h3><p>I write the replies, reminders and alerts. You approve every message.</p></div></li><li><span>3</span><div><h3>Build and test</h3><p>I connect WhatsApp, your CRM and n8n, then test it with real situations.</p></div></li><li><span>4</span><div><h3>Go live</h3><p>Your team learns the dashboard. I watch the first messages and fix problems.</p></div></li></ol>
-</section>
-
-<section id="pricing">
-<div class="svc-section-head reveal"><span class="eyebrow">Cost</span><h2>What WhatsApp automation costs</h2><p>There are up to three separate costs. I list each one in your quote.</p></div>
-<div class="cost-cards"><div class="cost-card reveal"><small>Paid to UnityWebWorks</small><h3>Setup</h3><p>Building the flow, writing messages, connecting your tools and testing. You get a fixed price in writing.</p><b>Custom quote</b></div><div class="cost-card reveal"><small>Charged by Meta</small><h3>WhatsApp messages</h3><p>Meta charges for messages it delivers from your business to customers. The rate depends on the message type and country.</p><b>Based on use</b></div><div class="cost-card reveal"><small>Optional, monthly</small><h3>Support</h3><p>Changes to messages, new flows and checking that everything keeps working.</p><b>Custom quote</b></div></div>
-</section>
-
-<section>
-<div class="svc-cta-band reveal"><h2>Try a working demo</h2><p>Open the booking page I built and see how a customer picks a time.</p><div class="svc-hero-ctas"><a href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener" class="btn btn-primary">Open the booking demo &rarr;</a><a href="product-whatsapp-bookings.html" class="btn btn-secondary">About WhatsApp Bookings</a></div></div>
-</section>
-
-<section id="faq">
-<div class="svc-section-head reveal"><span class="eyebrow">Questions</span><h2>WhatsApp automation questions</h2></div>
-<div class="faq-list reveal"><details class="faq-item"><summary>How much does WhatsApp automation cost in Hyderabad?</summary><p>It depends on the number of flows and the tools to connect. A simple reply and booking flow costs less than a full CRM with several teams. I send a written scope and fixed price within 24 hours of our call.</p></details><details class="faq-item"><summary>Does WhatsApp charge for each message?</summary><p>Meta charges for messages delivered from a business to a customer, with some free messages. Messages customers send to you are not charged. Rates can change, so check <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener">Meta's current pricing</a>.</p></details><details class="faq-item"><summary>Can I keep my present WhatsApp number?</summary><p>It depends on how the number is used now. I check this with you before any work starts, so you do not lose access to your chats.</p></details><details class="faq-item"><summary>Can I send offers to all my customers?</summary><p>Only to people who agreed to get messages from you. WhatsApp also needs to approve the message template first. Sending to bought number lists can get your account blocked.</p></details><details class="faq-item"><summary>Can a real person take over the chat?</summary><p>Yes. The assistant can pass the chat to your staff when a question is difficult or the customer asks for a person.</p></details><details class="faq-item"><summary>Do I need a CRM before I start?</summary><p>No. We can start with a Google Sheet or a simple dashboard. If you already use a CRM, I check whether it can be connected.</p></details><details class="faq-item"><summary>What is the difference between automation and an AI assistant?</summary><p>Automation follows fixed steps, such as sending a reminder one day before a visit. An AI assistant reads what the customer wrote and works out a reply. Many businesses can use both.</p></details></div>
-</section>
-
-<section>
-<div class="svc-section-head reveal"><span class="eyebrow">Explore</span><h2>Other services</h2><p>Read how to <a href="blog-whatsapp-bookings.html">run appointments through WhatsApp</a>, or see <a href="products.html">more products I have built</a>.</p></div>
-<div class="svc-other-services reveal"><a href="service-web-design.html">Web Design &amp; Development</a><a href="service-mobile-apps.html">Mobile App Development</a><a href="service-ecommerce.html">E-commerce Development</a><a href="service-ui-ux.html">UI/UX Design</a><a href="service-marketing-seo.html">Digital Marketing &amp; SEO</a></div>
-</section>
-
-<section>
-<div class="svc-cta-band reveal"><h2>What should WhatsApp do for your business?</h2><p>Tell me your business type and the one task that takes most of your time. I will reply within one business day.</p><div class="svc-hero-ctas"><a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me &rarr;</a><a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a 30-min call</a></div></div>
-</section>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n.">
+<meta name="theme-color" content="#14213D">
+<meta property="og:title" content="WhatsApp Automation in Hyderabad | UnityWebWorks">
+<meta property="og:description" content="WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n.">
+<meta property="og:url" content="https://www.unitywebworks.com/service-ai-automation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnityWebWorks">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.unitywebworks.com/service-ai-automation.html">
+<link rel="icon" type="image/png" href="images/logo.png">
+<title>WhatsApp Automation in Hyderabad | UnityWebWorks</title>
+<link rel="stylesheet" href="styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap"></noscript>
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "WhatsApp automation in Hyderabad",
+    "serviceType": "WhatsApp and business automation",
+    "url": "https://www.unitywebworks.com/service-ai-automation.html",
+    "provider": {
+      "@type": "Organization",
+      "name": "UnityWebWorks",
+      "url": "https://www.unitywebworks.com"
+    },
+    "areaServed": [
+      "Hyderabad",
+      "Medak",
+      "Telangana",
+      "India"
+    ],
+    "description": "WhatsApp automation in Hyderabad for clinics, restaurants, schools, real estate and more. Instant replies, bookings, reminders and CRM updates with n8n."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.unitywebworks.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "WhatsApp Automation",
+        "item": "https://www.unitywebworks.com/service-ai-automation.html"
+      }
+    ]
+  }
+]
+</script>
+<meta property="og:image" content="https://www.unitywebworks.com/images/og-cover.jpg">
+<style>
+.wa-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;position:relative;z-index:1}
+.wa-phone{width:100%;max-width:310px;margin:0 auto;border:8px solid #0c1527;border-radius:32px;overflow:hidden;background:#F8F8F8;box-shadow:0 24px 50px -20px rgba(20,33,61,.55)}
+.wa-top{display:flex;align-items:center;gap:10px;background:#14213D;color:#fff;padding:14px 16px}
+.wa-top b,.wa-top small{display:block;line-height:1.3}
+.wa-top b{font-size:.92rem}
+.wa-top small{font-size:.74rem;color:#FFA55C}
+.wa-av{width:34px;height:34px;flex:none;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-items:center;font-weight:700}
+.wa-chat{padding:16px 12px;display:flex;flex-direction:column;gap:10px;min-height:300px}
+.wa-chat .wa-msg{margin:0;padding:10px 12px;border-radius:14px;font-size:.86rem;line-height:1.45;max-width:86%;color:#14213D}
+.wa-chat .wa-in{background:#fff;align-self:flex-start;border:1px solid #e5e7eb;border-bottom-left-radius:4px}
+.wa-chat .wa-out{background:#FFE4D1;align-self:flex-end;border-bottom-right-radius:4px}
+.fl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.fl li{position:relative;text-align:center}
+.fl b,.fl small{display:block}
+.fl b{color:#14213D;font-size:.95rem;line-height:1.35}
+.fl small{color:var(--fg-dim);margin-top:6px;font-size:.85rem}
+.fl li:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 40px);width:calc(100% - 64px);border-top:2px dashed #FF6A1F}
+.fl-ic{width:64px;height:64px;margin:0 auto 14px;border-radius:18px;background:#14213D;color:#FFA55C;display:grid;place-items:center}
+.fl-ic svg{width:28px}
+.ic-tile{width:44px;height:44px;border-radius:12px;background:#FFE4D1;color:#14213D;display:grid;place-items:center}
+.ic-tile svg{width:22px}
+.biz-tabs{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-bottom:28px}
+.biz-tab{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border:1px solid var(--border);border-radius:14px;background:#fff;color:#14213D;font:500 .8rem/1.25 Poppins,sans-serif;cursor:pointer}
+.biz-tab svg{width:24px}
+.biz-tab:hover{border-color:#FF6A1F}
+.biz-tab[aria-pressed=true]{background:#14213D;color:#fff;border-color:#14213D}
+.biz-tab[aria-pressed=true] svg{color:#FFA55C}
+.biz-tab:focus-visible{outline:3px solid #FF6A1F;outline-offset:2px}
+.biz-panel{background:#fff;border:1px solid var(--border);border-radius:24px;padding:28px}
+.biz-panel+.biz-panel{margin-top:24px}
+.biz-panel[hidden]{display:none}
+.biz-panel[hidden]+.biz-panel{margin-top:0}
+.biz-panel>h3{margin:0 0 20px;font-size:1.3rem}
+.biz-row{display:grid;grid-template-columns:290px minmax(0,1fr);gap:28px;align-items:center}
+.biz-run{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.biz-run li{background:#FFE4D1;color:#14213D;border-radius:12px;padding:12px 14px;font-size:.92rem;line-height:1.4}
+.db{display:grid;grid-template-columns:160px minmax(0,1fr);border:1px solid var(--border);border-radius:18px;overflow:hidden;background:#F8F8F8;color:#14213D}
+.db-side{background:#14213D;color:#d5dae5;padding:20px 12px;display:flex;flex-direction:column;gap:6px;font-size:.85rem}
+.db-side strong{color:#fff;font:500 .9rem/1.3 Poppins,sans-serif;margin:0 8px 14px}
+.db-side span{display:flex;gap:9px;align-items:center;padding:9px 8px;border-radius:9px}
+.db-side svg{width:17px;flex:none}
+.db-side .on{background:#FF6A1F;color:#14213D;font-weight:700}
+.db-main{padding:20px;min-width:0}
+.db-head{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.db-head b{font:500 1.05rem Poppins,sans-serif}
+.db-head small{color:#6B7280;font-size:.78rem}
+.db-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.db-stat,.db-box{background:#fff;border:1px solid var(--border);border-radius:13px;padding:14px}
+.db-stat small{display:block;color:#6B7280;font-size:.78rem;line-height:1.3}
+.db-stat b{font:700 1.6rem/1.3 Poppins,sans-serif}
+.db-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:12px}
+.db-box h4{margin:0 0 8px;font-size:.88rem}
+.db-box ul{list-style:none;margin:0;padding:0}
+.db-box li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #eef0f3}
+.db-box li b,.db-box li small{display:block;font-size:.84rem;line-height:1.35}
+.db-box li small{color:#6B7280;font-size:.76rem}
+.db-box em{font-style:normal;font-weight:700;font-size:.72rem;white-space:nowrap;background:#e8ebf1;border-radius:20px;padding:4px 9px}
+.db-box em.is-new{background:#FFE4D1}
+.db-bars{display:flex;align-items:flex-end;gap:8px;height:118px;margin-bottom:22px}
+.db-bars i{flex:1;background:#14213D;border-radius:5px 5px 0 0;position:relative}
+.db-bars i.top{background:#FF6A1F}
+.db-bars u{position:absolute;bottom:-21px;left:0;right:0;text-align:center;font:400 .72rem Lato,sans-serif;text-decoration:none;color:#6B7280}
+.hub{display:grid;grid-template-columns:1fr 190px 1fr;gap:52px;align-items:center;background:#14213D;border-radius:24px;padding:40px}
+.hub ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.hub li{display:flex;gap:14px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:14px}
+.hub li svg{width:24px;flex:none;color:#FFA55C}
+.hub li b,.hub li small{display:block;line-height:1.4}
+.hub li b{color:#fff}
+.hub li small{color:rgba(255,255,255,.75);font-size:.85rem}
+.hub-mid{aspect-ratio:1;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-content:center;text-align:center;font:700 1.1rem/1.3 Poppins,sans-serif;box-shadow:0 0 0 14px rgba(255,106,31,.2),0 0 0 30px rgba(255,106,31,.09)}
+.proc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.proc li{background:#fff;border:1px solid var(--border);border-radius:18px;padding:24px}
+.proc li>span{width:42px;height:42px;border-radius:50%;background:#FF6A1F;color:#14213D;display:grid;place-items:center;font-weight:700;margin-bottom:16px}
+.proc h3{margin:0 0 8px;font-size:1.05rem}
+.proc p{margin:0;font-size:.93rem}
+.cost-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cost-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px}
+.cost-card small{color:#6B7280}
+.cost-card h3{margin:4px 0 10px}
+.cost-card b{color:#14213D}
+@media(max-width:1000px){
+.biz-tabs{grid-template-columns:repeat(4,1fr)}
+.biz-row{grid-template-columns:1fr}
+.hub{grid-template-columns:1fr;gap:0}
+.hub-mid{width:150px;margin:44px auto}
+.proc{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+.wa-hero{grid-template-columns:1fr}
+.fl{grid-template-columns:1fr;gap:22px}
+.fl li{text-align:left;padding-left:72px;min-height:52px}
+.fl-ic{position:absolute;left:0;top:0;width:52px;height:52px;margin:0;border-radius:14px}
+.fl li:not(:last-child)::after{top:56px;left:25px;width:0;height:calc(100% - 38px);border-top:0;border-left:2px dashed #FF6A1F}
+.biz-tabs{grid-template-columns:repeat(2,1fr)}
+.biz-tab{flex-direction:row;text-align:left;padding:12px}
+.biz-tab svg{flex:none}
+.biz-panel{padding:16px}
+.biz-run,.proc,.cost-cards,.db,.db-cols{grid-template-columns:minmax(0,1fr)}
+.db-side{display:block;padding:14px}
+.db-side strong{margin:0}
+.db-side span{display:none}
+.db-main{padding:14px}
+.db-stats{gap:8px}
+.db-stat{padding:10px}
+.db-stat b{font-size:1.3rem}
+.hub{padding:24px 16px}
+}
+@media(prefers-reduced-motion:no-preference){
+.wa-hero .wa-msg{animation:wa-pop .45s both}
+.wa-hero .wa-msg:nth-child(2){animation-delay:.5s}
+.wa-hero .wa-msg:nth-child(3){animation-delay:1s}
+.wa-hero .wa-msg:nth-child(4){animation-delay:1.5s}
+@keyframes wa-pop{from{opacity:0;transform:translateY(8px)}}
+}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQ8E1VCLYS"></script>
 <script>
-(function () {
-  var tabs = [].slice.call(document.querySelectorAll('.biz-tab')), panels = [].slice.call(document.querySelectorAll('.biz-panel'));
-  function show(key) {
-    tabs.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.biz === key)); });
-    panels.forEach(function (p) { p.hidden = p.id !== 'biz-' + key; });
-  }
-  tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.biz); }); });
-  show(tabs[0].dataset.biz);
-})();
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZQ8E1VCLYS');
 </script>
-
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <a href="index.html#top" class="logo footer-wordmark" aria-label="UnityWebWorks home">Unity<span>Web</span>Works</a>
-      <p>Websites, apps, ads and automation built directly by the founder. Hyderabad-based, serving Medak, Hyderabad, Telangana, India and worldwide.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Services</h4>
-      <ul>
-        <li><a href="service-web-design.html">Websites</a></li>
-        <li><a href="service-mobile-apps.html">Mobile apps</a></li>
-        <li><a href="service-marketing-seo.html">Google &amp; Meta Ads</a></li>
-        <li><a href="service-ai-automation.html">Automation</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Company</h4>
-      <ul>
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#projects">Work</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="index.html#ugc">UGC</a></li>
-        <li><a href="index.html#process">Process</a></li>
-        <li><a href="index.html#pricing">Pricing</a></li>
-        <li><a href="index.html#faq">FAQ</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Connect</h4>
-      <ul>
-        <li><a href="https://wa.me/917729069137" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="mailto:hello@unitywebworks.com">hello@unitywebworks.com</a></li>
-        <li><a href="mailto:naveen@unitywebworks.com">naveen@unitywebworks.com</a></li>
-        <li><a href="mailto:contact@unitywebworks.com">contact@unitywebworks.com</a></li>
-        <li><a href="https://www.instagram.com/unitywebworks/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.linkedin.com/in/kasula-naveen-kumar-65073226b/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://github.com/naveenkasula27-hub" target="_blank" rel="noopener">GitHub</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 UnityWebWorks · Built by Naveen Kasula</span>
-    <span>Hyderabad, Telangana, India</span>
-  </div>
-</footer>
-
-
-<!-- AI ASSISTANT -->
-<button class="ai-fab" id="ai-fab" aria-expanded="false" aria-controls="ai-panel" aria-label="Open the UnityWebWorks AI assistant">
-  <span class="ai-dot" aria-hidden="true"></span>
-  <span class="ai-open-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3.5"/><path d="M12 4.2V8"/><circle cx="12" cy="3.1" r="1.3" fill="currentColor" stroke="none"/><path d="M1.8 12.5v2.6M22.2 12.5v2.6"/><circle cx="9.1" cy="13" r="1.25" fill="currentColor" stroke="none"/><circle cx="14.9" cy="13" r="1.25" fill="currentColor" stroke="none"/><path d="M9.6 16.3h4.8"/></svg></span>
-  <svg class="ai-close-ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-</button>
-
-<div class="ai-panel" id="ai-panel" role="dialog" aria-modal="false" aria-label="UnityWebWorks AI assistant">
-  <div class="ai-head">
-    <span class="ai-head-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3.5"/><path d="M12 4.2V8"/><circle cx="12" cy="3.1" r="1.3" fill="currentColor" stroke="none"/><path d="M1.8 12.5v2.6M22.2 12.5v2.6"/><circle cx="9.1" cy="13" r="1.25" fill="currentColor" stroke="none"/><circle cx="14.9" cy="13" r="1.25" fill="currentColor" stroke="none"/><path d="M9.6 16.3h4.8"/></svg></span>
-    <div class="ai-head-txt">
-      <strong>UnityWebWorks Assistant</strong>
-      <span>AI agent &middot; replies instantly</span>
-    </div>
-  </div>
-
-  <div class="ai-log" id="ai-log" aria-live="polite" aria-atomic="false"></div>
-
-  <div class="ai-chips" id="ai-chips">
-    <button class="ai-chip" type="button">What does a website cost?</button>
-    <button class="ai-chip" type="button">What automations do you build?</button>
-    <button class="ai-chip" type="button">How long does it take?</button>
-  </div>
-
-  <div class="ai-foot">
-    <form class="ai-form" id="ai-form">
-      <textarea class="ai-input" id="ai-input" rows="1" maxlength="600" placeholder="Ask about pricing or automation&hellip;" aria-label="Your message"></textarea>
-      <button class="ai-send" id="ai-send" type="submit" aria-label="Send message">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-      </button>
-    </form>
-    <a class="ai-wa" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20saw%20UnityWebWorks%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Talk to Naveen on WhatsApp</a>
-  </div>
-</div>
-
-
-
-
-<script>
-  // Reveal on scroll
-  (function() {
-    const items = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      items.forEach(el => el.classList.add('in'));
-      return;
-    }
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('in');
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
-    items.forEach(el => io.observe(el));
-  })();
-
-  // Nav shadow on scroll
-  (function() {
-    const nav = document.getElementById('site-nav');
-    if (!nav) return;
-    const onScroll = () => {
-      nav.classList.toggle('scrolled', window.scrollY > 20);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-  })();
-
-  // Hamburger nav overlay
-  (function() {
-    const toggle = document.getElementById('nav-toggle');
-    const overlay = document.getElementById('nav-overlay');
-    if (!toggle || !overlay) return;
-    overlay.inert = true;
-    const close = () => {
-      overlay.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-label', 'Open menu');
-      overlay.inert = true;
-      document.body.classList.remove('nav-locked');
-    };
-    const open = () => {
-      overlay.classList.add('open');
-      toggle.setAttribute('aria-expanded', 'true');
-      toggle.setAttribute('aria-label', 'Close menu');
-      overlay.inert = false;
-      document.documentElement.style.setProperty('--menu-top', Math.ceil(toggle.closest('nav').getBoundingClientRect().bottom) + 'px');
-      document.body.classList.add('nav-locked');
-    };
-    toggle.addEventListener('click', () => {
-      overlay.classList.contains('open') ? close() : open();
-    });
-    window.addEventListener('resize', () => { if (window.innerWidth > 820) close(); });
-    overlay.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
-  })();
-
-  // Contact form -> WhatsApp
-  (function() {
-    const form = document.getElementById('contact-form');
-    const success = document.getElementById('form-success');
-    if (!form) return;
-    form.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const service = document.getElementById('service').value;
-      const message = document.getElementById('message').value.trim();
-      const text = "Hi Naveen, I am " + name + " (" + email + ").\n\nI am interested in: " + service + ".\n\n" + message;
-      const url = "https://wa.me/917729069137?text=" + encodeURIComponent(text);
-      success.hidden = false;
-      window.open(url, '_blank', 'noopener');
-    });
-  })();
-
-  // UGC videos: play on hover (desktop), tap to toggle (mobile)
-  (function() {
-    const videos = document.querySelectorAll('.ugc-video');
-    videos.forEach(v => {
-      const card = v.closest('.ugc-card');
-      if (!card) return;
-      // Desktop: play on hover
-      card.addEventListener('mouseenter', () => { v.play().catch(() => {}); });
-      card.addEventListener('mouseleave', () => { v.pause(); v.currentTime = 0; });
-      // Mobile / tap: toggle play
-      card.addEventListener('click', (e) => {
-        if (v.paused) {
-          v.play().catch(() => {});
-        } else {
-          v.pause();
-        }
-      });
-    });
-  })();
-
-  // Animated counters on hero stats
-  (function() {
-    const counters = document.querySelectorAll('[data-count]');
-    if (!counters.length) return;
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const animate = (el) => {
-      const target = parseInt(el.dataset.count, 10);
-      const suffix = el.dataset.suffix || '';
-      if (reducedMotion) { el.textContent = target + suffix; return; }
-      const duration = 1200;
-      const start = performance.now();
-      const step = (now) => {
-        const t = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - t, 3); // easeOutCubic
-        el.textContent = Math.round(target * eased) + suffix;
-        if (t < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    };
-    // Delay so counters start AFTER the hero fade-in finishes
-    setTimeout(() => counters.forEach(animate), 700);
-  })();
-
-  // Smooth scroll
-  document.querySelectorAll('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', function(e) {
-      const id = this.getAttribute('href').slice(1);
-      if (!id) return;
-      const el = document.getElementById(id);
-      if (!el) return;
-      e.preventDefault();
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  });
-</script>
-
-
-<script>
-(function () {
-  var fab = document.getElementById('ai-fab');
-  var panel = document.getElementById('ai-panel');
-  var log = document.getElementById('ai-log');
-  var form = document.getElementById('ai-form');
-  var input = document.getElementById('ai-input');
-  var send = document.getElementById('ai-send');
-  var chips = document.getElementById('ai-chips');
-  if (!fab || !panel || !log || !form || !input) return;
-
-  var WA = 'https://wa.me/917729069137';
-  var history = [];
-  var busy = false;
-  var started = false;
-  var offline = false;
-
-  /* Canned answers used when the API is unreachable or not configured yet,
-     so a prospect never sees a broken bot. */
-  var FALLBACKS = [
-    { re: /(price|pricing|cost|charge|budget|rate|quote|how much)/i,
-      a: 'Packages start at Rs 8,000 for a 3-5 page site, Rs 25,000 for a 10-15 page site with ads and CRM, and Rs 75,000 for a full web or mobile app. Every real quote comes after a 30-minute call.' },
-    { re: /(automat|n8n|zapier|whatsapp bot|chatbot|agent|workflow|reminder|booking)/i,
-      a: 'One booking and enquiry engine, already live in a restaurant ordering system and a lab test-booking platform. The same engine covers fee reminders, admission enquiries, appointment booking and WhatsApp lead capture.' },
-    { re: /(how long|time|timeline|deadline|deliver|weeks|days|fast)/i,
-      a: 'Most projects run 2-4 weeks. A Starter site is about 7 days, Growth 2-3 weeks, and a full app 4-6 weeks. You get a written scope and fixed price within 24 hours of the call.' },
-    { re: /(stack|tech|react|next|node|mongo|wordpress|shopify|built with)/i,
-      a: 'Default stack is Next.js, React, Node and MongoDB on Vercel. Simpler sites run on WordPress or static HTML, mobile on React Native, automation on n8n and Zapier.' },
-    { re: /(pay|payment|advance|invoice|gst|upi)/i,
-      a: '50% advance to start and 50% on delivery, by UPI, bank transfer or international wire, with a GST invoice. Retainers are billed on the 1st.' },
-    { re: /(own|source code|github|handover|hostage)/i,
-      a: 'You own everything. Source code goes to your GitHub, your Vercel account, your domain. Nothing is held back.' },
-    { re: /(service|what do you do|offer|help with)/i,
-      a: 'Websites, mobile apps, e-commerce, UI/UX, Google and Meta Ads with SEO, and AI and agentic automation. Six services, one developer, end to end.' },
-    { re: /(contact|call|talk|reach|whatsapp|book|meet)/i,
-      a: 'Book a 30-minute call on Calendly, or message Naveen on WhatsApp at +91 77290 69137. He answers personally.' }
-  ];
-
-  function fallbackFor(text) {
-    for (var i = 0; i < FALLBACKS.length; i++) {
-      if (FALLBACKS[i].re.test(text)) return FALLBACKS[i].a;
-    }
-    return 'I could not reach the assistant just now. Message Naveen on WhatsApp at +91 77290 69137 and he will answer you directly.';
-  }
-
-  function bubble(text, who) {
-    var el = document.createElement('div');
-    el.className = 'ai-msg ai-msg--' + who;
-    el.textContent = text;
-    log.appendChild(el);
-    log.scrollTop = log.scrollHeight;
-    return el;
-  }
-
-  function note(text) {
-    var el = document.createElement('div');
-    el.className = 'ai-msg ai-msg--note';
-    el.textContent = text;
-    log.appendChild(el);
-    log.scrollTop = log.scrollHeight;
-  }
-
-  function typing() {
-    var el = document.createElement('div');
-    el.className = 'ai-typing';
-    el.innerHTML = '<i></i><i></i><i></i>';
-    log.appendChild(el);
-    log.scrollTop = log.scrollHeight;
-    return el;
-  }
-
-  function greet() {
-    if (started) return;
-    started = true;
-    bubble('Hi, I am the UnityWebWorks assistant. Ask me about pricing, timelines, or what we can automate for your business.', 'bot');
-  }
-
-  function openPanel() {
-    panel.classList.add('open');
-    fab.setAttribute('aria-expanded', 'true');
-    fab.setAttribute('aria-label', 'Close the UnityWebWorks AI assistant');
-    greet();
-    setTimeout(function () { input.focus(); }, 260);
-  }
-
-  function closePanel() {
-    panel.classList.remove('open');
-    fab.setAttribute('aria-expanded', 'false');
-    fab.setAttribute('aria-label', 'Open the UnityWebWorks AI assistant');
-  }
-
-  fab.addEventListener('click', function () {
-    if (panel.classList.contains('open')) closePanel(); else openPanel();
-  });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && panel.classList.contains('open')) {
-      closePanel();
-      fab.focus();
-    }
-  });
-
-  if (chips) {
-    chips.addEventListener('click', function (e) {
-      var btn = e.target.closest('.ai-chip');
-      if (!btn || busy) return;
-      ask(btn.textContent.trim());
-      chips.remove();
-    });
-  }
-
-  input.addEventListener('input', function () {
-    input.style.height = 'auto';
-    input.style.height = Math.min(input.scrollHeight, 92) + 'px';
-  });
-
-  input.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' && !e.shiftKey) {
-      e.preventDefault();
-      form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', { cancelable: true }));
-    }
-  });
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var text = input.value.trim();
-    if (!text || busy) return;
-    input.value = '';
-    input.style.height = 'auto';
-    if (chips && chips.parentNode) chips.remove();
-    ask(text);
-  });
-
-  function finish(reply) {
-    bubble(reply, 'bot');
-    history.push({ role: 'assistant', content: reply });
-    if (history.length > 14) history = history.slice(-14);
-  }
-
-  function ask(text) {
-    busy = true;
-    send.disabled = true;
-    bubble(text, 'me');
-    history.push({ role: 'user', content: text });
-
-    if (offline) {
-      var t0 = typing();
-      setTimeout(function () { t0.remove(); finish(fallbackFor(text)); busy = false; send.disabled = false; }, 450);
-      return;
-    }
-
-    var ind = typing();
-
-    fetch('/api/chat', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ messages: history })
-    })
-      .then(function (r) {
-        return r.json().then(function (data) { return { ok: r.ok, status: r.status, data: data }; });
-      })
-      .then(function (res) {
-        ind.remove();
-        if (res.ok && res.data && res.data.reply) {
-          finish(res.data.reply);
-          return;
-        }
-        if (res.data && res.data.reply) {       /* rate limited, has its own message */
-          finish(res.data.reply);
-          return;
-        }
-        offline = true;                          /* stop hammering a dead endpoint */
-        finish(fallbackFor(text));
-        note('Answering from saved notes - the assistant is offline.');
-      })
-      .catch(function () {
-        ind.remove();
-        offline = true;
-        finish(fallbackFor(text));
-        note('Answering from saved notes - the assistant is offline.');
-      })
-      .then(function () {
-        busy = false;
-        send.disabled = false;
-        input.focus();
-      });
-  }
-})();
-</script>
-
-</body>
-</html>
+</head>
+<body>
+<nav id="site-nav">
+  <a href="index.html#top" class="logo" aria-label="UnityWebWorks home"><img class="logo-img" src="images/logo.png" alt="UnityWebWorks" width="200" height="38"></a>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-overlay">
+    <span></span><span></span><span></span>
+  </button>
+  <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="nav-cta">Book a Call</a>
+</nav>
+
+<div class="nav-overlay" id="nav-overlay">
+  <div class="nav-overlay-links">
+    <a href="index.html#top">Home</a>
+    <a href="index.html#services">Services</a>
+    <a href="index.html#automation">Automation</a>
+    <a href="index.html#projects">Work</a>
+    <a href="index.html#about">About</a>
+    <a href="index.html#pricing">Pricing</a>
+    <a href="index.html#faq">FAQs</a>
+  </div>
+  <div class="nav-overlay-ctas">
+    <a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-primary">Book a 30-min call →</a>
+    <a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20saw%20UnityWebWorks%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-secondary">WhatsApp me</a>
+  </div>
+</div>
+
+<section>
+<div class="svc-hero"><div class="wa-hero"><div>
+<div class="svc-crumbs"><a href="index.html">Home</a> <span>/</span> <a href="index.html#services">Services</a> <span>/</span> <span>WhatsApp Automation</span></div>
+<h1>WhatsApp Automation for Businesses in Hyderabad</h1>
+<p class="svc-lede">Customers get a reply, a booking and a reminder on WhatsApp, even when you are busy. Your team sees every enquiry in one dashboard.</p>
+<div class="svc-hero-ctas"><a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me &rarr;</a><a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a 30-min call</a></div>
+</div><div class="wa-phone"><div class="wa-top"><span class="wa-av">Y</span><span><b>Your Business</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Hi, are you open today? I want to book.</p><p class="wa-msg wa-out">Yes, we are open until 8 pm. Free times are 4:00, 5:30 and 7:00.</p><p class="wa-msg wa-in">5:30 please</p><p class="wa-msg wa-out">Booked for 5:30 pm today. I will send you a reminder one hour before.</p></div></div></div></div>
+</section>
+
+<section>
+<div class="svc-section-head reveal"><span class="eyebrow">How it works</span><h2>What happens after one message</h2></div>
+<ol class="fl"><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>Customer sends a message</b><small>At any time, day or night</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span><b>They get a reply</b><small>Answers, prices or free times</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><b>The booking is made</b><small>Or the enquiry is saved</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></span><b>Your team gets an alert</b><small>With the customer details</small></li><li><span class="fl-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><b>Reminders go out</b><small>Before the visit or due date</small></li></ol>
+</section>
+
+<section id="business">
+<div class="svc-section-head reveal"><span class="eyebrow">Your business</span><h2>See how it works for your business</h2><p>Choose your business type. The chat and dashboard show an example of what I can build.</p></div>
+<div class="biz-tabs" role="group" aria-label="Choose a business type">
+<button type="button" class="biz-tab" data-biz="clinic" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Clinics &amp; labs</span></button>
+<button type="button" class="biz-tab" data-biz="food" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 3c-2 1-3 4-3 8h3v10"/></svg><span>Restaurants</span></button>
+<button type="button" class="biz-tab" data-biz="salon" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 8 20 19M8.5 16 20 5"/></svg><span>Salons</span></button>
+<button type="button" class="biz-tab" data-biz="school" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V17c3 2.5 9 2.5 12 0v-5.5"/></svg><span>Schools</span></button>
+<button type="button" class="biz-tab" data-biz="estate" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h14V10M10 21v-6h4v6"/></svg><span>Real estate</span></button>
+<button type="button" class="biz-tab" data-biz="coach" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg><span>Coaching centres</span></button>
+<button type="button" class="biz-tab" data-biz="inst" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M10 21V10M14 21V10M19 21V10M3 10l9-6 9 6z"/></svg><span>Colleges &amp; institutions</span></button>
+<button type="button" class="biz-tab" data-biz="shop" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1-5H5zM5 9v12h14V9M10 21v-6h4v6"/></svg><span>Shops &amp; services</span></button>
+</div>
+<div class="biz-panel" id="biz-clinic"><h3>WhatsApp automation for clinics &amp; labs</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">C</span><span><b>City Care Clinic</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Can I see the doctor tomorrow?</p><p class="wa-msg wa-out">Yes. Free times are 10:30, 11:15 and 5:00. Which one suits you?</p><p class="wa-msg wa-in">11:15</p><p class="wa-msg wa-out">Booked for tomorrow, 11:15 am. I will remind you in the morning.</p></div></div><div class="db"><div class="db-side"><strong>City Care Clinic</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Appointments</small><b>18</b></div><div class="db-stat"><small>Confirmed</small><b>15</b></div><div class="db-stat"><small>Reminders sent</small><b>12</b></div></div><div class="db-cols"><div class="db-box"><h4>Appointments</h4><ul><li><span><b>Ravi K.</b><small>10:30 am</small></span><em>Confirmed</em></li><li><span><b>Sana M.</b><small>11:15 am</small></span><em>Reminder sent</em></li><li><span><b>Kiran P.</b><small>5:00 pm</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:40%"><u>M</u></i><i style="height:55%"><u>T</u></i><i style="height:48%"><u>W</u></i><i style="height:70%"><u>T</u></i><i style="height:62%"><u>F</u></i><i style="height:85%" class=top><u>S</u></i><i style="height:50%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Appointment booking and confirmation</li><li>Reminders before the visit</li><li>Alert when a lab report is ready to collect</li></ul></div>
+<div class="biz-panel" id="biz-food"><h3>WhatsApp automation for restaurants</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">S</span><span><b>Spice Table</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Table for 6 on Saturday night?</p><p class="wa-msg wa-out">Yes. We have 7:30 pm or 9:00 pm. Which time?</p><p class="wa-msg wa-in">7:30</p><p class="wa-msg wa-out">Your table for 6 is booked for Saturday, 7:30 pm. See you then.</p></div></div><div class="db"><div class="db-side"><strong>Spice Table</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Table bookings</small><b>24</b></div><div class="db-stat"><small>New orders</small><b>31</b></div><div class="db-stat"><small>Enquiries</small><b>9</b></div></div><div class="db-cols"><div class="db-box"><h4>Bookings and orders</h4><ul><li><span><b>Anil R.</b><small>Table for 6, 7:30 pm</small></span><em>Confirmed</em></li><li><span><b>Order 1042</b><small>2 items, pickup</small></span><em>Preparing</em></li><li><span><b>Meena S.</b><small>Birthday, 20 guests</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:35%"><u>M</u></i><i style="height:42%"><u>T</u></i><i style="height:50%"><u>W</u></i><i style="height:58%"><u>T</u></i><i style="height:80%"><u>F</u></i><i style="height:100%" class=top><u>S</u></i><i style="height:92%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Table and party bookings</li><li>Order updates to the customer</li><li>New order alert for the kitchen</li></ul></div>
+<div class="biz-panel" id="biz-salon"><h3>WhatsApp automation for salons</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">G</span><span><b>Glow Studio</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Haircut on Sunday morning?</p><p class="wa-msg wa-out">Sunday has 10:00 and 11:30 free. Which one?</p><p class="wa-msg wa-in">10:00 please</p><p class="wa-msg wa-out">Done. Haircut on Sunday at 10:00 am. Reply CHANGE to move it.</p></div></div><div class="db"><div class="db-side"><strong>Glow Studio</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Visits booked</small><b>22</b></div><div class="db-stat"><small>Reminders sent</small><b>19</b></div><div class="db-stat"><small>To rebook</small><b>6</b></div></div><div class="db-cols"><div class="db-box"><h4>Visits</h4><ul><li><span><b>Priya N.</b><small>Haircut, Sun 10:00</small></span><em>Confirmed</em></li><li><span><b>Asha V.</b><small>Facial, Sun 12:00</small></span><em>Reminder sent</em></li><li><span><b>Divya T.</b><small>Colour, 6 weeks ago</small></span><em class=is-new>Follow up</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:30%"><u>M</u></i><i style="height:38%"><u>T</u></i><i style="height:45%"><u>W</u></i><i style="height:52%"><u>T</u></i><i style="height:66%"><u>F</u></i><i style="height:95%"><u>S</u></i><i style="height:100%" class=top><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Slot booking without phone calls</li><li>Reminders to reduce missed visits</li><li>A message when it is time to visit again</li></ul></div>
+<div class="biz-panel" id="biz-school"><h3>WhatsApp automation for schools</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">G</span><span><b>Green Valley School</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Is admission open for class 5?</p><p class="wa-msg wa-out">Yes. May I have your child's name and present class?</p><p class="wa-msg wa-in">Arjun, class 4</p><p class="wa-msg wa-out">Thank you. The office will call you today. Would you like to book a campus visit?</p></div></div><div class="db"><div class="db-side"><strong>Green Valley School</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Admission enquiries</small><b>27</b></div><div class="db-stat"><small>Campus visits</small><b>11</b></div><div class="db-stat"><small>Fee reminders</small><b>140</b></div></div><div class="db-cols"><div class="db-box"><h4>Admission enquiries</h4><ul><li><span><b>Arjun</b><small>Class 5</small></span><em>Visit booked</em></li><li><span><b>Lakshmi</b><small>Class 1</small></span><em class=is-new>Call today</em></li><li><span><b>Farhan</b><small>Class 8</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:60%"><u>M</u></i><i style="height:72%"><u>T</u></i><i style="height:66%"><u>W</u></i><i style="height:80%"><u>T</u></i><i style="height:90%" class=top><u>F</u></i><i style="height:44%"><u>S</u></i><i style="height:20%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Admission enquiry replies</li><li>Fee reminders before the due date</li><li>Notices for holidays, exams and meetings</li></ul></div>
+<div class="biz-panel" id="biz-estate"><h3>WhatsApp automation for real estate</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">P</span><span><b>Prime Homes</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">I want a 2 BHK near Kompally</p><p class="wa-msg wa-out">Sure. What is your budget, and when do you plan to buy?</p><p class="wa-msg wa-in">60 lakh, in 3 months</p><p class="wa-msg wa-out">Thank you. Our agent will share matching homes. Is Saturday good for a site visit?</p></div></div><div class="db"><div class="db-side"><strong>Prime Homes</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>New leads</small><b>34</b></div><div class="db-stat"><small>Site visits</small><b>12</b></div><div class="db-stat"><small>Follow-ups due</small><b>8</b></div></div><div class="db-cols"><div class="db-box"><h4>Leads by stage</h4><ul><li><span><b>Suresh G.</b><small>2 BHK, 3 months</small></span><em>Site visit</em></li><li><span><b>Nikhil A.</b><small>Plot, this month</small></span><em class=is-new>Call today</em></li><li><span><b>Reshma B.</b><small>3 BHK, 1 year</small></span><em class=is-new>Follow up</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:45%"><u>M</u></i><i style="height:62%"><u>T</u></i><i style="height:58%"><u>W</u></i><i style="height:74%"><u>T</u></i><i style="height:70%"><u>F</u></i><i style="height:100%" class=top><u>S</u></i><i style="height:88%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Asks budget, area and timing</li><li>Sends each lead to the right agent</li><li>Site visit booking and follow-ups</li></ul></div>
+<div class="biz-panel" id="biz-coach"><h3>WhatsApp automation for coaching centres</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">R</span><span><b>Rank Academy</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Do you have a NEET evening batch?</p><p class="wa-msg wa-out">Yes. The next batch starts on Monday at 5 pm. Do you want a demo class?</p><p class="wa-msg wa-in">Yes</p><p class="wa-msg wa-out">Your demo class is booked for Friday, 5 pm. The address is on its way.</p></div></div><div class="db"><div class="db-side"><strong>Rank Academy</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Course enquiries</small><b>41</b></div><div class="db-stat"><small>Demo classes</small><b>16</b></div><div class="db-stat"><small>Fees due</small><b>13</b></div></div><div class="db-cols"><div class="db-box"><h4>Student enquiries</h4><ul><li><span><b>Harika</b><small>NEET evening</small></span><em>Demo booked</em></li><li><span><b>Vamsi</b><small>JEE weekend</small></span><em class=is-new>Call today</em></li><li><span><b>Zoya</b><small>Class 10 maths</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:55%"><u>M</u></i><i style="height:70%"><u>T</u></i><i style="height:64%"><u>W</u></i><i style="height:78%"><u>T</u></i><i style="height:85%" class=top><u>F</u></i><i style="height:60%"><u>S</u></i><i style="height:35%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Course details and batch timings</li><li>Demo class booking</li><li>Fee and class reminders</li></ul></div>
+<div class="biz-panel" id="biz-inst"><h3>WhatsApp automation for colleges &amp; institutions</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">S</span><span><b>Sunrise College</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">How do I apply for B.Com?</p><p class="wa-msg wa-out">I will send the document list and the last date. Shall I book your admission visit too?</p><p class="wa-msg wa-in">Yes, tomorrow</p><p class="wa-msg wa-out">Booked for tomorrow, 11 am, at the admissions desk.</p></div></div><div class="db"><div class="db-side"><strong>Sunrise College</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Applications</small><b>63</b></div><div class="db-stat"><small>Documents pending</small><b>21</b></div><div class="db-stat"><small>Visits today</small><b>9</b></div></div><div class="db-cols"><div class="db-box"><h4>Applications</h4><ul><li><span><b>Sneha R.</b><small>B.Com</small></span><em class=is-new>Docs pending</em></li><li><span><b>Imran K.</b><small>BCA</small></span><em>Visit booked</em></li><li><span><b>Pooja D.</b><small>MBA</small></span><em class=is-new>New</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:50%"><u>M</u></i><i style="height:64%"><u>T</u></i><i style="height:72%"><u>W</u></i><i style="height:68%"><u>T</u></i><i style="height:88%" class=top><u>F</u></i><i style="height:40%"><u>S</u></i><i style="height:18%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Answers to common admission questions</li><li>Document and deadline reminders</li><li>Enquiries sorted by department</li></ul></div>
+<div class="biz-panel" id="biz-shop"><h3>WhatsApp automation for shops &amp; services</h3><div class="biz-row"><div class="wa-phone"><div class="wa-top"><span class="wa-av">H</span><span><b>Home Fix Services</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">My AC is not cooling</p><p class="wa-msg wa-out">We can help. Please share your area and a good time for a visit.</p><p class="wa-msg wa-in">Uppal, after 4 pm</p><p class="wa-msg wa-out">Booked for today, 4 to 6 pm. The technician will call before coming.</p></div></div><div class="db"><div class="db-side"><strong>Home Fix Services</strong><span class=on><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg>Overview</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Enquiries</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Bookings</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg>Reminders</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Customers</span></div><div class="db-main"><div class="db-head"><b>Overview</b><small>Example with sample data</small></div><div class="db-stats"><div class="db-stat"><small>Service requests</small><b>19</b></div><div class="db-stat"><small>Assigned</small><b>14</b></div><div class="db-stat"><small>Reviews asked</small><b>11</b></div></div><div class="db-cols"><div class="db-box"><h4>Service requests</h4><ul><li><span><b>Uppal</b><small>AC service, 4 pm</small></span><em>Assigned</em></li><li><span><b>Tarnaka</b><small>Washing machine</small></span><em class=is-new>New</em></li><li><span><b>Habsiguda</b><small>Fridge repair</small></span><em>Done</em></li></ul></div><div class="db-box"><h4>Messages this week</h4><div class="db-bars" aria-hidden="true"><i style="height:42%"><u>M</u></i><i style="height:50%"><u>T</u></i><i style="height:60%"><u>W</u></i><i style="height:56%"><u>T</u></i><i style="height:74%"><u>F</u></i><i style="height:90%" class=top><u>S</u></i><i style="height:48%"><u>S</u></i></div></div></div></div></div></div><ul class="biz-run"><li>Service and product enquiries</li><li>Job alerts to your staff</li><li>A review request after the work is done</li></ul></div>
+</section>
+
+<section>
+<div class="svc-section-head reveal"><span class="eyebrow">Services</span><h2>What I can automate for you</h2><p>Start with one task. Add more when the first one works well.</p></div>
+<div class="svc-features"><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Instant replies</h3><p>Answer common questions about price, timing and location.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>Bookings</h3><p>Show free times, take the booking and send a confirmation.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></span><h3>Reminders</h3><p>Remind customers about visits, classes, fees and renewals.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg></span><h3>Leads to your CRM</h3><p>Save every enquiry with name, number, need and stage.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.500 12H12l4.500-5M12 12l4.500 5"/></svg></span><h3>Follow-ups</h3><p>Message people who asked but did not book.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg></span><h3>AI assistant</h3><p>Understands normal typing and passes hard questions to your staff.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg></span><h3>Team alerts</h3><p>Send each enquiry to the right person on WhatsApp or email.</p></div><div class="svc-feature reveal"><span class="ic-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg></span><h3>Reports</h3><p>See enquiries, bookings and follow-ups in one dashboard.</p></div></div>
+</section>
+
+<section>
+<div class="svc-section-head reveal"><span class="eyebrow">Tools and skills</span><h2>Your tools, connected</h2><p>You do not need to learn these tools. I connect them, and your team uses WhatsApp and one dashboard.</p></div>
+<div class="hub"><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><b>WhatsApp Cloud API</b><small>The official way to send and receive messages</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.500 12H12l4.500-5M12 12l4.500 5"/></svg><span><b>n8n</b><small>Connects each step</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span><b>CRM</b><small>Keeps leads and customers</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M11 9v12"/></svg><span><b>Google Sheets</b><small>Simple lists and reports</small></span></li></ul><div class="hub-mid">Your<br>business</div><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Calendar</b><small>Free times and bookings</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01"/></svg><span><b>AI models</b><small>Understand customer questions</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><span><b>Node.js and MongoDB</b><small>Custom dashboards and data</small></span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg><span><b>Email and Zapier</b><small>Alerts and other apps</small></span></li></ul></div>
+</section>
+
+<section>
+<div class="svc-section-head reveal"><span class="eyebrow">Process</span><h2>How I build your automation</h2></div>
+<ol class="proc"><li><span>1</span><div><h3>Map your process</h3><p>You show me how you handle enquiries today. We choose the first task to automate.</p></div></li><li><span>2</span><div><h3>Design the messages</h3><p>I write the replies, reminders and alerts. You approve every message.</p></div></li><li><span>3</span><div><h3>Build and test</h3><p>I connect WhatsApp, your CRM and n8n, then test it with real situations.</p></div></li><li><span>4</span><div><h3>Go live</h3><p>Your team learns the dashboard. I watch the first messages and fix problems.</p></div></li></ol>
+</section>
+
+<section id="pricing">
+<div class="svc-section-head reveal"><span class="eyebrow">Cost</span><h2>What WhatsApp automation costs</h2><p>There are up to three separate costs. I list each one in your quote.</p></div>
+<div class="cost-cards"><div class="cost-card reveal"><small>Paid to UnityWebWorks</small><h3>Setup</h3><p>Building the flow, writing messages, connecting your tools and testing. You get a fixed price in writing.</p><b>Custom quote</b></div><div class="cost-card reveal"><small>Charged by Meta</small><h3>WhatsApp messages</h3><p>Meta charges for messages it delivers from your business to customers. The rate depends on the message type and country.</p><b>Based on use</b></div><div class="cost-card reveal"><small>Optional, monthly</small><h3>Support</h3><p>Changes to messages, new flows and checking that everything keeps working.</p><b>Custom quote</b></div></div>
+</section>
+
+<section>
+<div class="svc-cta-band reveal"><h2>Try a working demo</h2><p>Open the booking page I built and see how a customer picks a time.</p><div class="svc-hero-ctas"><a href="https://booking.unitywebworks.com/demo/book" target="_blank" rel="noopener" class="btn btn-primary">Open the booking demo &rarr;</a><a href="product-whatsapp-bookings.html" class="btn btn-secondary">About WhatsApp Bookings</a></div></div>
+</section>
+
+<section id="faq">
+<div class="svc-section-head reveal"><span class="eyebrow">Questions</span><h2>WhatsApp automation questions</h2></div>
+<div class="faq-list reveal"><details class="faq-item"><summary>How much does WhatsApp automation cost in Hyderabad?</summary><p>It depends on the number of flows and the tools to connect. A simple reply and booking flow costs less than a full CRM with several teams. I send a written scope and fixed price within 24 hours of our call.</p></details><details class="faq-item"><summary>Does WhatsApp charge for each message?</summary><p>Meta charges for messages delivered from a business to a customer, with some free messages. Messages customers send to you are not charged. Rates can change, so check <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener">Meta's current pricing</a>.</p></details><details class="faq-item"><summary>Can I keep my present WhatsApp number?</summary><p>It depends on how the number is used now. I check this with you before any work starts, so you do not lose access to your chats.</p></details><details class="faq-item"><summary>Can I send offers to all my customers?</summary><p>Only to people who agreed to get messages from you. WhatsApp also needs to approve the message template first. Sending to bought number lists can get your account blocked.</p></details><details class="faq-item"><summary>Can a real person take over the chat?</summary><p>Yes. The assistant can pass the chat to your staff when a question is difficult or the customer asks for a person.</p></details><details class="faq-item"><summary>Do I need a CRM before I start?</summary><p>No. We can start with a Google Sheet or a simple dashboard. If you already use a CRM, I check whether it can be connected.</p></details><details class="faq-item"><summary>What is the difference between automation and an AI assistant?</summary><p>Automation follows fixed steps, such as sending a reminder one day before a visit. An AI assistant reads what the customer wrote and works out a reply. Many businesses can use both.</p></details></div>
+</section>
+
+<section>
+<div class="svc-section-head reveal"><span class="eyebrow">Explore</span><h2>Other services</h2><p>Read how to <a href="blog-whatsapp-bookings.html">run appointments through WhatsApp</a>, or see <a href="products.html">more products I have built</a>.</p></div>
+<div class="svc-other-services reveal"><a href="service-web-design.html">Web Design &amp; Development</a><a href="service-mobile-apps.html">Mobile App Development</a><a href="service-ecommerce.html">E-commerce Development</a><a href="service-ui-ux.html">UI/UX Design</a><a href="service-marketing-seo.html">Digital Marketing &amp; SEO</a></div>
+</section>
+
+<section>
+<div class="svc-cta-band reveal"><h2>What should WhatsApp do for your business?</h2><p>Tell me your business type and the one task that takes most of your time. I will reply within one business day.</p><div class="svc-hero-ctas"><a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me &rarr;</a><a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a 30-min call</a></div></div>
+</section>
+
+<script>
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.biz-tab')), panels = [].slice.call(document.querySelectorAll('.biz-panel'));
+  function show(key) {
+    tabs.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.biz === key)); });
+    panels.forEach(function (p) { p.hidden = p.id !== 'biz-' + key; });
+  }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.biz); }); });
+  show(tabs[0].dataset.biz);
+})();
+</script>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html#top" class="logo footer-wordmark" aria-label="UnityWebWorks home">Unity<span>Web</span>Works</a>
+      <p>Websites, apps, ads and automation built directly by the founder. Hyderabad-based, serving Medak, Hyderabad, Telangana, India and worldwide.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="service-web-design.html">Websites</a></li>
+        <li><a href="service-mobile-apps.html">Mobile apps</a></li>
+        <li><a href="service-marketing-seo.html">Google &amp; Meta Ads</a></li>
+        <li><a href="service-ai-automation.html">Automation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Work</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="index.html#ugc">UGC</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="https://wa.me/917729069137" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="mailto:hello@unitywebworks.com">hello@unitywebworks.com</a></li>
+        <li><a href="mailto:naveen@unitywebworks.com">naveen@unitywebworks.com</a></li>
+        <li><a href="mailto:contact@unitywebworks.com">contact@unitywebworks.com</a></li>
+        <li><a href="https://www.instagram.com/unitywebworks/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/kasula-naveen-kumar-65073226b/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/naveenkasula27-hub" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 UnityWebWorks · Built by Naveen Kasula</span>
+    <span>Hyderabad, Telangana, India</span>
+  </div>
+</footer>
+
+
+<!-- AI ASSISTANT -->
+<button class="ai-fab" id="ai-fab" aria-expanded="false" aria-controls="ai-panel" aria-label="Open the UnityWebWorks AI assistant">
+  <span class="ai-dot" aria-hidden="true"></span>
+  <span class="ai-open-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3.5"/><path d="M12 4.2V8"/><circle cx="12" cy="3.1" r="1.3" fill="currentColor" stroke="none"/><path d="M1.8 12.5v2.6M22.2 12.5v2.6"/><circle cx="9.1" cy="13" r="1.25" fill="currentColor" stroke="none"/><circle cx="14.9" cy="13" r="1.25" fill="currentColor" stroke="none"/><path d="M9.6 16.3h4.8"/></svg></span>
+  <svg class="ai-close-ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+</button>
+
+<div class="ai-panel" id="ai-panel" role="dialog" aria-modal="false" aria-label="UnityWebWorks AI assistant">
+  <div class="ai-head">
+    <span class="ai-head-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="8" width="16" height="11" rx="3.5"/><path d="M12 4.2V8"/><circle cx="12" cy="3.1" r="1.3" fill="currentColor" stroke="none"/><path d="M1.8 12.5v2.6M22.2 12.5v2.6"/><circle cx="9.1" cy="13" r="1.25" fill="currentColor" stroke="none"/><circle cx="14.9" cy="13" r="1.25" fill="currentColor" stroke="none"/><path d="M9.6 16.3h4.8"/></svg></span>
+    <div class="ai-head-txt">
+      <strong>UnityWebWorks Assistant</strong>
+      <span>AI agent &middot; replies instantly</span>
+    </div>
+  </div>
+
+  <div class="ai-log" id="ai-log" aria-live="polite" aria-atomic="false"></div>
+
+  <div class="ai-chips" id="ai-chips">
+    <button class="ai-chip" type="button">What does a website cost?</button>
+    <button class="ai-chip" type="button">What automations do you build?</button>
+    <button class="ai-chip" type="button">How long does it take?</button>
+  </div>
+
+  <div class="ai-foot">
+    <form class="ai-form" id="ai-form">
+      <textarea class="ai-input" id="ai-input" rows="1" maxlength="600" placeholder="Ask about pricing or automation&hellip;" aria-label="Your message"></textarea>
+      <button class="ai-send" id="ai-send" type="submit" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+    <a class="ai-wa" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20saw%20UnityWebWorks%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> Talk to Naveen on WhatsApp</a>
+  </div>
+</div>
+
+
+
+
+<script>
+  // Reveal on scroll
+  (function() {
+    const items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(el => el.classList.add('in'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+    items.forEach(el => io.observe(el));
+  })();
+
+  // Nav shadow on scroll
+  (function() {
+    const nav = document.getElementById('site-nav');
+    if (!nav) return;
+    const onScroll = () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  // Hamburger nav overlay
+  (function() {
+    const toggle = document.getElementById('nav-toggle');
+    const overlay = document.getElementById('nav-overlay');
+    if (!toggle || !overlay) return;
+    overlay.inert = true;
+    const close = () => {
+      overlay.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Open menu');
+      overlay.inert = true;
+      document.body.classList.remove('nav-locked');
+    };
+    const open = () => {
+      overlay.classList.add('open');
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.setAttribute('aria-label', 'Close menu');
+      overlay.inert = false;
+      document.documentElement.style.setProperty('--menu-top', Math.ceil(toggle.closest('nav').getBoundingClientRect().bottom) + 'px');
+      document.body.classList.add('nav-locked');
+    };
+    toggle.addEventListener('click', () => {
+      overlay.classList.contains('open') ? close() : open();
+    });
+    window.addEventListener('resize', () => { if (window.innerWidth > 820) close(); });
+    overlay.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+  })();
+
+  // Contact form -> WhatsApp
+  (function() {
+    const form = document.getElementById('contact-form');
+    const success = document.getElementById('form-success');
+    if (!form) return;
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+      const message = document.getElementById('message').value.trim();
+      const text = "Hi Naveen, I am " + name + " (" + email + ").\n\nI am interested in: " + service + ".\n\n" + message;
+      const url = "https://wa.me/917729069137?text=" + encodeURIComponent(text);
+      success.hidden = false;
+      window.open(url, '_blank', 'noopener');
+    });
+  })();
+
+  // UGC videos: play on hover (desktop), tap to toggle (mobile)
+  (function() {
+    const videos = document.querySelectorAll('.ugc-video');
+    videos.forEach(v => {
+      const card = v.closest('.ugc-card');
+      if (!card) return;
+      // Desktop: play on hover
+      card.addEventListener('mouseenter', () => { v.play().catch(() => {}); });
+      card.addEventListener('mouseleave', () => { v.pause(); v.currentTime = 0; });
+      // Mobile / tap: toggle play
+      card.addEventListener('click', (e) => {
+        if (v.paused) {
+          v.play().catch(() => {});
+        } else {
+          v.pause();
+        }
+      });
+    });
+  })();
+
+  // Animated counters on hero stats
+  (function() {
+    const counters = document.querySelectorAll('[data-count]');
+    if (!counters.length) return;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const animate = (el) => {
+      const target = parseInt(el.dataset.count, 10);
+      const suffix = el.dataset.suffix || '';
+      if (reducedMotion) { el.textContent = target + suffix; return; }
+      const duration = 1200;
+      const start = performance.now();
+      const step = (now) => {
+        const t = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - t, 3); // easeOutCubic
+        el.textContent = Math.round(target * eased) + suffix;
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    // Delay so counters start AFTER the hero fade-in finishes
+    setTimeout(() => counters.forEach(animate), 700);
+  })();
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const id = this.getAttribute('href').slice(1);
+      if (!id) return;
+      const el = document.getElementById(id);
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+
+
+<script>
+(function () {
+  var fab = document.getElementById('ai-fab');
+  var panel = document.getElementById('ai-panel');
+  var log = document.getElementById('ai-log');
+  var form = document.getElementById('ai-form');
+  var input = document.getElementById('ai-input');
+  var send = document.getElementById('ai-send');
+  var chips = document.getElementById('ai-chips');
+  if (!fab || !panel || !log || !form || !input) return;
+
+  var WA = 'https://wa.me/917729069137';
+  var history = [];
+  var busy = false;
+  var started = false;
+  var offline = false;
+
+  /* Canned answers used when the API is unreachable or not configured yet,
+     so a prospect never sees a broken bot. */
+  var FALLBACKS = [
+    { re: /(price|pricing|cost|charge|budget|rate|quote|how much)/i,
+      a: 'Packages start at Rs 8,000 for a 3-5 page site, Rs 25,000 for a 10-15 page site with ads and CRM, and Rs 75,000 for a full web or mobile app. Every real quote comes after a 30-minute call.' },
+    { re: /(automat|n8n|zapier|whatsapp bot|chatbot|agent|workflow|reminder|booking)/i,
+      a: 'One booking and enquiry engine, already live in a restaurant ordering system and a lab test-booking platform. The same engine covers fee reminders, admission enquiries, appointment booking and WhatsApp lead capture.' },
+    { re: /(how long|time|timeline|deadline|deliver|weeks|days|fast)/i,
+      a: 'Most projects run 2-4 weeks. A Starter site is about 7 days, Growth 2-3 weeks, and a full app 4-6 weeks. You get a written scope and fixed price within 24 hours of the call.' },
+    { re: /(stack|tech|react|next|node|mongo|wordpress|shopify|built with)/i,
+      a: 'Default stack is Next.js, React, Node and MongoDB on Vercel. Simpler sites run on WordPress or static HTML, mobile on React Native, automation on n8n and Zapier.' },
+    { re: /(pay|payment|advance|invoice|gst|upi)/i,
+      a: '50% advance to start and 50% on delivery, by UPI, bank transfer or international wire, with a GST invoice. Retainers are billed on the 1st.' },
+    { re: /(own|source code|github|handover|hostage)/i,
+      a: 'You own everything. Source code goes to your GitHub, your Vercel account, your domain. Nothing is held back.' },
+    { re: /(service|what do you do|offer|help with)/i,
+      a: 'Websites, mobile apps, e-commerce, UI/UX, Google and Meta Ads with SEO, and AI and agentic automation. Six services, one developer, end to end.' },
+    { re: /(contact|call|talk|reach|whatsapp|book|meet)/i,
+      a: 'Book a 30-minute call on Calendly, or message Naveen on WhatsApp at +91 77290 69137. He answers personally.' }
+  ];
+
+  function fallbackFor(text) {
+    for (var i = 0; i < FALLBACKS.length; i++) {
+      if (FALLBACKS[i].re.test(text)) return FALLBACKS[i].a;
+    }
+    return 'I could not reach the assistant just now. Message Naveen on WhatsApp at +91 77290 69137 and he will answer you directly.';
+  }
+
+  function bubble(text, who) {
+    var el = document.createElement('div');
+    el.className = 'ai-msg ai-msg--' + who;
+    el.textContent = text;
+    log.appendChild(el);
+    log.scrollTop = log.scrollHeight;
+    return el;
+  }
+
+  function note(text) {
+    var el = document.createElement('div');
+    el.className = 'ai-msg ai-msg--note';
+    el.textContent = text;
+    log.appendChild(el);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  function typing() {
+    var el = document.createElement('div');
+    el.className = 'ai-typing';
+    el.innerHTML = '<i></i><i></i><i></i>';
+    log.appendChild(el);
+    log.scrollTop = log.scrollHeight;
+    return el;
+  }
+
+  function greet() {
+    if (started) return;
+    started = true;
+    bubble('Hi, I am the UnityWebWorks assistant. Ask me about pricing, timelines, or what we can automate for your business.', 'bot');
+  }
+
+  function openPanel() {
+    panel.classList.add('open');
+    fab.setAttribute('aria-expanded', 'true');
+    fab.setAttribute('aria-label', 'Close the UnityWebWorks AI assistant');
+    greet();
+    setTimeout(function () { input.focus(); }, 260);
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    fab.setAttribute('aria-expanded', 'false');
+    fab.setAttribute('aria-label', 'Open the UnityWebWorks AI assistant');
+  }
+
+  fab.addEventListener('click', function () {
+    if (panel.classList.contains('open')) closePanel(); else openPanel();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('open')) {
+      closePanel();
+      fab.focus();
+    }
+  });
+
+  if (chips) {
+    chips.addEventListener('click', function (e) {
+      var btn = e.target.closest('.ai-chip');
+      if (!btn || busy) return;
+      ask(btn.textContent.trim());
+      chips.remove();
+    });
+  }
+
+  input.addEventListener('input', function () {
+    input.style.height = 'auto';
+    input.style.height = Math.min(input.scrollHeight, 92) + 'px';
+  });
+
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit', { cancelable: true }));
+    }
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var text = input.value.trim();
+    if (!text || busy) return;
+    input.value = '';
+    input.style.height = 'auto';
+    if (chips && chips.parentNode) chips.remove();
+    ask(text);
+  });
+
+  function finish(reply) {
+    bubble(reply, 'bot');
+    history.push({ role: 'assistant', content: reply });
+    if (history.length > 14) history = history.slice(-14);
+  }
+
+  function ask(text) {
+    busy = true;
+    send.disabled = true;
+    bubble(text, 'me');
+    history.push({ role: 'user', content: text });
+
+    if (offline) {
+      var t0 = typing();
+      setTimeout(function () { t0.remove(); finish(fallbackFor(text)); busy = false; send.disabled = false; }, 450);
+      return;
+    }
+
+    var ind = typing();
+
+    fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ messages: history })
+    })
+      .then(function (r) {
+        return r.json().then(function (data) { return { ok: r.ok, status: r.status, data: data }; });
+      })
+      .then(function (res) {
+        ind.remove();
+        if (res.ok && res.data && res.data.reply) {
+          finish(res.data.reply);
+          return;
+        }
+        if (res.data && res.data.reply) {       /* rate limited, has its own message */
+          finish(res.data.reply);
+          return;
+        }
+        offline = true;                          /* stop hammering a dead endpoint */
+        finish(fallbackFor(text));
+        note('Answering from saved notes - the assistant is offline.');
+      })
+      .catch(function () {
+        ind.remove();
+        offline = true;
+        finish(fallbackFor(text));
+        note('Answering from saved notes - the assistant is offline.');
+      })
+      .then(function () {
+        busy = false;
+        send.disabled = false;
+        input.focus();
+      });
+  }
+})();
+</script>
+
+</body>
+</html>
