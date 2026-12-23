@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14213D">
+<title>Connect your WhatsApp | UnityWebWorks</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Connect your business WhatsApp number to UnityWebWorks so your bookings, reminders and enquiries run on WhatsApp.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Poppins:wght@500;600;700&amp;display=swap">
+<style>
+  :root {
+    --orange:#FF6A1F; --navy:#14213D; --amber:#FFA55C; --slate:#6B7280; --pale:#FFE4D1;
+    --cloud:#F8F8F8; --line:#E6E8EC; --ok:#14213D;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family: Lato, system-ui, sans-serif; color: var(--navy); background: var(--cloud); line-height: 1.6; }
+  h1, h2, h3, .btn, .tag { font-family: Poppins, system-ui, sans-serif; }
+  a { color: var(--navy); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header + hero */
+  .hero {
+    position: relative; overflow: hidden; color: #fff; background: var(--navy);
+    padding: 22px 0 96px;
+  }
+  .hero::before {
+    content:""; position:absolute; inset:0;
+    background-image: radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .hero::after {
+    content:""; position:absolute; width:520px; height:520px; right:-160px; top:-180px; border-radius:50%;
+    background: radial-gradient(circle, rgba(255,106,31,.35), transparent 65%);
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+  .top { display:flex; align-items:center; justify-content:space-between; margin-bottom: 56px; }
+  .top img { height: 34px; width: auto; display:block; }
+  .top a.logo-tile { background:#fff; border-radius: 12px; padding: 8px 14px; opacity:1; }
+  .top a { color:#fff; text-decoration:none; font-size:.92rem; opacity:.85; }
+  .top a:hover { opacity:1; }
+  .tag { display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+         color: var(--amber); border:1px solid rgba(255,165,92,.45); border-radius:999px; padding:5px 12px; }
+  .hero h1 { font-size: clamp(2rem, 4.4vw, 3rem); font-weight:600; line-height:1.15; margin:18px 0 14px; max-width: 660px; }
+  .hero h1 span { color: var(--orange); }
+  .hero p.lead { font-size:1.12rem; max-width: 600px; opacity:.88; margin:0; }
+
+  .chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:28px; }
+  .chip { background: rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); border-radius: 10px;
+          padding: 8px 14px; font-size:.9rem; animation: float 6s ease-in-out infinite; }
+  .chip:nth-child(2) { animation-delay: -2s; } .chip:nth-child(3) { animation-delay: -4s; }
+  .chip b { color: var(--amber); }
+  @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+
+  /* Main grid */
+  main { margin-top: -60px; position: relative; z-index: 2; padding-bottom: 80px; }
+  .grid { display:grid; grid-template-columns: 1.05fr .95fr; gap: 24px; align-items:start; }
+  .card { background:#fff; border:1px solid var(--line); border-radius: 18px; padding: 28px;
+          box-shadow: 0 14px 40px rgba(20,33,61,.08); }
+  .card h2 { font-size: 1.3rem; font-weight:600; margin: 0 0 6px; }
+  .card .sub { color: var(--slate); margin: 0 0 20px; font-size:.97rem; }
+
+  label { display:block; font-size:.86rem; font-weight:700; margin: 14px 0 6px; }
+  input, select { width:100%; padding: 12px 13px; border:1px solid #CFD3DA; border-radius: 10px; font: inherit;
+                  color: var(--navy); background:#fff; }
+  input:focus, select:focus { outline: 2px solid var(--orange); outline-offset: 1px; border-color: transparent; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+  .check { display:flex; gap:10px; align-items:flex-start; margin-top:18px; font-size:.9rem; color: var(--slate); }
+  .check input { width:auto; margin-top:4px; accent-color: var(--orange); }
+
+  .btn { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; margin-top:22px;
+         padding: 15px; border:0; border-radius: 12px; background: var(--orange); color: var(--navy);
+         font-size:1.05rem; font-weight:700; cursor:pointer; transition: transform .15s, box-shadow .15s; }
+  .btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(255,106,31,.35); }
+  .btn:disabled { opacity:.55; cursor: default; }
+  .btn svg { width:22px; height:22px; }
+  .fine { font-size:.82rem; color: var(--slate); text-align:center; margin: 12px 0 0; }
+
+  .status { display:none; margin-top:18px; border-radius: 12px; padding: 14px 16px; font-size:.95rem; }
+  .status.show { display:block; }
+  .status.info { background: var(--cloud); border:1px solid var(--line); }
+  .status.err { background: #FDECEC; border:1px solid #F3B9B9; color:#7A1E1E; }
+  .status.good { background: var(--pale); border:1px solid var(--amber); }
+
+  .done { display:none; text-align:center; padding: 18px 4px; }
+  .done.show { display:block; }
+  .done .tick { width:64px; height:64px; border-radius:50%; background: var(--pale); display:grid; place-items:center;
+                margin: 0 auto 14px; color: var(--orange); }
+  .done h2 { font-size: 1.45rem; }
+
+  /* Steps */
+  .steps { list-style:none; margin:0; padding:0; counter-reset: s; }
+  .steps li { counter-increment: s; position:relative; padding: 0 0 22px 54px; }
+  .steps li:last-child { padding-bottom: 0; }
+  .steps li::before { content: counter(s); position:absolute; left:0; top:0; width:38px; height:38px; border-radius:11px;
+                      background: var(--navy); color:#fff; font-family:Poppins, sans-serif; font-weight:600;
+                      display:grid; place-items:center; }
+  .steps li::after { content:""; position:absolute; left:18px; top:42px; bottom:4px; width:2px; background: var(--pale); }
+  .steps li:last-child::after { display:none; }
+  .steps h3 { font-size: 1rem; margin: 6px 0 2px; font-weight:600; }
+  .steps p { margin: 0; color: var(--slate); font-size: .93rem; }
+
+  .need { margin-top: 24px; }
+  .need h3 { font-size: .78rem; letter-spacing:.14em; text-transform: uppercase; color: var(--slate); margin: 0 0 10px; font-weight:700; }
+  .need ul { margin:0; padding-left: 0; list-style:none; }
+  .need li { padding: 8px 0 8px 28px; position:relative; border-top:1px solid var(--line); font-size:.94rem; }
+  .need li::before { content:""; position:absolute; left:4px; top:15px; width:10px; height:10px; border-radius:3px; background: var(--orange); }
+
+  .owns { margin-top: 24px; background: var(--navy); color:#fff; border-radius: 18px; padding: 24px 26px; position:relative; overflow:hidden; }
+  .owns::after { content:""; position:absolute; right:-40px; bottom:-60px; width:180px; height:180px; border-radius:50%;
+                 background: radial-gradient(circle, rgba(255,106,31,.4), transparent 70%); }
+  .owns h3 { margin: 0 0 6px; font-size: 1.1rem; font-weight:600; }
+  .owns h3 span { color: var(--amber); }
+  .owns p { margin: 0; opacity: .85; font-size:.94rem; position:relative; }
+
+  footer { border-top:1px solid var(--line); padding: 26px 0 40px; color: var(--slate); font-size:.88rem; }
+  footer .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+
+  @media (max-width: 860px) {
+    .grid { grid-template-columns: 1fr; }
+    .two { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .chip { animation: none; } .btn { transition: none; } html { scroll-behavior: auto; }
+  }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZQ8E1VCLYS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZQ8E1VCLYS');
+</script>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a href="/" class="logo-tile"><img src="images/logo.png" alt="UnityWebWorks" width="200" height="38"></a>
+      <a href="https://wa.me/917729069137" target="_blank" rel="noopener">Need help? WhatsApp us</a>
+    </div>
+    <span class="tag">Official Meta onboarding</span>
+    <h1>Connect your business WhatsApp to <span>UnityWebWorks</span></h1>
+    <p class="lead">Two minutes, done through Meta's own login window. After this, your bookings, reminders and enquiries go out from your own WhatsApp number.</p>
+    <div class="chips" aria-hidden="true">
+      <div class="chip"><b>✓</b> Your number, your account</div>
+      <div class="chip"><b>✓</b> Official WhatsApp Business API</div>
+      <div class="chip"><b>✓</b> Remove access anytime</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap grid">
+
+    <section class="card" aria-labelledby="form-title">
+      <div id="form-area">
+        <h2 id="form-title">Your details</h2>
+        <p class="sub">So we know whose WhatsApp just connected.</p>
+
+        <form id="connect-form" novalidate>
+          <label for="f-business">Business name</label>
+          <input id="f-business" name="business_name" maxlength="120" required autocomplete="organization" placeholder="e.g. Sri Sai High School">
+
+          <div class="two">
+            <div>
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="contact_name" maxlength="100" required autocomplete="name">
+            </div>
+            <div>
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" maxlength="20" required autocomplete="tel" placeholder="+91">
+            </div>
+          </div>
+
+          <label for="f-email">Email (optional)</label>
+          <input id="f-email" name="email" type="email" maxlength="150" autocomplete="email">
+
+          <label for="f-product">What will you use it for?</label>
+          <select id="f-product" name="product">
+            <option>School ERP</option>
+            <option>Clinic / Hospital</option>
+            <option>Diagnostic lab</option>
+            <option>Real estate</option>
+            <option>Bookings / appointments</option>
+            <option>Restaurant / hotel</option>
+            <option>Other</option>
+          </select>
+
+          <label class="check">
+            <input id="f-agree" type="checkbox" required>
+            <span>I allow UnityWebWorks to send and receive WhatsApp messages for my business through the WhatsApp Business Platform. I have read the <a href="/privacy.html" target="_blank">privacy policy</a>.</span>
+          </label>
+
+          <button class="btn" id="connect-btn" type="submit" disabled>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.03c-.24.68-1.42 1.3-1.95 1.36-.5.06-1.13.08-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.5-.14.14-.29.3-.13.59.17.29.74 1.22 1.58 1.97 1.09.97 2 1.27 2.29 1.41.29.14.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.68-.17 1.36Z"/></svg>
+            <span id="btn-label">Loading…</span>
+          </button>
+          <p class="fine">A Facebook window opens. Log in with the account that manages your business.</p>
+        </form>
+
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="done" id="done">
+        <div class="tick"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h2>WhatsApp connected</h2>
+        <p class="sub" id="done-text">We'll message you on WhatsApp within one working day to set up your message templates and go live.</p>
+        <a class="btn" href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20just%20connected%20my%20WhatsApp" target="_blank" rel="noopener">Message us now</a>
+      </div>
+    </section>
+
+    <aside>
+      <section class="card" aria-labelledby="how-title">
+        <h2 id="how-title">How it works</h2>
+        <p class="sub">Everything happens inside Meta's secure window.</p>
+        <ol class="steps">
+          <li><h3>Log in with Facebook</h3><p>Use the account that is admin on your business.</p></li>
+          <li><h3>Pick or create your business portfolio</h3><p>Your WhatsApp account is created inside your own Meta business.</p></li>
+          <li><h3>Add your phone number</h3><p>Verify it with a code sent by SMS or call.</p></li>
+          <li><h3>We switch on your automations</h3><p>Templates, reminders and replies set up for your business.</p></li>
+        </ol>
+
+        <div class="need">
+          <h3>Keep these ready</h3>
+          <ul>
+            <li>Facebook login that manages your business</li>
+            <li>A phone number that can get an SMS or call</li>
+            <li>Business name and website (or Google Business page)</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="owns">
+        <h3>Everything stays <span>yours</span></h3>
+        <p>The WhatsApp account and number sit in your own Meta business portfolio. You can remove UnityWebWorks' access anytime from Meta Business Settings.</p>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© UnityWebWorks · Medak, Hyderabad, Telangana</span>
+    <span><a href="/privacy.html">Privacy</a> · <a href="mailto:naveen@unitywebworks.com">naveen@unitywebworks.com</a> · +91 77290 69137</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('connect-form');
+  var btn = document.getElementById('connect-btn');
+  var btnLabel = document.getElementById('btn-label');
+  var agree = document.getElementById('f-agree');
+  var statusEl = document.getElementById('status');
+  var cfg = null, sdkReady = false, busy = false;
+  var signup = null; // { waba_id, phone_number_id } from Meta's session info message
+
+  function setStatus(kind, text) {
+    statusEl.className = 'status show ' + kind;
+    statusEl.textContent = text;
+  }
+  function refreshBtn() {
+    btn.disabled = busy || !sdkReady || !agree.checked;
+    btnLabel.textContent = busy ? 'Connecting…' : (sdkReady ? 'Connect WhatsApp' : 'Loading…');
+  }
+  agree.addEventListener('change', refreshBtn);
+
+  // Meta posts the WABA and phone number ids to this window while the popup is open.
+  window.addEventListener('message', function (event) {
+    if (!/(^|\.)facebook\.com$/.test(new URL(event.origin).hostname)) return;
+    var msg;
+    try { msg = JSON.parse(event.data); } catch (e) { return; }
+    if (!msg || msg.type !== 'WA_EMBEDDED_SIGNUP') return;
+    if (msg.event === 'FINISH' || msg.event === 'FINISH_ONLY_WABA') {
+      signup = { waba_id: msg.data.waba_id, phone_number_id: msg.data.phone_number_id || '' };
+    } else if (msg.event === 'CANCEL') {
+      var step = msg.data && msg.data.current_step ? ' (stopped at: ' + msg.data.current_step + ')' : '';
+      setStatus('info', 'Signup closed before finishing' + step + '. You can start again anytime.');
+    } else if (msg.event === 'ERROR') {
+      setStatus('err', 'Meta reported an error: ' + ((msg.data && msg.data.error_message) || 'unknown') + '.');
+    }
+  });
+
+  function finish(code) {
+    if (!signup || !signup.waba_id) {
+      busy = false; refreshBtn();
+      setStatus('err', 'Meta did not send your WhatsApp account details. Please try again, or WhatsApp us.');
+      return;
+    }
+    setStatus('info', 'Finishing setup. Please keep this page open…');
+    var data = Object.fromEntries(new FormData(form).entries());
+    data.code = code;
+    data.waba_id = signup.waba_id;
+    data.phone_number_id = signup.phone_number_id;
+
+    fetch('/api/whatsapp-connect', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (r) {
+        if (!r.ok) throw new Error(r.j.error || 'Something went wrong.');
+        if (!r.j.number_registered) {
+          document.getElementById('done-text').textContent =
+            'Your WhatsApp account is linked. We will finish activating your phone number with you on WhatsApp within one working day.';
+        }
+        document.getElementById('form-area').style.display = 'none';
+        document.getElementById('done').classList.add('show');
+        if (window.gtag) gtag('event', 'whatsapp_connected', { product: data.product });
+      })
+      .catch(function (err) {
+        busy = false; refreshBtn();
+        setStatus('err', err.message);
+      });
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.reportValidity() || btn.disabled) return;
+    busy = true; signup = null; refreshBtn();
+    setStatus('info', 'Complete the steps in the Facebook window.');
+
+    FB.login(function (response) {
+      if (response.authResponse && response.authResponse.code) {
+        // The code expires in about 30 seconds, so send it straight away.
+        finish(response.authResponse.code);
+      } else {
+        busy = false; refreshBtn();
+        if (!statusEl.classList.contains('err')) setStatus('info', 'Signup was not completed. You can try again.');
+      }
+    }, {
+      config_id: cfg.config_id,
+      response_type: 'code',
+      override_default_response_type: true,
+      extras: { setup: {}, featureType: '', sessionInfoVersion: '3' }
+    });
+  });
+
+  fetch('/api/whatsapp-connect')
+    .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+    .then(function (c) {
+      cfg = c;
+      window.fbAsyncInit = function () {
+        FB.init({ appId: cfg.app_id, autoLogAppEvents: true, xfbml: false, version: cfg.graph_version });
+        sdkReady = true; refreshBtn();
+      };
+      var s = document.createElement('script');
+      s.src = 'https://connect.facebook.net/en_US/sdk.js';
+      s.async = true; s.defer = true; s.crossOrigin = 'anonymous';
+      s.onerror = function () { setStatus('err', 'Could not load Facebook login. Turn off ad blockers for this page and reload.'); };
+      document.body.appendChild(s);
+    })
+    .catch(function () {
+      btnLabel.textContent = 'Not available yet';
+      setStatus('err', 'WhatsApp connect is not switched on yet. WhatsApp us on +91 77290 69137 and we will connect you directly.');
+    });
+})();
+</script>
+</body>
+</html>
