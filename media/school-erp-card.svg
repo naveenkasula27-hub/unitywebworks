@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 870" width="1600" height="870" role="img" aria-label="School ERP staff dashboard and parent WhatsApp messages">
+  <defs>
+    <linearGradient id="se-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6A1F" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FF6A1F" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="se-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity=".16"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="870" rx="18" fill="#14213D"/>
+  <rect width="1600" height="870" rx="18" fill="url(#se-dots)"/>
+  <circle cx="1480" cy="90" r="300" fill="url(#se-glow)"/>
+
+  <!-- dashboard panel -->
+  <g transform="translate(70 92)">
+    <rect width="880" height="690" rx="20" fill="#F7F7F5"/>
+    <rect width="212" height="690" rx="20" fill="#0F1A31"/>
+    <rect x="192" width="20" height="690" fill="#0F1A31"/>
+    <text x="30" y="56" font-family="Poppins,Segoe UI,sans-serif" font-size="23" font-weight="600" fill="#ffffff">Sunrise Public School</text>
+    <rect x="22" y="86" width="168" height="42" rx="10" fill="#FF6A1F"/>
+    <text x="42" y="114" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14213D">Dashboard</text>
+    <g font-family="Poppins,Segoe UI,sans-serif" font-size="19" fill="#C7CEDC">
+      <text x="42" y="168">Students</text><text x="42" y="214">Fees</text><text x="42" y="260">Attendance</text>
+      <text x="42" y="306">Exams</text><text x="42" y="352">WhatsApp</text><text x="42" y="398">UDISE+</text>
+    </g>
+
+    <text x="252" y="60" font-family="Poppins,Segoe UI,sans-serif" font-size="28" font-weight="600" fill="#14213D">Today at a glance</text>
+
+    <!-- stat tiles -->
+    <g>
+      <rect x="252" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="272" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Students</text>
+      <text x="272" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">1,284</text>
+
+      <rect x="412" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="432" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Fees</text>
+      <text x="432" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">₹18.4L</text>
+
+      <rect x="572" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="592" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Present</text>
+      <text x="592" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">96%</text>
+
+      <rect x="732" y="90" width="128" height="108" rx="14" fill="#14213D"/>
+      <text x="752" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#AFB8CA">Sent</text>
+      <text x="752" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#FFA55C">342</text>
+    </g>
+
+    <!-- needs attention list -->
+    <rect x="252" y="218" width="378" height="280" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+    <text x="272" y="252" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14213D">Needs attention</text>
+    <g font-family="Lato,Segoe UI,sans-serif">
+      <line x1="272" y1="272" x2="610" y2="272" stroke="#EEF0F3"/>
+      <text x="272" y="300" font-size="19" font-weight="700" fill="#14213D">Ananya Reddy · 6-B</text>
+      <text x="272" y="324" font-size="16" fill="#5B6478">Fee pending ₹3,000</text>
+      <rect x="520" y="282" width="90" height="30" rx="15" fill="#FFE4D1"/>
+      <text x="548" y="303" font-size="16" font-weight="700" fill="#14213D">Due</text>
+
+      <line x1="272" y1="344" x2="610" y2="344" stroke="#EEF0F3"/>
+      <text x="272" y="372" font-size="19" font-weight="700" fill="#14213D">Rahul Varma · 9-A</text>
+      <text x="272" y="396" font-size="16" fill="#5B6478">Absent · parent alerted</text>
+      <rect x="500" y="354" width="110" height="30" rx="15" fill="#FFE4D1"/>
+      <text x="520" y="375" font-size="16" font-weight="700" fill="#14213D">Absent</text>
+
+      <line x1="272" y1="416" x2="610" y2="416" stroke="#EEF0F3"/>
+      <text x="272" y="444" font-size="19" font-weight="700" fill="#14213D">Class 8 circular</text>
+      <text x="272" y="468" font-size="16" fill="#5B6478">61 of 62 delivered</text>
+      <rect x="522" y="426" width="88" height="30" rx="15" fill="#D9F2E3"/>
+      <text x="548" y="447" font-size="16" font-weight="700" fill="#14213D">Sent</text>
+    </g>
+
+    <!-- chart -->
+    <rect x="648" y="218" width="212" height="280" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+    <text x="668" y="252" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14213D">Fee trend</text>
+    <g>
+      <rect x="668" y="400" width="22" height="70" rx="5" fill="#14213D"/>
+      <rect x="700" y="372" width="22" height="98" rx="5" fill="#14213D"/>
+      <rect x="732" y="386" width="22" height="84" rx="5" fill="#14213D"/>
+      <rect x="764" y="338" width="22" height="132" rx="5" fill="#14213D"/>
+      <rect x="796" y="354" width="22" height="116" rx="5" fill="#14213D"/>
+      <rect x="828" y="300" width="22" height="170" rx="5" fill="#FF6A1F"/>
+    </g>
+    <text x="668" y="492" font-family="Lato,Segoe UI,sans-serif" font-size="16" fill="#5B6478">Last six weeks · up 12%</text>
+  </g>
+
+  <!-- phone -->
+  <g transform="translate(1010 128)">
+    <rect width="470" height="618" rx="34" fill="#ffffff"/>
+    <circle cx="56" cy="58" r="24" fill="#14213D"/>
+    <text x="56" y="66" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="22" font-weight="700" fill="#FFA55C">S</text>
+    <text x="96" y="52" font-family="Poppins,Segoe UI,sans-serif" font-size="21" font-weight="600" fill="#14213D">Sunrise Public School</text>
+    <text x="96" y="76" font-family="Lato,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#1A8F4C">Official WhatsApp Business</text>
+    <line x1="26" y1="100" x2="444" y2="100" stroke="#D3D8E2"/>
+    <rect x="26" y="116" width="418" height="486" rx="16" fill="#F7F7F5"/>
+
+    <g font-family="Lato,Segoe UI,sans-serif">
+      <rect x="46" y="138" width="340" height="112" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="66" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#B3541E">FEE REMINDER</text>
+      <text x="66" y="198" font-size="18" fill="#14213D">Term fee for Ananya is due.</text>
+      <text x="66" y="224" font-size="18" fill="#14213D">₹3,000 pending.</text>
+
+      <rect x="46" y="266" width="340" height="112" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="66" y="296" font-family="Poppins,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#B3541E">ATTENDANCE ALERT</text>
+      <text x="66" y="326" font-size="18" fill="#14213D">Ananya was marked absent</text>
+      <text x="66" y="352" font-size="18" fill="#14213D">today.</text>
+
+      <rect x="124" y="394" width="262" height="52" rx="14" fill="#FFE4D1"/>
+      <text x="146" y="426" font-size="18" fill="#14213D">What is the fee balance?</text>
+
+      <rect x="46" y="462" width="340" height="118" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="66" y="492" font-family="Poppins,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#B3541E">AI ASSISTANT</text>
+      <text x="66" y="522" font-size="18" fill="#14213D">The outstanding balance is</text>
+      <text x="66" y="548" font-size="18" fill="#14213D">₹3,000 for Term 2.</text>
+    </g>
+  </g>
+
+  <text x="70" y="828" font-family="Lato,Segoe UI,sans-serif" font-size="20" fill="#AFB8CA">Example with sample data</text>
+</svg>
