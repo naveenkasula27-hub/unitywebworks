@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 870" width="1600" height="870" role="img" aria-label="UnityHome agent workspace and buyer WhatsApp conversation">
+  <defs>
+    <linearGradient id="uh-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6A1F" stop-opacity=".55"/><stop offset="1" stop-color="#FF6A1F" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="uh-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#ffffff" fill-opacity=".16"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="870" rx="18" fill="#14213D"/>
+  <rect width="1600" height="870" rx="18" fill="url(#uh-dots)"/>
+  <circle cx="1480" cy="90" r="300" fill="url(#uh-glow)"/>
+
+  <g transform="translate(70 92)">
+    <rect width="880" height="690" rx="20" fill="#F7F7F5"/>
+    <rect width="212" height="690" rx="20" fill="#0F1A31"/>
+    <rect x="192" width="20" height="690" fill="#0F1A31"/>
+    <text x="30" y="56" font-family="Poppins,Segoe UI,sans-serif" font-size="23" font-weight="600" fill="#ffffff">UnityHome Realty</text>
+    <rect x="22" y="86" width="168" height="42" rx="10" fill="#FF6A1F"/>
+    <text x="42" y="114" font-family="Poppins,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#14213D">Workspace</text>
+    <g font-family="Poppins,Segoe UI,sans-serif" font-size="19" fill="#C7CEDC">
+      <text x="42" y="168">Listings</text><text x="42" y="214">Leads</text><text x="42" y="260">Site visits</text>
+      <text x="42" y="306">Inbox</text><text x="42" y="352">Automations</text><text x="42" y="398">Team</text>
+    </g>
+
+    <text x="252" y="60" font-family="Poppins,Segoe UI,sans-serif" font-size="28" font-weight="600" fill="#14213D">This morning</text>
+    <g>
+      <rect x="252" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="272" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Enquiries</text>
+      <text x="272" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">17</text>
+      <rect x="412" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="432" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Visits today</text>
+      <text x="432" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">6</text>
+      <rect x="572" y="90" width="148" height="108" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="592" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#5B6478">Listings</text>
+      <text x="592" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#14213D">48</text>
+      <rect x="732" y="90" width="128" height="108" rx="14" fill="#14213D"/>
+      <text x="752" y="124" font-family="Lato,Segoe UI,sans-serif" font-size="18" fill="#AFB8CA">&lt; 1 min</text>
+      <text x="752" y="168" font-family="Poppins,Segoe UI,sans-serif" font-size="32" font-weight="700" fill="#FFA55C">94%</text>
+    </g>
+
+    <rect x="252" y="218" width="378" height="280" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+    <text x="272" y="252" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14213D">Needs an agent</text>
+    <g font-family="Lato,Segoe UI,sans-serif">
+      <line x1="272" y1="272" x2="610" y2="272" stroke="#EEF0F3"/>
+      <text x="272" y="300" font-size="19" font-weight="700" fill="#14213D">Arjun M. · Kokapet</text>
+      <text x="272" y="324" font-size="16" fill="#5B6478">Visit Sat 11:00 AM</text>
+      <rect x="474" y="282" width="136" height="30" rx="15" fill="#D9F2E3"/>
+      <text x="494" y="303" font-size="16" font-weight="700" fill="#14213D">Confirmed</text>
+
+      <line x1="272" y1="344" x2="610" y2="344" stroke="#EEF0F3"/>
+      <text x="272" y="372" font-size="19" font-weight="700" fill="#14213D">Divya R. · Gachibowli</text>
+      <text x="272" y="396" font-size="16" fill="#5B6478">3 BHK, asked 11:48 PM</text>
+      <rect x="534" y="354" width="76" height="30" rx="15" fill="#FFE4D1"/>
+      <text x="558" y="375" font-size="16" font-weight="700" fill="#14213D">New</text>
+
+      <line x1="272" y1="416" x2="610" y2="416" stroke="#EEF0F3"/>
+      <text x="272" y="444" font-size="19" font-weight="700" fill="#14213D">Imran S. · Tellapur</text>
+      <text x="272" y="468" font-size="16" fill="#5B6478">Quiet for 6 days</text>
+      <rect x="518" y="426" width="92" height="30" rx="15" fill="#FFE4D1"/>
+      <text x="540" y="447" font-size="16" font-weight="700" fill="#14213D">Quiet</text>
+    </g>
+
+    <rect x="648" y="218" width="212" height="280" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+    <text x="668" y="252" font-family="Poppins,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#14213D">Pipeline</text>
+    <g font-family="Lato,Segoe UI,sans-serif" font-size="15" fill="#5B6478">
+      <text x="668" y="292">New</text>
+      <rect x="668" y="300" width="172" height="13" rx="6" fill="#14213D"/>
+      <text x="668" y="348">Contacted</text>
+      <rect x="668" y="356" width="128" height="13" rx="6" fill="#14213D"/>
+      <text x="668" y="404">Visit booked</text>
+      <rect x="668" y="412" width="84" height="13" rx="6" fill="#14213D"/>
+      <text x="668" y="460">Negotiating</text>
+      <rect x="668" y="468" width="42" height="13" rx="6" fill="#FF6A1F"/>
+    </g>
+  </g>
+
+  <g transform="translate(1010 128)">
+    <rect width="470" height="618" rx="34" fill="#ffffff"/>
+    <circle cx="56" cy="58" r="24" fill="#14213D"/>
+    <text x="56" y="66" text-anchor="middle" font-family="Poppins,Segoe UI,sans-serif" font-size="22" font-weight="700" fill="#FFA55C">U</text>
+    <text x="96" y="52" font-family="Poppins,Segoe UI,sans-serif" font-size="21" font-weight="600" fill="#14213D">UnityHome Realty</text>
+    <text x="96" y="76" font-family="Lato,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#1A8F4C">Official WhatsApp Business</text>
+    <line x1="26" y1="100" x2="444" y2="100" stroke="#D3D8E2"/>
+    <rect x="26" y="116" width="418" height="486" rx="16" fill="#F7F7F5"/>
+    <g font-family="Lato,Segoe UI,sans-serif">
+      <rect x="124" y="138" width="262" height="54" rx="14" fill="#FFE4D1"/>
+      <text x="146" y="164" font-size="18" fill="#14213D">Is the 3 BHK in Kokapet</text>
+      <text x="146" y="184" font-size="18" fill="#14213D">still available?</text>
+
+      <rect x="46" y="208" width="340" height="140" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="66" y="238" font-family="Poppins,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#B3541E">INSTANT REPLY</text>
+      <text x="66" y="268" font-size="18" fill="#14213D">Yes. The Palm House,</text>
+      <text x="66" y="294" font-size="18" fill="#14213D">Kokapet — 3,650 sq ft,</text>
+      <text x="66" y="320" font-size="18" fill="#14213D">₹3.85 Cr, ready to move.</text>
+
+      <rect x="156" y="364" width="230" height="52" rx="14" fill="#FFE4D1"/>
+      <text x="178" y="396" font-size="18" fill="#14213D">Saturday morning works</text>
+
+      <rect x="46" y="432" width="340" height="148" rx="14" fill="#ffffff" stroke="#D3D8E2"/>
+      <text x="66" y="462" font-family="Poppins,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#B3541E">VISIT CONFIRMED</text>
+      <text x="66" y="492" font-size="18" fill="#14213D">Saturday 11:00 AM,</text>
+      <text x="66" y="518" font-size="18" fill="#14213D">Kokapet. Agent Priya will</text>
+      <text x="66" y="544" font-size="18" fill="#14213D">call before coming.</text>
+      <text x="66" y="568" font-size="15" fill="#5B6478">Ref UH-4F2A9C31</text>
+    </g>
+  </g>
+
+  <text x="70" y="828" font-family="Lato,Segoe UI,sans-serif" font-size="20" fill="#AFB8CA">Example with sample data</text>
+</svg>
