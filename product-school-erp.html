@@ -159,6 +159,20 @@
 .ps-demo h3{margin:0 0 6px;font:600 1.02rem Poppins,sans-serif;color:var(--ue-navy)}
 .ps-demo p{margin:0 0 12px;color:var(--ue-muted);font-size:.9rem}
 .ps-demo code{display:inline-block;background:var(--ue-cloud);border:1px solid var(--ue-line);border-radius:7px;padding:4px 8px;font-size:.82rem;margin-bottom:12px}
+.ps-pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ps-plan{background:#fff;border:1px solid var(--ue-line);border-radius:16px;padding:22px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.ps-plan:hover{transform:translateY(-6px);box-shadow:0 24px 46px -30px rgba(20,33,61,.5);border-color:var(--ue-orange)}
+.ps-plan.pick{border-color:var(--ue-navy);box-shadow:0 20px 40px -28px rgba(20,33,61,.45)}
+.ps-plan span.sz{display:block;font:700 .7rem/1 Poppins,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#B3541E;margin-bottom:12px}
+.ps-plan b{display:block;font:700 1.55rem/1.15 Poppins,sans-serif;color:var(--ue-navy)}
+.ps-plan i{display:block;font-style:normal;font-size:.82rem;color:var(--ue-muted);margin-top:4px}
+.ps-plan em{display:block;font-style:normal;font-size:.84rem;color:var(--ue-muted);margin-top:12px;padding-top:12px;border-top:1px solid var(--ue-line)}
+.ps-pnote{margin-top:18px;background:#fff;border:1px solid var(--ue-line);border-left:4px solid var(--ue-orange);border-radius:14px;padding:18px 20px}
+.ps-pnote p{margin:0 0 8px;font-size:.92rem;color:var(--ue-muted);line-height:1.6}
+.ps-pnote p:last-child{margin-bottom:0}
+.ps-pnote strong{color:var(--ue-navy)}
+@media (max-width:900px){.ps-pricing{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.ps-pricing{grid-template-columns:1fr}}
 .ps-faq details{background:#fff;border:1px solid var(--ue-line);border-radius:13px;padding:16px 18px;margin-bottom:10px}
 .ps-faq summary{cursor:pointer;font:600 1rem Poppins,sans-serif;color:var(--ue-navy)}
 .ps-faq p{margin:10px 0 0;color:var(--ue-muted);font-size:.93rem}
@@ -380,6 +394,21 @@
   <p class="db-cap">Sunrise Public School is a demo school with sample students. Add a student with your own number as the parent and the WhatsApp messages will reach you.</p>
 </div></section>
 
+<section class="ps-sec"><div class="ue-wrap">
+  <div class="ps-head"><p class="ue-kicker">Pricing</p><h2>What a school pays</h2><p>One flat fee for the school, not a per-student meter that climbs every admission season. WhatsApp, the AI assistant and every module are included &mdash; there is no separate messaging add-on.</p></div>
+  <div class="ps-pricing">
+    <div class="ps-plan"><span class="sz">Up to 300 students</span><b>&#8377;2,999</b><i>per month</i><em>Small schools, pre-schools and coaching centres</em></div>
+    <div class="ps-plan pick"><span class="sz">301 &ndash; 800 students</span><b>&#8377;5,999</b><i>per month</i><em>The usual size of a Hyderabad CBSE or state-board school</em></div>
+    <div class="ps-plan"><span class="sz">801 &ndash; 1,500 students</span><b>&#8377;8,999</b><i>per month</i><em>Larger schools with several sections per class</em></div>
+    <div class="ps-plan"><span class="sz">Above 1,500</span><b>Let&rsquo;s talk</b><i>or multi-branch</i><em>Priced per branch, with one dashboard across all of them</em></div>
+  </div>
+  <div class="ps-pnote">
+    <p><strong>Setup is &#8377;20,000, once.</strong> That covers configuring your classes, sections, fee heads and exam pattern, importing your existing student and fee data from Excel, connecting your WhatsApp number, and training your staff.</p>
+    <p><strong>Pay yearly and you pay for ten months.</strong> Two months free on an annual plan. Monthly can be stopped any time, and your data is exported to you if you leave.</p>
+    <p><strong>WhatsApp messages are not ours to charge for.</strong> Meta bills your school directly at its own published rates. We add no markup. All prices exclude 18% GST.</p>
+  </div>
+</div></section>
+
 <section class="ps-sec ps-faq"><div class="ue-wrap">
   <div class="ps-head"><p class="ue-kicker">Questions</p><h2>School ERP questions</h2></div>
   <details><summary>Is WhatsApp sending actually live in the demo?</summary><p>Yes. The demo is connected to a real WhatsApp Business number. Add a student with your own phone number as the parent, and the fee reminder, absence alert and AI replies arrive on your WhatsApp.</p></details>
@@ -387,7 +416,7 @@
   <details><summary>Whose WhatsApp number does the school use?</summary><p>Your own. Your school connects its own number and its own WhatsApp Business account, which stays in the school&rsquo;s name. Meta bills the school directly for messages, at Meta&rsquo;s own rates, and we add nothing on top.</p></details>
   <details><summary>Is our school&rsquo;s data separate from other schools?</summary><p>Yes. Each school has its own data, its own logins and its own WhatsApp number. Staff accounts are role-based, so an accountant and a class teacher see different things.</p></details>
   <details><summary>Does it fit CBSE, ICSE or a state board?</summary><p>Classes, sections, subjects, fee heads, exam patterns and the academic year are all configured per school, so the board does not change how it works. UDISE+ export is built in.</p></details>
-  <details><summary>What does it cost?</summary><p>There is a one-time setup for configuring your school and importing data, then a monthly or annual software fee based on the number of students. WhatsApp messages are billed to the school by Meta separately. Tell us your student count and we will send the exact figure.</p></details>
+  <details><summary>What does it cost?</summary><p>&#8377;20,000 once to set the school up and import your data, then a flat monthly fee by size: &#8377;2,999 up to 300 students, &#8377;5,999 up to 800, &#8377;8,999 up to 1,500, and a quote above that or for multiple branches. Pay yearly and two months are free. Meta bills the school separately for WhatsApp messages. All prices exclude 18% GST.</p></details>
 </div></section>
 
 <section class="ps-sec"><div class="ue-wrap">

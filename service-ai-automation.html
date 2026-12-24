@@ -390,6 +390,96 @@
 @media (max-width:900px){.wx-own-grid,.wx-prod{grid-template-columns:1fr}}
 @media (max-width:620px){.wx-trust ul{flex-direction:column;align-items:flex-start;gap:9px}}
 @media (prefers-reduced-motion:reduce){.wx-prod a:hover{transform:none}}
+/* ---------- animated engine diagram ---------- */
+.eng-wrap{background:#14213D;border-radius:24px;padding:clamp(24px,3.5vw,44px);position:relative;overflow:hidden}
+.eng-wrap::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);background-size:24px 24px;opacity:.5}
+.eng-wrap::after{content:"";position:absolute;width:520px;height:520px;right:-190px;bottom:-240px;border-radius:50%;background:radial-gradient(circle,rgba(255,106,31,.34),transparent 64%);animation:engDrift 18s ease-in-out infinite alternate}
+.eng-wrap>*{position:relative;z-index:1}
+.eng-stage{width:100%;height:auto;display:block;overflow:visible}
+.eng-node{fill:#fff}
+.eng-node-dark{fill:#0F1A31;stroke:rgba(255,255,255,.22)}
+.eng-core{fill:rgba(255,255,255,.07);stroke:#FF6A1F;stroke-width:2}
+.eng-core-pulse{fill:none;stroke:#FF6A1F;stroke-width:2;opacity:.5;transform-origin:620px 210px;animation:engPulse 3.2s ease-out infinite}
+.eng-t{font-family:Poppins,Segoe UI,sans-serif;font-weight:600;font-size:17px;fill:#14213D}
+.eng-t-l{fill:#fff}
+.eng-s{font-family:Lato,Segoe UI,sans-serif;font-size:14px;fill:#5B6478}
+.eng-s-l{fill:rgba(255,255,255,.72)}
+.eng-chip{fill:rgba(255,255,255,.1);stroke:rgba(255,255,255,.26)}
+.eng-chip-t{font-family:Lato,Segoe UI,sans-serif;font-size:14px;font-weight:700;fill:#FFA55C}
+.eng-wire{fill:none;stroke:rgba(255,255,255,.3);stroke-width:2;stroke-dasharray:7 7;animation:engDash 1.1s linear infinite}
+.eng-wire-back{stroke:rgba(255,165,92,.45)}
+.eng-dot{fill:#FF6A1F;animation:engRun 3s linear infinite}
+.eng-dot-back{fill:#FFA55C;animation:engRun 3.4s linear infinite .6s}
+.eng-badge{font-family:Lato,Segoe UI,sans-serif;font-size:13px;font-weight:700;fill:#FFA55C;letter-spacing:.08em}
+@keyframes engDash{to{stroke-dashoffset:-28}}
+@keyframes engRun{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes engPulse{0%{transform:scale(1);opacity:.5}70%{transform:scale(1.06);opacity:0}100%{opacity:0}}
+@keyframes engDrift{to{transform:translate(-70px,-60px) scale(1.12)}}
+.eng-scroll{overflow:visible}
+.eng-swipe{display:none}
+@media (max-width:760px){
+  .eng-scroll{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;margin:0 -8px;padding:0 8px}
+  .eng-stage{min-width:720px}
+  .eng-swipe{display:block;margin:10px 0 0;font-size:.82rem;color:rgba(255,255,255,.6)}
+}
+.eng-legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
+.eng-legend span{display:flex;align-items:center;gap:8px;font-size:.86rem;color:rgba(255,255,255,.82)}
+.eng-legend i{width:10px;height:10px;border-radius:50%;background:#FF6A1F;flex:none}
+.eng-legend i.b{background:#FFA55C}
+.eng-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.eng-steps div{border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:18px;background:rgba(255,255,255,.05)}
+.eng-steps b{display:block;font:600 .95rem Poppins,sans-serif;color:#fff;margin-bottom:6px}
+.eng-steps p{margin:0;font-size:.88rem;color:rgba(255,255,255,.76);line-height:1.5}
+.eng-steps em{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#FF6A1F;color:#14213D;font:700 .78rem Poppins,sans-serif;margin-bottom:10px}
+@media (max-width:900px){.eng-steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.eng-steps{grid-template-columns:1fr}}
+/* ---------- hero chat sequence ---------- */
+.wa-chat .wa-msg{animation:wa-pop .5s both}
+.wa-chat .wa-msg:nth-child(1){animation-delay:.2s}
+.wa-chat .wa-msg:nth-child(2){animation-delay:1.1s}
+.wa-chat .wa-msg:nth-child(3){animation-delay:2s}
+.wa-chat .wa-msg:nth-child(5){animation-delay:3.4s}
+.wa-type{align-self:flex-start;display:flex;gap:5px;padding:12px 14px;background:#fff;border:1px solid #e5e7eb;border-radius:14px 14px 14px 4px;width:60px;opacity:0;animation:waShow .3s ease forwards 2.6s,waHide .3s ease forwards 3.4s}
+.wa-type s{width:6px;height:6px;border-radius:50%;background:#9aa1ad;text-decoration:none;animation:waDot 1.1s infinite}
+.wa-type s:nth-child(2){animation-delay:.18s}
+.wa-type s:nth-child(3){animation-delay:.36s}
+@keyframes waShow{to{opacity:1}}
+@keyframes waHide{to{opacity:0}}
+@keyframes waDot{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}}
+/* ---------- flow connectors ---------- */
+.fl-ic{position:relative}
+.fl-ic::after{content:"";position:absolute;inset:-6px;border-radius:22px;border:2px solid rgba(255,106,31,.5);opacity:0;animation:flPing 3s ease-out infinite}
+.fl li:nth-child(2) .fl-ic::after{animation-delay:.4s}
+.fl li:nth-child(3) .fl-ic::after{animation-delay:.8s}
+.fl li:nth-child(4) .fl-ic::after{animation-delay:1.2s}
+.fl li:nth-child(5) .fl-ic::after{animation-delay:1.6s}
+@keyframes flPing{0%{transform:scale(.92);opacity:.8}60%{transform:scale(1.12);opacity:0}100%{opacity:0}}
+/* ---------- price tiers ---------- */
+.wx-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.wx-tier{background:#fff;border:1px solid rgba(20,33,61,.14);border-radius:18px;padding:26px;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.wx-tier:hover{transform:translateY(-6px);box-shadow:0 26px 50px -30px rgba(20,33,61,.5);border-color:#FF6A1F}
+.wx-tier.pick{border-color:#14213D;box-shadow:0 22px 44px -28px rgba(20,33,61,.45)}
+.wx-tier .tag{display:inline-block;align-self:flex-start;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#B3541E;background:#FFE4D1;border-radius:20px;padding:4px 10px;margin-bottom:12px}
+.wx-tier h3{margin:0 0 4px;font:600 1.1rem Poppins,sans-serif;color:#14213D}
+.wx-tier .who{margin:0 0 16px;font-size:.88rem;color:rgba(20,33,61,.7)}
+.wx-price{border-top:1px solid rgba(20,33,61,.12);border-bottom:1px solid rgba(20,33,61,.12);padding:14px 0;margin-bottom:16px}
+.wx-price b{display:block;font:700 1.5rem/1.2 Poppins,sans-serif;color:#14213D}
+.wx-price small{display:block;font-size:.8rem;color:rgba(20,33,61,.66);margin-top:2px}
+.wx-price .mo{margin-top:10px;font:700 1rem Poppins,sans-serif;color:#14213D}
+.wx-tier ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wx-tier li{position:relative;padding-left:18px;font-size:.89rem;color:rgba(20,33,61,.74);line-height:1.45}
+.wx-tier li::before{content:"\2713";position:absolute;left:0;color:#FF6A1F;font-weight:700}
+.wx-note{margin-top:20px;background:#fff;border:1px solid rgba(20,33,61,.14);border-left:4px solid #FF6A1F;border-radius:14px;padding:18px 20px}
+.wx-note p{margin:0 0 8px;font-size:.9rem;color:rgba(20,33,61,.78)}
+.wx-note p:last-child{margin-bottom:0}
+@media (max-width:900px){.wx-tiers{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  .eng-wrap::after,.eng-wire,.eng-core-pulse,.fl-ic::after{animation:none!important}
+  .eng-dot,.eng-dot-back{display:none}
+  .wa-chat .wa-msg{animation:none!important;opacity:1}
+  .wa-type{display:none}
+  .wx-tier:hover{transform:none}
+}
 </style>
 </head>
 
@@ -455,7 +545,7 @@
 
 <div class="svc-hero-ctas"><a href="https://wa.me/917729069137?text=Hi%20Naveen%2C%20I%20want%20WhatsApp%20automation%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary">WhatsApp me &rarr;</a><a href="https://calendly.com/naveenkasula27/30min" target="_blank" rel="noopener" class="btn btn-secondary">Book a 30-min call</a></div>
 
-</div><div class="wa-phone"><div class="wa-top"><span class="wa-av">Y</span><span><b>Your Business</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Hi, are you open today? I want to book.</p><p class="wa-msg wa-out">Yes, we are open until 8 pm. Free times are 4:00, 5:30 and 7:00.</p><p class="wa-msg wa-in">5:30 please</p><p class="wa-msg wa-out">Booked for 5:30 pm today. I will send you a reminder one hour before.</p></div></div></div></div>
+</div><div class="wa-phone"><div class="wa-top"><span class="wa-av">Y</span><span><b>Your Business</b><small>Example chat</small></span></div><div class="wa-chat"><p class="wa-msg wa-in">Hi, are you open today? I want to book.</p><p class="wa-msg wa-out">Yes, we are open until 8 pm. Free times are 4:00, 5:30 and 7:00.</p><p class="wa-msg wa-in">5:30 please</p><div class="wa-type" aria-hidden="true"><s></s><s></s><s></s></div><p class="wa-msg wa-out">Booked for 5:30 pm today. I will send you a reminder one hour before.</p></div></div></div></div>
 
 </section>
 
@@ -468,6 +558,76 @@
 <li>No markup on messages</li>
 <li>5 live products running on it</li>
 </ul></div>
+
+<section>
+
+<div class="svc-section-head reveal"><span class="eyebrow">The engine</span><h2>One engine behind every message</h2><p>The whole thing in one picture. A customer messages your number, the engine works out what they want, answers them, and puts the enquiry where your team will see it. Nobody has to be at a desk for any of it.</p></div>
+
+<div class="eng-wrap reveal">
+  <div class="eng-scroll"><svg class="eng-stage" viewBox="0 0 1100 420" role="img" aria-label="Diagram: a customer message goes to your own WhatsApp number, through the UnityWebWorks engine, out to your dashboard, your team and your records, and a reply goes straight back to the customer">
+  <path class="eng-wire" d="M 150 210 L 300 210"></path><path class="eng-wire" d="M 448 210 L 500 210"></path>
+  <path class="eng-wire" d="M 740 210 C 800 210 800 100 860 100"></path><path class="eng-wire" d="M 740 210 L 860 210"></path>
+  <path class="eng-wire" d="M 740 210 C 800 210 800 320 860 320"></path><path class="eng-wire eng-wire-back" d="M 700 300 C 560 404 286 404 164 268"></path>
+
+  <rect class="eng-node" x="60" y="146" width="90" height="128" rx="16"></rect>
+  <rect x="72" y="162" width="66" height="84" rx="8" fill="#F7F7F5"></rect>
+  <rect x="80" y="172" width="50" height="12" rx="6" fill="#D3D8E2"></rect>
+  <rect x="80" y="192" width="40" height="12" rx="6" fill="#FFE4D1"></rect>
+  <rect x="80" y="212" width="46" height="12" rx="6" fill="#D3D8E2"></rect>
+  <circle cx="105" cy="258" r="7" fill="#D3D8E2"></circle>
+  <text class="eng-t eng-t-l" x="105" y="306" text-anchor="middle">Your customer</text>
+  <text class="eng-s eng-s-l" x="105" y="328" text-anchor="middle">11:48 pm, on WhatsApp</text>
+
+  <rect class="eng-node-dark" x="296" y="160" width="152" height="94" rx="14"></rect>
+  <circle cx="372" cy="192" r="16" fill="#1A8F4C"></circle>
+  <text x="372" y="198" text-anchor="middle" font-family="Lato,sans-serif" font-size="17" font-weight="700" fill="#fff">W</text>
+  <text class="eng-t eng-t-l" x="372" y="234" font-size="15" text-anchor="middle">Your number</text>
+  <text class="eng-s eng-s-l" x="372" y="278" text-anchor="middle" font-size="13">In your business name</text>
+  <text class="eng-badge" x="372" y="144" text-anchor="middle">OFFICIAL CLOUD API</text>
+
+  <rect class="eng-core-pulse" x="500" y="120" width="240" height="180" rx="22"></rect>
+  <rect class="eng-core" x="500" y="120" width="240" height="180" rx="22"></rect>
+  <text class="eng-t eng-t-l" x="620" y="156" text-anchor="middle">UnityWebWorks engine</text>
+  <rect class="eng-chip" x="522" y="176" width="92" height="32" rx="9"></rect>
+  <text class="eng-chip-t" x="568" y="197" text-anchor="middle">Route it</text>
+  <rect class="eng-chip" x="624" y="176" width="94" height="32" rx="9"></rect>
+  <text class="eng-chip-t" x="671" y="197" text-anchor="middle">AI answer</text>
+  <rect class="eng-chip" x="522" y="220" width="100" height="32" rx="9"></rect>
+  <text class="eng-chip-t" x="572" y="241" text-anchor="middle">Save lead</text>
+  <rect class="eng-chip" x="632" y="220" width="86" height="32" rx="9"></rect>
+  <text class="eng-chip-t" x="675" y="241" text-anchor="middle">Log it</text>
+  <text class="eng-s eng-s-l" x="620" y="283" text-anchor="middle" font-size="13">Built once, configured for you</text>
+
+  <rect class="eng-node" x="860" y="68" width="200" height="64" rx="14"></rect>
+  <text class="eng-t" x="880" y="96">Your dashboard</text>
+  <text class="eng-s" x="880" y="117">Bookings and enquiries</text>
+  <rect class="eng-node" x="860" y="178" width="200" height="64" rx="14"></rect>
+  <text class="eng-t" x="880" y="206">Your team</text>
+  <text class="eng-s" x="880" y="227">Alerted on WhatsApp</text>
+  <rect class="eng-node" x="860" y="288" width="200" height="64" rx="14"></rect>
+  <text class="eng-t" x="880" y="316">Your records</text>
+  <text class="eng-s" x="880" y="337">CRM or Google Sheet</text>
+
+  <text class="eng-badge" x="432" y="394" text-anchor="middle">REPLY BACK IN SECONDS</text>
+
+  <circle class="eng-dot" r="6" cx="0" cy="0" style="offset-path:path('M 150 210 L 300 210')"></circle><circle class="eng-dot" r="6" cx="0" cy="0" style="offset-path:path('M 448 210 L 500 210');animation-delay:.35s"></circle><circle class="eng-dot" r="6" cx="0" cy="0" style="offset-path:path('M 740 210 C 800 210 800 100 860 100');animation-delay:.75s"></circle><circle class="eng-dot" r="6" cx="0" cy="0" style="offset-path:path('M 740 210 L 860 210');animation-delay:.75s"></circle><circle class="eng-dot" r="6" cx="0" cy="0" style="offset-path:path('M 740 210 C 800 210 800 320 860 320');animation-delay:.75s"></circle><circle class="eng-dot-back" r="6" cx="0" cy="0" style="offset-path:path('M 700 300 C 560 404 286 404 164 268')"></circle>
+</svg></div>
+  <p class="eng-swipe">Swipe the diagram to see all of it &rarr;</p>
+  <div class="eng-legend">
+    <span><i></i>The customer&rsquo;s message travelling in</span>
+    <span><i class="b"></i>The reply going straight back</span>
+  </div>
+  <div class="eng-steps">
+    <div><em>1</em><b>It arrives on your number</b><p>Not ours. Your business connects its own WhatsApp number through the official Cloud API, and the account stays in your name.</p></div>
+    <div><em>2</em><b>The engine reads it</b><p>It works out whether this is a question, a booking or a new enquiry, and which part of your business it belongs to.</p></div>
+    <div><em>3</em><b>It answers properly</b><p>Real prices, real free slots, real answers taken from your own data &mdash; not &ldquo;we will get back to you&rdquo;.</p></div>
+    <div><em>4</em><b>Your team picks it up</b><p>The enquiry is saved with a name and number, your staff are alerted, and a person can take over the chat at any time.</p></div>
+  </div>
+</div>
+
+</section>
+
+
 
 <section>
 
@@ -590,9 +750,68 @@
 
 <section id="pricing">
 
-<div class="svc-section-head reveal"><span class="eyebrow">Cost</span><h2>What WhatsApp automation costs</h2><p>There are up to three separate costs. I list each one separately in your quote, so you can see exactly what goes to me and what goes to Meta.</p></div>
+<div class="svc-section-head reveal"><span class="eyebrow">Cost</span><h2>What WhatsApp automation costs</h2><p>Three tiers, with real numbers. You get a fixed price in writing before any work starts, and you can see exactly what goes to me and what goes to Meta.</p></div>
 
-<div class="cost-cards"><div class="cost-card reveal"><small>Paid to UnityWebWorks</small><h3>Setup</h3><p>Building the flow, writing messages, connecting your tools and testing. You get a fixed price in writing before any work starts.</p><b>From &#8377;15,000</b></div><div class="cost-card reveal"><small>Charged by Meta</small><h3>WhatsApp messages</h3><p>Meta charges for messages it delivers from your business to customers, and bills your account directly. The rate depends on the message type and country. I add no markup.</p><b>Paid to Meta, at cost</b></div><div class="cost-card reveal"><small>Optional, monthly</small><h3>Support</h3><p>Changes to messages, new flows, and checking every month that everything still works. Optional, and you can stop it any time.</p><b>From &#8377;2,999/month</b></div></div>
+<div class="wx-tiers">
+
+  <div class="wx-tier">
+    <span class="tag">Starter</span>
+    <h3>Replies &amp; broadcasts</h3>
+    <p class="who">Shops, salons and small clinics that mainly need the same questions answered fast.</p>
+    <div class="wx-price">
+      <b>&#8377;18,000</b><small>one-time setup</small>
+      <div class="mo">&#8377;2,500<span style="font-weight:400;font-size:.85rem"> / month</span></div>
+    </div>
+    <ul>
+      <li>WhatsApp API onboarding on your own number</li>
+      <li>Menu and button flows</li>
+      <li>Up to 5 approved message templates</li>
+      <li>Broadcasts to customers who opted in</li>
+      <li>Shared inbox set up for your team</li>
+    </ul>
+  </div>
+
+  <div class="wx-tier pick">
+    <span class="tag">Most businesses</span>
+    <h3>Connected to your systems</h3>
+    <p class="who">When WhatsApp has to talk to your website, your bookings, your store or your CRM.</p>
+    <div class="wx-price">
+      <b>&#8377;35,000</b><small>one-time setup</small>
+      <div class="mo">&#8377;6,000<span style="font-weight:400;font-size:.85rem"> / month</span></div>
+    </div>
+    <ul>
+      <li>Everything in Starter</li>
+      <li>Lead capture straight into your CRM or sheet</li>
+      <li>Bookings, payment links and order updates</li>
+      <li>Reminders and follow-ups that run on their own</li>
+      <li>Team alerts and a reporting dashboard</li>
+    </ul>
+  </div>
+
+  <div class="wx-tier">
+    <span class="tag">Custom</span>
+    <h3>AI agent on your own data</h3>
+    <p class="who">An assistant that answers from your live records &mdash; the way the School ERP answers parents.</p>
+    <div class="wx-price">
+      <b>From &#8377;75,000</b><small>one-time build</small>
+      <div class="mo">From &#8377;12,000<span style="font-weight:400;font-size:.85rem"> / month</span></div>
+    </div>
+    <ul>
+      <li>Everything in Connected</li>
+      <li>AI that reads your real database, live</li>
+      <li>Custom dashboards built for your business</li>
+      <li>Handover to a human whenever it is needed</li>
+      <li>Ongoing tuning as your business changes</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="wx-note">
+  <p><strong>Two costs are not ours.</strong> Meta bills your business directly for the messages it delivers, at its own published rates, and we add no markup. Prices above exclude 18% GST.</p>
+  <p><strong>Annual saves two months.</strong> Pay the monthly fee a year ahead and you pay for ten months, not twelve. Support can be stopped any time.</p>
+  <p>Not sure which one fits? Tell me the single task that eats most of your week and I will tell you which tier covers it, in writing, within one business day.</p>
+</div>
 
 </section>
 
@@ -610,7 +829,7 @@
 
 <div class="svc-section-head reveal"><span class="eyebrow">Questions</span><h2>WhatsApp automation questions</h2></div>
 
-<div class="faq-list reveal"><details class="faq-item"><summary>How much does WhatsApp automation cost in Hyderabad?</summary><p>It depends on the number of flows and the tools to connect. A simple reply and booking flow costs less than a full CRM with several teams. I send a written scope and fixed price within 24 hours of our call.</p></details><details class="faq-item"><summary>Does WhatsApp charge for each message?</summary><p>Meta charges for messages delivered from a business to a customer, with some free messages. Messages customers send to you are not charged. Rates can change, so check <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener">Meta's current pricing</a>.</p></details><details class="faq-item"><summary>Whose WhatsApp account is it &mdash; mine or yours?</summary><p>Yours. You connect your own number and your own WhatsApp Business account, and it stays in your business name. I am set up with Meta as a technology provider, which is what lets me connect your account to the software without taking it over.</p></details><details class="faq-item"><summary>Who pays Meta for the messages?</summary><p>You do, directly. You add a payment method to your own WhatsApp Business account and Meta charges it at Meta&rsquo;s published rates. I never resell message credits and take no cut of them. The only money that comes to me is setup and optional monthly support.</p></details><details class="faq-item"><summary>What happens if I stop working with you?</summary><p>You keep your number, your WhatsApp Business account, your message templates and your chat history, because all of it sits in your account rather than mine. I disconnect the software and you carry on.</p></details><details class="faq-item"><summary>Can I keep my present WhatsApp number?</summary><p>It depends on how the number is used now. I check this with you before any work starts, so you do not lose access to your chats.</p></details><details class="faq-item"><summary>Can I send offers to all my customers?</summary><p>Only to people who agreed to get messages from you. WhatsApp also needs to approve the message template first. Sending to bought number lists can get your account blocked.</p></details><details class="faq-item"><summary>Can a real person take over the chat?</summary><p>Yes. The assistant can pass the chat to your staff when a question is difficult or the customer asks for a person.</p></details><details class="faq-item"><summary>Do I need a CRM before I start?</summary><p>No. We can start with a Google Sheet or a simple dashboard. If you already use a CRM, I check whether it can be connected.</p></details><details class="faq-item"><summary>What is the difference between automation and an AI assistant?</summary><p>Automation follows fixed steps, such as sending a reminder one day before a visit. An AI assistant reads what the customer wrote and works out a reply. Many businesses can use both.</p></details></div>
+<div class="faq-list reveal"><details class="faq-item"><summary>How much does WhatsApp automation cost in Hyderabad?</summary><p>Setup starts at &#8377;18,000 for replies and broadcasts, &#8377;35,000 when WhatsApp has to connect to your website, bookings or CRM, and from &#8377;75,000 for a custom AI agent reading your own database. Monthly support runs &#8377;2,500 to &#8377;12,000 depending on the tier, excluding 18% GST. Meta bills you separately for messages. I send a written scope and a fixed price within 24 hours of our call.</p></details><details class="faq-item"><summary>Does WhatsApp charge for each message?</summary><p>Meta charges for messages delivered from a business to a customer, with some free messages. Messages customers send to you are not charged. Rates can change, so check <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener">Meta's current pricing</a>.</p></details><details class="faq-item"><summary>Whose WhatsApp account is it &mdash; mine or yours?</summary><p>Yours. You connect your own number and your own WhatsApp Business account, and it stays in your business name. I am set up with Meta as a technology provider, which is what lets me connect your account to the software without taking it over.</p></details><details class="faq-item"><summary>Who pays Meta for the messages?</summary><p>You do, directly. You add a payment method to your own WhatsApp Business account and Meta charges it at Meta&rsquo;s published rates. I never resell message credits and take no cut of them. The only money that comes to me is setup and optional monthly support.</p></details><details class="faq-item"><summary>What happens if I stop working with you?</summary><p>You keep your number, your WhatsApp Business account, your message templates and your chat history, because all of it sits in your account rather than mine. I disconnect the software and you carry on.</p></details><details class="faq-item"><summary>Can I keep my present WhatsApp number?</summary><p>It depends on how the number is used now. I check this with you before any work starts, so you do not lose access to your chats.</p></details><details class="faq-item"><summary>Can I send offers to all my customers?</summary><p>Only to people who agreed to get messages from you. WhatsApp also needs to approve the message template first. Sending to bought number lists can get your account blocked.</p></details><details class="faq-item"><summary>Can a real person take over the chat?</summary><p>Yes. The assistant can pass the chat to your staff when a question is difficult or the customer asks for a person.</p></details><details class="faq-item"><summary>Do I need a CRM before I start?</summary><p>No. We can start with a Google Sheet or a simple dashboard. If you already use a CRM, I check whether it can be connected.</p></details><details class="faq-item"><summary>What is the difference between automation and an AI assistant?</summary><p>Automation follows fixed steps, such as sending a reminder one day before a visit. An AI assistant reads what the customer wrote and works out a reply. Many businesses can use both.</p></details></div>
 
 </section>
 
