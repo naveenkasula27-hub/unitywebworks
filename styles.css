@@ -1847,3 +1847,35 @@ section, .footer-grid > *, .contact-grid > *, .about-grid > * { min-width: 0; }
 @media (prefers-reduced-motion: reduce) { .client-badge::after { animation: none; opacity: .5; } }
 #testimonials { overflow: visible; contain: none; content-visibility: visible; }
 #testimonials .section-header { overflow: visible; }
+
+/* --- pricing: feature groups, delivery line, caveat, store note --- */
+.price-features .pf-h {
+  font-family: 'Poppins', sans-serif; font-size: 0.68rem; font-weight: 700;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange);
+  margin-top: 14px;
+}
+.price-features .pf-h::before { content: none; }
+.price-features .pf-h:first-child { margin-top: 0; }
+.price-features .pf-time {
+  font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--navy);
+  margin-top: 14px;
+}
+.price-features .pf-time::before { content: none; }
+.pf-caveat {
+  margin: 0; padding: 11px 14px; background: var(--cloud);
+  border-left: 3px solid var(--orange); border-radius: 0 9px 9px 0;
+  font-size: 0.82rem; line-height: 1.5; color: var(--fg-dim, var(--slate));
+}
+.pr-store {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 34px; flex-wrap: wrap; margin-top: 30px;
+  background: var(--navy); color: var(--white);
+  border-radius: 20px; padding: 30px 34px;
+}
+.pr-store h3 { font-family: 'Poppins', sans-serif; font-size: 1.25rem; font-weight: 700; margin: 10px 0 8px; }
+.pr-store p { color: rgba(255,255,255,0.72); font-size: 0.92rem; max-width: 46em; margin: 0; }
+.pr-store .eyebrow { color: var(--amber); }
+.pr-store .btn { flex: none; }
+@media (max-width: 720px) { .pr-store { padding: 24px; } }
+
+.price-features li > span { min-width: 0; }
