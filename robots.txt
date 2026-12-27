@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.unitywebworks.com/sitemap.xml
+Sitemap: https://www.unitywebworks.com/blog-feed.xml

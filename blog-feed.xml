@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>UnityWebWorks blog</title>
+    <link>https://www.unitywebworks.com/blog.html</link>
+    <atom:link href="https://www.unitywebworks.com/blog-feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Guides on websites, WhatsApp automation, Google Ads and SEO from UnityWebWorks, Hyderabad.</description>
+    <language>en-in</language>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>What WhatsApp automation actually costs in India</title>
+      <link>https://www.unitywebworks.com/whatsapp-business-api-pricing-india.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/whatsapp-business-api-pricing-india.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>WhatsApp &amp; automation</category>
+      <description>Meta charges per message, not per month. Here is how the categories work, what is free, where resellers add markup, and a worked monthly cost example.</description>
+    </item>
+    <item>
+      <title>n8n or Zapier: which one a small business should actually pick</title>
+      <link>https://www.unitywebworks.com/n8n-vs-zapier-small-business.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/n8n-vs-zapier-small-business.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <category>WhatsApp &amp; automation</category>
+      <description>Zapier is faster to start and gets expensive with volume. n8n is cheaper to run and needs someone to look after it. How to tell which side you are on.</description>
+    </item>
+    <item>
+      <title>How much a local service business should spend on Google Ads</title>
+      <link>https://www.unitywebworks.com/google-ads-budget-local-business-india.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/google-ads-budget-local-business-india.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Google &amp; Meta Ads</category>
+      <description>Work the budget backwards from what one customer is worth, not forwards from what you can spare. A method, with real numbers from a Hyderabad campaign.</description>
+    </item>
+    <item>
+      <title>A practical guide to running appointments through WhatsApp</title>
+      <link>https://www.unitywebworks.com/blog-whatsapp-bookings.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/blog-whatsapp-bookings.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry guides</category>
+      <description>Set up a shareable booking flow your customers can use and your team can manage, without losing track of phone bookings.</description>
+    </item>
+    <item>
+      <title>How to introduce online test booking at a diagnostic lab</title>
+      <link>https://www.unitywebworks.com/blog-labbook.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/blog-labbook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry guides</category>
+      <description>Start small, set realistic slot capacity, and make the reception handoff easy to follow when patients start booking online.</description>
+    </item>
+    <item>
+      <title>How to organise online orders and table requests during service</title>
+      <link>https://www.unitywebworks.com/blog-dumvaya-kitchen.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/blog-dumvaya-kitchen.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry guides</category>
+      <description>Design a clear handoff from the customer&#x27;s request to the staff member who owns it, so nothing gets lost during a busy service.</description>
+    </item>
+    <item>
+      <title>Designing a front-desk pilot for hospital appointments</title>
+      <link>https://www.unitywebworks.com/blog-hospital-management.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/blog-hospital-management.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry guides</category>
+      <description>Start with the administrative workflow from appointment request to check-in, with one department and a small, agreed vocabulary.</description>
+    </item>
+    <item>
+      <title>A cleaner way to follow up on used-car valuation enquiries</title>
+      <link>https://www.unitywebworks.com/blog-indias-4-wheel.html</link>
+      <guid isPermaLink="true">https://www.unitywebworks.com/blog-indias-4-wheel.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry guides</category>
+      <description>Connect each seller request to the vehicle, the person responsible, and the next action, so enquiries stop going cold between shifts.</description>
+    </item>
+  </channel>
+</rss>

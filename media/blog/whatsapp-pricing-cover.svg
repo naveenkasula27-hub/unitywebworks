@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="WHATSAPP COSTS: What WhatsApp actually costs">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14213D"/><stop offset="1" stop-color="#0E1627"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#FF6A1F" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#FF6A1F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#FFFFFF" fill-opacity="0.09"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#dots)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <rect x="72" y="86" width="54" height="4" rx="2" fill="#FF6A1F"/>
+  <text x="72" y="124" font-family="Poppins, Segoe UI, sans-serif" font-size="22" font-weight="700" letter-spacing="4" fill="#FFA55C">WHATSAPP COSTS</text>
+  <text x="72" y="286" font-family="Poppins, Segoe UI, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF">What WhatsApp</text>
+  <text x="72" y="376" font-family="Poppins, Segoe UI, sans-serif" font-size="78" font-weight="700" fill="#FF6A1F">actually costs</text>
+  <rect x="760" y="440" width="340" height="38" rx="8" fill="#FF6A1F" fill-opacity="0.95"/>
+  <rect x="760" y="382" width="210" height="38" rx="8" fill="#FFA55C" fill-opacity="0.75"/>
+  <rect x="760" y="324" width="120" height="38" rx="8" fill="#AEB7CC" fill-opacity="0.5"/>
+
+  <text x="72" y="604" font-family="Poppins, Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#AEB7CC">UnityWebWorks</text>
+  <text x="72" y="636" font-family="Lato, Segoe UI, sans-serif" font-size="20" fill="#7C88A3">unitywebworks.com</text>
+</svg>

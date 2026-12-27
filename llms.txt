@@ -18,6 +18,21 @@ Key facts:
 - [AI & automation](https://www.unitywebworks.com/service-ai-automation.html): WhatsApp automation for clinics, restaurants, salons, schools, real estate, coaching centres and shops, with CRM and n8n
 - [UI/UX design](https://www.unitywebworks.com/service-ui-ux.html): Figma wireframes and prototypes
 
+## Blog
+- [Blog index](https://www.unitywebworks.com/blog.html): guides on websites, WhatsApp automation, Google Ads and SEO
+- [What WhatsApp automation actually costs in India](https://www.unitywebworks.com/whatsapp-business-api-pricing-india.html): Meta's per-message pricing, what is free, where resellers add markup
+- [n8n or Zapier for a small business](https://www.unitywebworks.com/n8n-vs-zapier-small-business.html): cost model, crossover point and maintenance trade-offs
+- [Google Ads budget for a local business](https://www.unitywebworks.com/google-ads-budget-local-business-india.html): working the budget back from customer value
+- [Running appointments through WhatsApp](https://www.unitywebworks.com/blog-whatsapp-bookings.html)
+- [Online test booking at a diagnostic lab](https://www.unitywebworks.com/blog-labbook.html)
+- [Online orders and table requests during service](https://www.unitywebworks.com/blog-dumvaya-kitchen.html)
+- [A front-desk pilot for hospital appointments](https://www.unitywebworks.com/blog-hospital-management.html)
+- [Following up on used-car valuation enquiries](https://www.unitywebworks.com/blog-indias-4-wheel.html)
+
+## Work
+- [About UnityWebWorks](https://www.unitywebworks.com/about.html): who builds the work, how projects run, what is included
+- [GVR Pest Control case study](https://www.unitywebworks.com/case-study-gvr-pest-control.html): website with a page per pest problem, plus a matched Google Search campaign
+
 ## Policies
 - [Privacy policy](https://www.unitywebworks.com/privacy.html)
 - [Terms of service](https://www.unitywebworks.com/terms.html)

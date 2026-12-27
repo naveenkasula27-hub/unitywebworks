@@ -1,0 +1,9 @@
+# Source for the blog generator — versioned in git, but not served on the site
+tools/
+
+# Local-only working files
+partials/
+.claude/
+.qodo/
+brag-output/
+brag-output-*/
