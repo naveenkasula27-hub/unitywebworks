@@ -1063,6 +1063,21 @@ a.cred-item:hover .cred-icon { background: var(--accent); color: var(--navy); }
 }
 .field textarea { resize: vertical; min-height: 100px; }
 
+.phone-field { display: flex; gap: 8px; }
+.phone-field select {
+  flex: 0 0 auto; width: 95px; padding: 12px 8px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: 8px;
+  color: var(--fg); font-size: 0.9rem; font-family: inherit;
+}
+.phone-field input { flex: 1 1 auto; min-width: 0; }
+
+.field-checkbox {
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 16px; font-size: 0.9rem; color: var(--fg-muted); cursor: pointer;
+}
+.field-checkbox input { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+.field-checkbox.field-error { color: var(--orange, #d9534f); }
+
 .form-note { font-size: 0.8rem; color: var(--fg-dim); margin-top: 12px; text-align: center; }
 
 #form-success {

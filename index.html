@@ -1937,6 +1937,40 @@
 
         <div class="field">
 
+          <label for="phone">Mobile number</label>
+
+          <div class="phone-field">
+
+            <select id="phone-code" name="phone-code" aria-label="Country code">
+
+              <option value="+91" selected>🇮🇳 +91</option>
+
+              <option value="+1">🇺🇸 +1</option>
+
+              <option value="+44">🇬🇧 +44</option>
+
+              <option value="+971">🇦🇪 +971</option>
+
+              <option value="+61">🇦🇺 +61</option>
+
+            </select>
+
+            <input type="tel" id="phone" name="phone" required placeholder="98765 43210" pattern="[0-9 ]{7,15}" inputmode="tel">
+
+          </div>
+
+        </div>
+
+        <div class="field">
+
+          <label for="subject">Subject</label>
+
+          <input type="text" id="subject" name="subject" required placeholder="e.g. New website for my clinic">
+
+        </div>
+
+        <div class="field">
+
           <label for="service">What do you need?</label>
 
           <select id="service" name="service" required>
@@ -1988,6 +2022,14 @@
           <textarea id="message" name="message" required placeholder="A line or two about your business and what you need."></textarea>
 
         </div>
+
+        <label class="field-checkbox">
+
+          <input type="checkbox" id="not-robot" name="not-robot" required>
+
+          <span>I'm not a robot</span>
+
+        </label>
 
         <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center">
 
@@ -2433,11 +2475,29 @@
 
       const email = document.getElementById('email').value.trim();
 
+      const phoneCode = document.getElementById('phone-code').value;
+
+      const phone = document.getElementById('phone').value.trim();
+
+      const subject = document.getElementById('subject').value.trim();
+
       const service = document.getElementById('service').value;
 
       const message = document.getElementById('message').value.trim();
 
-      const text = "Hi Naveen, I am " + name + " (" + email + ").\n\nI am interested in: " + service + ".\n\n" + message;
+      const notRobot = document.getElementById('not-robot');
+
+      if (!notRobot.checked) {
+
+        notRobot.closest('.field-checkbox').classList.add('field-error');
+
+        notRobot.focus();
+
+        return;
+
+      }
+
+      const text = "Hi Naveen, I am " + name + " (" + email + ", " + phoneCode + " " + phone + ").\n\nSubject: " + subject + "\nI am interested in: " + service + ".\n\n" + message;
 
       const url = "https://wa.me/917729069137?text=" + encodeURIComponent(text);
 
