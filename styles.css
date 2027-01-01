@@ -1169,9 +1169,9 @@ a.cred-item:hover .cred-icon { background: var(--accent); color: var(--navy); }
 .welcome-modal.show .welcome-modal-backdrop { opacity: 1; }
 .welcome-modal.show .welcome-modal-card { opacity: 1; transform: translateY(0) scale(1); }
 .welcome-modal-kicker {
-  position: absolute; top: -13px; left: 26px; background: var(--orange); color: var(--navy);
+  display: inline-block; background: var(--orange); color: var(--navy);
   font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase;
-  padding: 6px 12px; border-radius: 999px;
+  padding: 6px 12px; border-radius: 999px; margin: 0 0 14px;
 }
 .welcome-modal-close {
   position: absolute; top: 14px; right: 14px; width: 30px; height: 30px; border-radius: 50%; border: none;
