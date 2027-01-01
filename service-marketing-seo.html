@@ -171,6 +171,37 @@
 .mkt-leads li .mkt-pill{grid-column:2}
 }
 @media(prefers-reduced-motion:reduce){.mkt-live::before{animation:none}.mkt-dash .track i{transition:none}}
+
+/* ---- Dedicated SEO section (scoped "seo-") ---- */
+.seo-benefits{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px;background:#14213D;border-radius:22px;padding:32px clamp(20px,4vw,44px);position:relative;overflow:hidden}
+.seo-benefits::before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 90% 10%,rgba(255,106,31,.26),transparent 45%)}
+.seo-benefits li{position:relative;z-index:1;display:flex;gap:12px;align-items:flex-start;color:#fff;font-size:.92rem;line-height:1.5}
+.seo-benefits li svg{flex:none;width:20px;height:20px;color:#FFA55C;margin-top:2px}
+@media(max-width:720px){.seo-benefits{grid-template-columns:1fr}}
+
+.seo-work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:0 auto}
+@media(max-width:860px){.seo-work-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.seo-work-grid{grid-template-columns:1fr}}
+.seo-work-card{background:#fff;border:1px solid #e4e6ea;border-radius:18px;padding:26px;transition:transform .25s,box-shadow .25s}
+.seo-work-card:hover{transform:translateY(-6px);box-shadow:0 26px 48px -28px rgba(20,33,61,.4)}
+.seo-work-ic{width:48px;height:48px;border-radius:13px;background:#F7F7F5;color:var(--navy,#14213D);display:grid;place-items:center;margin-bottom:16px}
+.seo-work-ic svg{width:23px;height:23px}
+.seo-work-card h3{margin:0 0 8px;font:700 1.02rem Poppins,sans-serif;color:var(--navy,#14213D)}
+.seo-work-card p{margin:0;color:var(--muted,#5b6472);font-size:.88rem;line-height:1.55}
+
+.seo-whatwedo{background:#14213D;color:#fff;position:relative;overflow:hidden;isolation:isolate}
+.seo-whatwedo::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 12% 85%,rgba(255,106,31,.26),transparent 45%),radial-gradient(rgba(255,255,255,.07) 1px,transparent 1.4px);background-size:auto,22px 22px}
+.seo-whatwedo .mkt-head h2{color:#fff}
+.seo-whatwedo .mkt-head p{color:rgba(255,255,255,.78)}
+.seo-wad-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1150px;margin:0 auto}
+@media(max-width:900px){.seo-wad-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.seo-wad-grid{grid-template-columns:1fr}}
+.seo-wad-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:20px;transition:background .25s,border-color .25s}
+.seo-wad-card:hover{background:rgba(255,255,255,.1);border-color:rgba(255,165,92,.4)}
+.seo-wad-ic{width:42px;height:42px;border-radius:11px;background:rgba(255,255,255,.1);border:1px solid rgba(255,165,92,.35);color:#FFA55C;display:grid;place-items:center;margin-bottom:14px}
+.seo-wad-ic svg{width:20px;height:20px}
+.seo-wad-card h3{margin:0 0 6px;font:600 .92rem Poppins,sans-serif;color:#fff}
+.seo-wad-card p{margin:0;color:rgba(255,255,255,.72);font-size:.82rem;line-height:1.5}
 </style>
 </head>
 
@@ -267,6 +298,105 @@
 </section>
 
 
+
+<section class="mkt-sec">
+  <div class="mkt-head reveal">
+    <span class="eyebrow">SEO services</span>
+    <h2>Looking for the best SEO services in Hyderabad?</h2>
+    <p>Search Engine Optimization is the work of making your website easier for Google, and for the people using Google, to find. Before buying anything, people search for it first — if your site isn't on page one, a competitor who ranked gets that enquiry instead. SEO is how you stay findable long after a campaign budget runs out.</p>
+  </div>
+  <ul class="seo-benefits reveal">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span><b>Improves marketing ROI</b> — organic traffic keeps arriving after you stop paying for ads.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.5 2.5L16 9"/></svg><span><b>Builds credibility</b> — a site that ranks reads as more trustworthy than one that doesn't.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><span><b>Drives high-quality traffic</b> — people already searching for what you sell, not cold impressions.</span></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 8h6M7 11.5h10M7 15h7"/></svg><span><b>Generates more leads and sales</b> — the bigger your footprint, the more enquiries reach you.</span></li>
+  </ul>
+</section>
+
+<section class="mkt-sec mkt-alt">
+  <div class="mkt-head reveal">
+    <span class="eyebrow">What's included</span>
+    <h2>Our SEO work includes</h2>
+    <p>From a first audit to monthly reporting, here is the work behind every ranking.</p>
+  </div>
+  <div class="seo-work-grid">
+    <div class="seo-work-card reveal delay-0">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3M8 11h8M8 15h5"/></svg></span>
+      <h3>Website &amp; GBP audit</h3>
+      <p>A full technical and content audit of your site and Google Business Profile, so every fix has a reason behind it.</p>
+    </div>
+    <div class="seo-work-card reveal delay-1">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.3-4.3"/></svg></span>
+      <h3>Keyword research &amp; analysis</h3>
+      <p>Keywords chosen from what your customers actually type into Google, not guesses or generic industry terms.</p>
+    </div>
+    <div class="seo-work-card reveal delay-2">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+      <h3>On-page &amp; technical SEO</h3>
+      <p>Titles, headings, speed, mobile-friendliness, structured data and crawlability, fixed across the whole site.</p>
+    </div>
+    <div class="seo-work-card reveal delay-3">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+      <h3>SEO content creation</h3>
+      <p>Pages and blog posts written to answer what people are searching for, so visitors stay and Google notices.</p>
+    </div>
+    <div class="seo-work-card reveal delay-4">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+      <h3>Local SEO &amp; Google Maps</h3>
+      <p>Google Business Profile optimised and verified, so you show up in the map pack for searches near you.</p>
+    </div>
+    <div class="seo-work-card reveal delay-0">
+      <span class="seo-work-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 4-6"/></svg></span>
+      <h3>Reporting &amp; analysis</h3>
+      <p>A monthly report of rankings, traffic and leads in plain numbers, not a vague "things are improving."</p>
+    </div>
+  </div>
+</section>
+
+<section class="mkt-sec seo-whatwedo">
+  <div class="mkt-head reveal">
+    <span class="eyebrow">Full coverage</span>
+    <h2>What all we do</h2>
+    <p>SEO is not one task — it's every one of these, working together.</p>
+  </div>
+  <div class="seo-wad-grid">
+    <div class="seo-wad-card reveal delay-0">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 8h6M7 11.5h10M7 15h7"/></svg></span>
+      <h3>On-page SEO</h3>
+      <p>Optimising the content and HTML of individual pages to rank and attract more organic traffic.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-1">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11V8a4 4 0 0 1 4-4h12M7 2 3 6l4 4M21 13v3a4 4 0 0 1-4 4H5M17 22l4-4-4-4"/></svg></span>
+      <h3>Off-page SEO</h3>
+      <p>Building authority outside your site through backlinks, citations and listings that search engines trust.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-2">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+      <h3>Content development</h3>
+      <p>Attractive, unique content that answers what your customers are actually searching for.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-3">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 14 7-6 2-2 6-6-15z"/></svg></span>
+      <h3>Technical SEO</h3>
+      <p>Site speed, mobile responsiveness, URL structure, crawlability, structured data and HTTPS, all kept clean.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-0">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.3-4.3"/></svg></span>
+      <h3>Keyword research</h3>
+      <p>Cutting-edge research into your niche's latest trends and industry-specific search terms.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-1">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2 3h2l2.6 12.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L21 7H6"/></svg></span>
+      <h3>E-commerce SEO</h3>
+      <p>Store pages built for a 24×7 shopping experience customers can actually find and check out on.</p>
+    </div>
+    <div class="seo-wad-card reveal delay-2">
+      <span class="seo-wad-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
+      <h3>Local SEO</h3>
+      <p>Google Business Profile and online reputation managed so nearby searches bring you the enquiry.</p>
+    </div>
+  </div>
+</section>
 
 <section class="mkt-sec mkt-alt">
   <div class="mkt-head reveal">
